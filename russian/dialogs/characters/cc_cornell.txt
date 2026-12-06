@@ -10,7 +10,7 @@ Drop off, I ain't talkin' to ya!<end>
 Who the hell're you, and how'd ya find this place?<end>
 
 =>q2
-::Мужчина, похоже, застигнут врасплох вашим вторжением, так же, как и его товарищи, которые резко вытаскивают химические пистолеты, так, чтобы вы отчётливо это видели. Вы возвращаете взгляд к мужчине, стоящему перед вами: потрёпанному, грязному и покрытому шрамами. Типичный бандит -- ни больше ни меньше. В то время как его дерзкий взгляд режет острее битого стекла, голос предаёт его. Он выражает растущее беспокойство, несмотря на его попытки скрыть это.::
+::Мужчина, похоже, застигнут врасплох вашим вторжением, так же, как и его товарищи, которые резко вытаскивают химические пистолеты -- так, чтобы вы отчётливо это видели. Вы возвращаете взгляд к мужчине, стоящему перед вами: потрёпанному, грязному и покрытому шрамами. Типичный бандит -- ни больше ни меньше. В то время как его дерзкий взгляд режет острее битого стекла, голос предаёт его. Он выражает растущее беспокойство, несмотря на его попытки скрыть это.::
 
 Ты ещё кто, и как ты нас наш$(#ёл/ла)?<end>
 
@@ -68,7 +68,7 @@ Tell me what happened then. What've you got to lose?<end>
 I guess there's no harm in tellin' ya now anyways.<end>
 
 =>q11
-::Он бросает на вас взгляд с заметной нерешительностью, и которая через несколько мгновений проходит.:: 
+::Он бросает на вас взгляд с заметной нерешительностью, которая через несколько мгновений проходит.:: 
 
 Ладно, теперь-то уж что толку крутить.<end>
 
@@ -86,19 +86,19 @@ So, when I got back home I got in contact with the Oligarch kids. I figured - th
 =>q13
 Как только я вернулся домой, я вышел на детишек олигархов. Я думал, у этих-то найдётся достаточно карманных денег на новые красивые игрушки. Я оказался прав. 
 
-*Слишком*, чёрт возьми, прав....<end>
+*Слишком* прав....<end>
 
 =>q14_original
 We met in an alley near the Drop Zone, ya know - a nice, secluded place where no one can interrupt us. Miland Simmons wanted it the most, but Edmund, Knight's kid, kept outbiddin' him.<end>
 
 =>q14
-Мы встретились в проулке недалеко от Зоны провала, ну, знаешь, в хорошем, укромном местечке, где нам никто не помешает. Миланд Симмонс хотел его больше всех, но Эдмунд, малыш Найта, каждый раз перебивал цену.<end>
+Мы встретились в проулке недалеко от Зоны провала -- ну, знаешь, в хорошем, укромном местечке, где нам никто не помешает. Миланд Симмонс хотел его больше всех, но Эдмунд, малыш Найта, каждый раз перебивал цену.<end>
 
 =>q15_original
 Honestly, I don't think Edmund even wanted the thing, he just wanted to piss Miland off, or prove that he had more money. Or, maybe to impress Edstrom's girl... what's-her-face... umm... never mind, but she was there as well.<end>
 
 =>q15
-Честно говоря, я подозреваю, что Эдмунду он вообще не упирался, он просто хотел достать Миланда или показать, что у него больше бабок. А может, выделывался перед дочкой Эдстрома... как её там... гмм... а, неважно, но она тоже была там.<end>
+Честно говоря, я подозреваю, что Эдмунду он вообще не упирался, он просто хотел достать Миланда или показать, что у него больше бабок. А может, выделывался перед дочкой Эдстрома... как её там... эм-м... а, неважно, но она тоже была там.<end>
 
 =>q16_original
 Three stupid rich brats squabblin' over a toy. You can see where this is goin'.<end>
@@ -144,7 +144,7 @@ Figured this'd happen. I didn't zone out his son, $(#man/sister), I swear!<end>
 I'm not here to judge - I'm here to execute. ::Attack!::<end>
 
 =>a22
-Я здесь не для того, чтобы судить - я здесь для того, чтобы казнить. ::Напасть!::<end>
+Я здесь не для того, чтобы судить -- я здесь для того, чтобы казнить. ::Напасть!::<end>
 
 =>a23_original
 Yeah, but he didn't mention anything about a boy.<end>
@@ -162,7 +162,7 @@ I ain't tellin' ya nothin' then.<end>
 ::[Intimidate]:: If that is the case then you're no use to me, Cornell. Can you guess what I do with punks that outlive their usefulness?<end>
 
 =>a25
-::[Запугивание]:: В таком случае ты мне бесполезен, Корнелл. Теперь угадай, что я делаю с бесполезными придурками?<end>
+::[Запугивание]:: В таком случае, ты мне бесполезен, Корнелл. Теперь угадай, что я делаю с бесполезными придурками?<end>
 
 =>q26_original
 Alright, alright... fine. <end>
@@ -198,7 +198,7 @@ Ya don't scare me, $(#boy/girl). I saw scarier things the last time I went to ch
 Forget it, pipeworker. I ain't tellin' ya anythin' - so drop off!<end>
 
 =>q31
-Забудь, трубочист, я ничего тебе скажу, так что отвали!<end>
+Забудь, трубочист$(#/ка), я ничего тебе скажу, так что отвали!<end>
 
 =>q32_original
 <end>
@@ -216,7 +216,7 @@ Fine, I'm leaving.<end>
 Yeah, drop off, ya nosy pipeworker.<end>
 
 =>q34
-Ага, исчезни, носатый трубочист.<end>
+Ага, исчезни, носат$(#ый/ая) трубочист$(#/ка).<end>
 
 =>a35_original
 Never mind who sent me. Tell me what happened.<end>
@@ -252,7 +252,7 @@ We <end>
 intended to hide till this thing with the Tunnelers blew over and then head north. Don't think we'll be safe anywhere till then, since they seem to be lookin' for us as well, Tunnelers, Faceless, whatever ya wanna call 'em.<end>
 
 =>q40
-бы залегли на дно, пока эти дела с Проходчиками не утряслись, а потом двинули на север. До этого высовываться было бы опасно, так как безликие, кажется, тоже нас ищут. Проходчики, безликие, называйте их как хотите.<end>
+бы залегли на дно, пока эти дела с Проходчиками не утряслись, а потом двинули на север. До этого высовываться было бы опасно, так как безликие, кажется, тоже нас ищут -- Проходчики, безликие, как их там называют.<end>
 
 =>a41_original
 Why are the Faceless looking for you?<end>
@@ -276,7 +276,7 @@ Ever heard of Phreak?<end>
 Phreak? ::He purses his lips and frowns.:: I see. So he's the one who ratted us out. Figures...<end>
 
 =>q44
-Фрик? ::Он поджал губы и нахмурился.:: Понятно. Так это он нас сдал. Ясное дело...<end>
+Фрик? ::Он подживает губы и хмурится.:: Понятно. Так это он нас сдал. Ясное дело...<end>
 
 =>a45_original
 How do you and Phreak know each other?<end>
@@ -288,7 +288,7 @@ How do you and Phreak know each other?<end>
 ::He hesistates at first but then speaks.:: We did some crunchin' together. This is his joint. Knowin' he's hardcore at keepin' himself outta sight, this is where we <end>
 
 =>q46
-::Он сначала колеблется, но потом говорит.:: Мы вместе немного похрустели. Это его косяк. Зная, что он хардкор, и просто офигительно, суперски умеет прятаться, вот и мы <end>
+::Он сначала колеблется, но потом говорит: ::Мы вместе немного похрустели. Это его конура. Зная, что он хардкорно умеет прятаться, тут мы и <end>
 
 =>q47_original
 intended to hide.<end>
@@ -300,7 +300,7 @@ intended to hide.<end>
 Phreak's a goner. But he had some equipment here I'm interested in.<end>
 
 =>a48
-Фрику конец. Но у него есть оборудование, которое меня интересует.<end>
+Фрик отъехал. Но здесь есть оборудование, которое меня интересует.<end>
 
 =>q49_original
 Damn... Was just a matter of time before someone zoned out the old coot. <end>
@@ -312,31 +312,31 @@ Damn... Was just a matter of time before someone zoned out the old coot. <end>
 Look, we don't care about his junk. Take it. It's all in the room in the back - we took nothin'.<end>
 
 =>q50
-Слушай, нам плевать на его барахло. Забирай. Всё в комнате позади - мы ничего не брали.<end>
+Слушай, нам плевать на его барахло. Забирай. Всё в комнате позади -- мы ничего не брали.<end>
 
 =>a51_original
 Phreak's got some equipment here I'm interested in.<end>
 
 =>a51
-У Фрика есть кое-какое оборудование, которое меня интересует.<end>
+У Фрика здесь кое-какое оборудование, которое меня интересует.<end>
 
 =>a52_original
 Tell me about the Cube.<end>
 
 =>a52
-Расскажи мне про куб.<end>
+Расскажи мне про Куб.<end>
 
 =>q53_original
 I wish we never found the damn thing. We got it off some trade caravan in the middle of Lower Underrail. It was mostly slim pickings, but this thingy... this thingy looked expensive. Had its own fancy box and everythin'.<end>
 
 =>q53
-Лучше б нам эту хреновину не трогать. Мы сняли его с какого-то торгового каравана посередине Нижней Подземки. Поживиться там было особо нечем, но эта штука выглядела стоящей. Лежала в отдельной красивой коробочке, все дела.<end>
+Лучше б нам эту хреновину не трогать. Мы сняли его с какого-то торгового каравана посреди Нижней Подземки. Поживиться там было особо нечем, но эта штука выглядела стоящей. Лежала в отдельной красивой коробочке, все дела.<end>
 
 =>q54_original
 So, we took it from one merchant to the other for appraisal on our way here, but the cheapskates didn't want to pay enough for it since they couldn't figure out what it actually did.<end>
 
 =>q54
-Ну и таскались мы с ней так одного барыги к другому, искали цену получше, пока не добрались до города, но эти халявщики не хотели нормально платить, потому что никто не понимал что это такое.<end>
+Ну и таскались мы с ней так от одного барыги к другому, искали цену получше, пока не добрались до города, но эти халявщики не хотели нормально платить, потому что никто не понимал, что это такое.<end>
 
 =>q55_original
 I think it's pretty valuable, though, 'cause I believe it's what brought the Tunnelers to the gates of Core City. And I hear they also paid visits to other places we've been to since we got this pipeworkin' thing.<end>
@@ -378,7 +378,7 @@ Don't play stupid with me, Cornell. A train operator saw a band of scavengers le
 ::The room falls silent. The Acid Hunters look at each other, but no one seems to dare utter a single word.::<end>
 
 =>q61
-::Ваши слова повисают в тишине. Кислотные охотники переглядываются, но никто не осмеливается произнести ни слова.::<end>
+::Ваши слова повисают в тишине. Кислотные охотники переглядываются, но никто не осмеливается заговорить.::<end>
 
 =>a62_original
 I'm waiting, Cornell...<end>
@@ -402,19 +402,19 @@ Just tell me what happened.<end>
 ::He takes a deep breath.:: The first time we saw 'em we had all been in Core City. Yeah, we were unloadin' some of the junk we'd found, sellin' the stuff to one of the merchants. Literally junk - worth next to nothin'. Then we saw the pair. Didn't know how they were called at the time or who they were, I just... saw they got somethin' with 'em - somethin' valuable. It's instinct, I suppose.<end>
 
 =>q65
-::Он делает глубокий вдох.:: В первый раз мы их увидели в Кор-Сити. Мы сбывали кое-какой хлам, который нашли, одному из торговцев. Натуральный хлам, почти ничего не стоящий. И тут мы увидели эту парочку. Тогда ещё мы не знали, кто они и как их звать, я просто увидел, что они не пустые, у них было кое-что ценное. Я чувствую такие вещи.<end>
+::Он глубоко вздыхает.:: В первый раз мы их увидели в Кор-Сити. Мы сбывали кое-какой хлам, который нашли, одному из торговцев. Натуральный хлам, почти ничего не стоящий. И тут мы увидели эту парочку. Тогда ещё мы не знали, кто они и как их звать, я просто увидел, что они не пустые, у них было кое-что ценное. Я чувствую такие вещи.<end>
 
 =>a66_original
 Let me guess. It was the Cube.<end>
 
 =>a66
-Дай, угадаю. Это был куб.<end>
+Дай, угадаю. Это был Куб.<end>
 
 =>q67_original
 Yeah, that pipeworkin' Cube. Piece of... Anyway, we followed 'em with the intention of takin' it from 'em. They boarded the train - we boarded the train. We were on our way to Rail Crossin' anyway, so what the hell. Once we got there we pulled out our melters and asked 'em to hand over the goods and no one'll get hurt. Well, they refused, $(#man/sister), so we had to take hardcore measures.<end>
 
 =>q67
-Да, этот проклятый куб. Этот кусок... Короче, мы сели им на хвост, пока не представится возможность. Они сели на поезд -- мы сели на поезд. Нам всё равно надо было на Переезд. Там, мы вытащили стволы и попросили их поделиться товаром, пока никто не пострадал. Ну и они отказались, $(#братан/сестра), так что пришлось применять хардкорные меры.<end>
+Да, этот трубочистский Куб. Этот кусок... Короче, мы сели им на хвост, пока не представится возможность. Они сели на поезд -- мы сели на поезд. Нам всё равно надо было на Переезд. Там, мы вытащили стволы и попросили их поделиться товаром, пока никто не пострадал. Ну, и они отказались, $(#братан/сестра), так что пришлось применять хардкорные меры.<end>
 
 =>q68_original
 We forced 'em into the caves north of the station 'cause we already got a place there where we'd often camp, so we led 'em there. 
@@ -448,7 +448,7 @@ I never found the woman's body.<end>
 No? Maybe some animals dragged her corpse-- ::He pauses.:: Or maybe she survived...<end>
 
 =>q72
-Нет? Может какие-то животные утащили её труп... ::Он делает паузу.:: Или может она выжила...<end>
+Нет? Может, какие-то животные утащили её труп... ::Он делает паузу.:: Или, может, она выжила...<end>
 
 =>a73_original
 I need to think about this. Meanwhile, I had more questions...<end>
@@ -514,7 +514,7 @@ Stop wasting my time. Speak, you filthy animal.<end>
 So what? Just 'cause we got some melters doesn't mean we zoned out your buddy? Get outta here!<end>
 
 =>q83
-И что с того? Только потому, что у нас есть пара химических стволов, значит, что это мы шлёпнули твоего приятеля? Катись отсюда!<end>
+И что с того? Только потому что у нас есть пара химических стволов, значит, что это мы шлёпнули твоего приятеля? Катись отсюда!<end>
 
 =>q84_original
 I got nothin' more to say to ya, 'cause I ain't got a clue what yer talkin' about. And I think you ain't got no clue either...<end>
@@ -570,7 +570,7 @@ No way, $(#man/sister). I ain't gettin' locked up and tortured!
 I'd rather get zoned out here and now! ::They ready their weapons.::<end>
 
 =>q92
-Не пойдёт, $(#братан/сестра). Чтоб меня там заперли и пытали! 
+Не пойдёт, $(#братан/сестра). Чтоб меня там заперли и пытали?! 
 
 Да я лучше сдохну здесь и сейчас! ::Они хватаются за оружие.::<end>
 

@@ -50,7 +50,7 @@ Agent $(context.player.Name), I have some good news for you. ::He smiles.:: Mist
 He's upstairs - best not keep him waiting.<end>
 
 =>q8
-Агент $(context.player.Name), У меня для вас есть хорошие новости. ::Он улыбается.:: Мистер Симмонс хочет поговорить с вами. Он, похоже, очень впечатлён тем, насколько эффективно и действенно вы справлялись со своими заданиями с тех пор как начали работать на нас.
+Агент $(context.player.Name), у меня для вас есть хорошие новости. ::Он улыбается.:: Мистер Симмонс хочет поговорить с вами. Он, похоже, очень впечатлён тем, насколько эффективно и действенно вы справлялись со своими заданиями с тех пор как начали работать на нас.
 
 Он наверху и лучше не заставлять его ждать.<end>
 
@@ -74,7 +74,7 @@ Welcome, $(context.player.Name). I'm Joseph Harlan and it is a pleasure to meet 
 Indeed. I personally think it's an honor and a privilege to work for a company of Coretech's magnitude.<end>
 
 =>a11
-Именно так. Я лично думаю, что это большая честь и привилегия -- работать на компанию столь известную, как КорТех.<end>
+Именно так. Я лично думаю, что это большая честь и привилегия -- работать на компанию, столь известную, как КорТех.<end>
 
 =>q12_original
 Well said, I already like you. ::He smiles.:: You might find it surprising, but I'm positive you're the right person for the job I'm about to offer you. Or, as the numerous residents of Core City would say, you'd dominate it.<end>
@@ -130,7 +130,7 @@ And last, but not least, your safety is guaranteed within the Coretech building.
 =>q18
 ::Он подходит к одному из шкафов и берёт две матово-чёрные сумки на молнии, одна большая и громоздкая, другая маленькая.::
 
-::Он ставит их на стол и расстёгивает большую.:: Это ваша униформа - современный энергетический жилет. Он обеспечивает хорошую баллистическую защиту, но что ещё более важно, он может поддерживать питание вашего снаряжения при помощи беспроводной передачи энергии.
+::Он ставит их на стол и расстёгивает большую.:: Это ваша униформа -- современный энергетический жилет. Он обеспечивает хорошую баллистическую защиту, но что ещё более важно, он может поддерживать питание вашего снаряжения посредством беспроводной передачи энергии.
 
 ::Затем он открывает маленькую сумку.:: А это ваш тактический респиратор. Он лёгкий и поставляется с двумя фильтрующими контейнерами, умным объективом и другими встроенными устройствами.<end>
 
@@ -162,7 +162,7 @@ I'd like to see what you have in store. ::Barter.::<end>
 For some reason I still haven't gotten my uniform.<end>
 
 =>a23
-По какой-то причине мне до сих пор не выдали форму.<end>
+По какой-то причине, мне до сих пор не выдали форму.<end>
 
 =>q24_original
 That's... that's very unusual.<end>
@@ -252,7 +252,7 @@ I wanted to ask you something else before I leave.<end>
 Go ahead.<end>
 
 =>q38
-Продолжай.<end>
+Продолжайте.<end>
 
 =>a39_original
 I'll be on my way then. See you later, Harlan, and thank Mr. Simmons for me.<end>
@@ -328,7 +328,7 @@ And... we will make a public announcement regarding Henderson's funeral. You cou
 =>q50
 Что до вас, вы выполнили свою работу так хорошо, как могли, $(context.player.Name). Возьмите это. ::Он протягивает вам 500 харонов и тактический жилет.::
 
-И... мы сделаем публичное объявление о похоронах Хендерсон. Вы можете присутствовать, если пожелаете.<end>
+И... мы сделаем публичное объявление о прощании с Хендерсон. Вы можете присутствовать, если пожелаете.<end>
 
 =>q51_original
 <end>
@@ -380,7 +380,7 @@ This one is very serious, Agent. We've discovered that our prototype ICPD has be
 We're searching the company grounds as well as the whole residential district - including his home, of course - but unfortunately, we still haven't been able to track him down. We tried keeping this whole situation quiet, but I fear we now have no other options but to pull all our resources for this one. That's where you come in: I want you to join the search for the device. While the device is of the utmost priority, Luben himself should be brought in for questioning as well. However, should he resist, you are free to neutralize him.<end>
 
 =>q58
-Мы ведём поиски в зданиях компании, а также во всём жилом районе, в том числе и у него дома, разумеется, но, к сожалению, нам до сих пор не удаётся разыскать его. Мы старались не предавать эту информацию огласке, но, боюсь, у нас сейчас нет других вариантов, кроме как стянуть все наши ресурсы. Вот что от вас требуется: я хочу, чтобы вы присоединились к поискам устройства. Приоритетом является нахождение устройства, а сам Любен должен быть доставлен для допроса. Тем не менее, если он окажет сопротивление, вам разрешается нейтрализовать его.<end>
+Мы ведём поиски в зданиях компании, а также во всём жилом районе, в том числе и у него дома, разумеется, но к сожалению, нам до сих пор не удаётся разыскать его. Мы старались не предавать эту информацию огласке, но боюсь, у нас сейчас нет других вариантов, кроме как стянуть все наши ресурсы. Вот что от вас требуется: я хочу, чтобы вы присоединились к поискам устройства. Приоритетом является нахождение устройства, а сам Любен должен быть доставлен для допроса. Тем не менее, если он окажет сопротивление, вам разрешается нейтрализовать его.<end>
 
 =>q59_original
 One more thing, $(context.player.Name): Luben, like most employees with his clearance level, has an intradermal chip planted in his arm, so take this tracker: The chip is difficult to safely remove, but desperate times call for desperate measures - so expect everything.
@@ -390,7 +390,7 @@ ICPD *must* be returned to Coretech, I repeat that one final time. Otherwise it 
 =>q59
 И ещё одно, $(context.player.Name): Любен, как и другие сотрудники с его уровнем допуска, имеет подкожный чип в руке, так что возьмите этот локатор. Безопасно извлечь такой чип сложно, но времена отчаяния требуют отчаянных мер, так что возможно всякое.
 
-ДВД *должен* быть возвращён КорТех, повторю это ещё раз. В противном случае он может попасть в не те руки. <end>
+ДВД *должен* быть возвращён КорТех, повторю это ещё раз. В противном случае он может попасть не в те руки. <end>
 
 =>a60_original
 I have the ICPD. ::Show him the device.::<end>
@@ -442,7 +442,7 @@ Hm, would you excuse me for a second? This seems important.<end>
 After a minute of silence, Harlan answers with a simple "I understand." He then looks at you, his countenance unchanged.::<end>
 
 =>q66
-::Он отвечает на звонок: чем дальше он слушает, тем больше мрачнеет его лицо. В то же время вы слышите топот многочисленных ног, бегущих от одной стороны коридора к другой. 
+::Он отвечает на звонок: чем дальше он слушает, тем больше мрачнеет его лицо. В то же время вы слышите топот многочисленных ног, пересекающих коридор.
 
 После минуты молчания, Арлан коротко отвечает: «Я понял» -- и поворачивается к вам, выражение его лица всё ещё взволновано.::<end>
 
@@ -474,7 +474,7 @@ Did you at least manage to learn something from him?<end>
 He was waiting for someone, probably to hand over the ICPD. I managed to trick him into believing that I'm the one whom he was supposed to meet; he seemed terrified of me, so I guess whoever is truly behind all of this has quite an image. While I haven't managed to learn the name of this group, he did mention the name of my "boss": A Mister Halidorson. That is all I know.<end>
 
 =>a71
-Он ждал кого-то; вероятно, чтобы передать ДВД. Мне удалось прикинуться, что это именно с мной он должен был встретиться. Похоже, что он меня сильно боялся, так что тот, кто на самом деле стоит за этим, должен обладать внушительной репутацией. Хотя мне не удалось узнать название этой группы, он упомянул имя моего «босса»: некий мистер Халидорсон. Это всё, что я знаю.<end>
+Он ждал кого-то -- вероятно, чтобы передать ДВД. Мне удалось прикинуться, что это именно с мной он должен был встретиться. Похоже, что он меня сильно боялся, так что тот, кто на самом деле стоит за этим, должен обладать внушительной репутацией. Хотя мне не удалось узнать название этой группы, он упомянул имя моего «босса»: некий мистер Халидорсон. Это всё, что я знаю.<end>
 
 =>q72_original
 Halidorson? Are you sure?<end>
@@ -494,7 +494,7 @@ I do not recognize the name. I will relay this information to the intelligence d
 <end>
 
 =>q74
-Мне не знакомо это имя. Я передам эти данные в службу информации, и, надеюсь, скоро мы будем знать больше. Вероятнее всего, это псевдоним, но всё может быть. Можно только надеяться, какая-нибудь мелкая сошка случайно раскрыла Любену настоящее имя своего нанимателя. Что сказать, такое уже бывало.
+Мне не знакомо это имя. Я передам эти данные в службу информации, и надеюсь, скоро мы будем знать больше. Вероятнее всего, это псевдоним, но всё может быть. Можно только надеяться, что какая-нибудь мелкая сошка случайно раскрыла Любену настоящее имя своего нанимателя. Что сказать, такое уже бывало.
 
 <end>
 
@@ -508,13 +508,13 @@ We'll look further into this. The ICPD is in our hands and safe, and *that* is o
 Yes. You know who he is?<end>
 
 =>a76
-Да. Вы знаете кто он такой?<end>
+Да. Вы знаете, кто он такой?<end>
 
 =>a77_original
 He was waiting for someone, probably to hand over the ICPD. I managed to trick him into believing that I'm the one whom he was supposed to meet; he seemed terrified of me, so I guess whoever is truly behind all of this has quite an image. However, I haven't managed to learn more than that.<end>
 
 =>a77
-Он ждал кого-то; вероятно, чтобы передать ДВД. Мне удалось прикинуться, что это именно с мной он должен был встретиться. Похоже, что он меня сильно боялся, так что тот, кто на самом деле стоит за этим, должен обладать внушительной репутацией. Однако больше мне ничего не удалось узнать.<end>
+Он ждал кого-то -- вероятно, чтобы передать ДВД. Мне удалось прикинуться, что это именно с мной он должен был встретиться. Похоже, что он меня сильно боялся, так что тот, кто на самом деле стоит за этим, должен обладать внушительной репутацией. Однако больше мне ничего не удалось узнать.<end>
 
 =>q78_original
 That is interesting. It could be one of the Core City gangs known for their brutality, perhaps used as a proxy for some larger entity; no small-time gangs would dare do anything like this on their own, unless they value their lives very little. 
@@ -530,13 +530,13 @@ That is interesting. It could be one of the Core City gangs known for their brut
 He was waiting for someone, probably to hand over the ICPD. But other than that I learned nothing.<end>
 
 =>a79
-Он ждал кого-то; вероятно, чтобы передать ДВД. Но больше мне ничего не удалось узнать.<end>
+Он ждал кого-то -- вероятно, чтобы передать ДВД. Но больше мне ничего не удалось узнать.<end>
 
 =>q80_original
 That we could've expected. Had you been able to bring him in, we could have extracted valuable information from him. But the most important objective has been accomplished, thankfully.<end>
 
 =>q80
-Понятно. Полагаю, у вас не было выбора; мы могли бы получить от него важную информацию, но, к счастью, основная цель была достигнута.<end>
+Этого следовало ожидать. Если бы вам удалось доставить его живым, мы могли бы получить от него важную информацию, но самое важное, что основная цель была достигнута.<end>
 
 =>a81_original
 Nothing.<end>
@@ -548,7 +548,7 @@ Nothing.<end>
 That is unfortunate. Had you been able to bring him in, we could have extracted valuable information from him. But the most important objective has been accomplished, thankfully.<end>
 
 =>q82
-Понятно. Полагаю, у вас не было выбора; мы могли бы получить от него важную информацию, но, к счастью, основная цель была достигнута.<end>
+Жаль, что так. Если бы вам удалось доставить его живым, мы могли бы получить от него важную информацию, но самое важное, что основная цель была достигнута.<end>
 
 =>a83_original
 I found him, but he managed to escape before I got the chance to apprehend him.<end>
@@ -566,7 +566,7 @@ That mole managed to dig its way out of this one.<end>
 I see. We could have extracted valuable information from him, but the most important objective has been accomplished, thankfully.<end>
 
 =>q85
-Понятно. Мы могли бы получить от него важную информацию, но, к счастью, основная цель была достигнута.<end>
+Понятно. Мы могли бы получить от него важную информацию, но самое важное, что основная цель была достигнута.<end>
 
 =>a86_original
 I never found him. The ICPD was in possession of some gangsters.<end>
@@ -602,7 +602,7 @@ What is ICPD?<end>
 ICPD stands for Intracranial pressure destabilizer, and it is a prototype device we've been developing at the moment. It has a rounded shape with four small legs at the bottom and a protruding vertical piece at the top. I understand it is a bit difficult to describe, but you will easily recognize it when you see it.<end>
 
 =>q91
-ДВД расшифровывается как дестабилизатор внутричерепного давления, это прототип устройства, которое мы разрабатываем в данный момент. Оно имеет округлую форму с четырьмя ножками в нижней части и выступающей вертикальной деталью сверху. Я понимаю, что это не очень хорошее описание, но вы легко узнаете его, когда увидите.<end>
+ДВД расшифровывается как «дестабилизатор внутричерепного давления», это прототип устройства, которое мы разрабатываем в данный момент. Оно имеет округлую форму с четырьмя ножками в нижней части и выступающей вертикальной деталью сверху. Я понимаю, что это не очень хорошее описание, но вы легко узнаете его, когда увидите.<end>
 
 =>q92_original
 The rest is classified.<end>
@@ -694,7 +694,7 @@ He was killed by some derailed guy from the sewers.<end>
 I see. That is unfortunate. Did he happen to have any documents on him?<end>
 
 =>q105
-Вот значит, как. Это прискорбно. При нём были какие-нибудь документы?<end>
+Вот, значит, как. Это прискорбно. При нём были какие-нибудь документы?<end>
 
 =>a106_original
 I found nothing.<end>
@@ -806,7 +806,7 @@ Back then, the Arena was pretty much a local event. But JKK made the first Arena
 Keep one thing in mind though, Agent: There is more to JKK than what I've just told you. Their operatives are capable of doing very, very sickening things, and they have eyes and ears everywhere. Just... just keep that in mind.<end>
 
 =>q123
-Необходимо учитывать одну вещь, агент: помимо того, что я сейчас сказал, у КБР есть ещё одна сторона. Их оперативники способны на ужасающие поступки, и их глаза и уши повсюду. Просто... имейте это в виду.<end>
+Необходимо учитывать одну вещь, агент: помимо того, что я сейчас сказал, у КБР есть ещё одна сторона. Их оперативники способны на ужасающие поступки, их глаза и уши повсюду. Просто... имейте это в виду.<end>
 
 =>a124_original
 What can you tell me about Praetorian Security?<end>
@@ -894,7 +894,7 @@ I would like to clarify one thing before we continue, and I hope you will pay at
 =>q137
 ::Его улыбка начинает медленно таять.::
 
-Прежде чем мы продолжим, я хотел бы прояснить одну вещь, и я надеюсь, вы внимательно выслушаете мои слова. На данный момент КорТех готовы предложить вам уникальную возможность стать членом нашей могущественной семьи; вы могли бы хорошо зарабатывать и рассчитывать на покровительство одной из крупнейших компаний Кор-Сити, а вы ведёте себя так несерьёзно? С подобным отношением вы ничего не добьётесь, что сказать. Если вы не хотите упустить такую возможность, рекомендую вам проявить толику уважения.<end>
+Прежде чем мы продолжим, я хотел бы прояснить одну вещь, и я надеюсь, вы внимательно выслушаете мои слова. На данный момент, КорТех готовы предложить вам уникальную возможность стать членом нашей могущественной семьи; вы могли бы хорошо зарабатывать и расчитывать на покровительство одной из крупнейших компаний Кор-Сити, а вы ведёте себя так несерьёзно? С подобным отношением вы ничего не добьётесь, что сказать. Если вы не хотите упустить такую возможность, рекомендую вам проявить толику уважения.<end>
 
 =>a138_original
 I'm sorry, it won't happen again.<end>
@@ -966,7 +966,7 @@ $(context.player.Name), рад видеть вас. Преторианцы, не
 $(context.player.Name), some new equipment has just arrived, and I thought you'd be interested to see what it is.<end>
 
 =>q149
-$(context.player.Name), только что поступило новое оборудование, и, я думаю, вам было бы интересно на него взглянуть.<end>
+$(context.player.Name), только что поступило новое оборудование, и я думаю, вам было бы интересно на него взглянуть.<end>
 
 =>a150_original
 I'd be more than happy. ::Barter.::<end>
@@ -984,7 +984,7 @@ It'll have to wait, because I wanted to ask you something first.<end>
 Go ahead.<end>
 
 =>q152
-Продолжай.<end>
+Продолжайте.<end>
 
 =>q153_original
 $(context.player.Name), it is a pleasure to see you, as always.<end>

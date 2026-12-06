@@ -2,13 +2,13 @@
 ::You see a short, middle-aged man sitting behind the desk and ::<end>
 
 =>q1
-::Вы видите невысокого мужчину средних лет, сидящего за столом и ::<end>
+::Вы видите невысокого мужчину средних лет, сидящего за столом::<end>
 
 =>q2_original
 ::gazing into an azure drink which he holds elegantly by the long, thin stem of the cocktail glass containing it. He carefully puts it ::<end>
 
 =>q2
-::смотрящего в голубой напиток в коктейльном бокале, который он элегантно держит за длинную тонкую ножку. Он аккуратно ставит его, ::<end>
+:: с бокалом лазурного напитка, который он элегантно держит за длинную тонкую ножку. Он аккуратно ставит бокал, ::<end>
 
 =>q3_original
 ::down before going around the desk to shake your hand, displaying a closed-lip smile.::
@@ -20,11 +20,11 @@ $(context.player.Name). I'm Mr. Edstrom, but you can call me Gunnar.
 At last I get the chance to meet you.<end>
 
 =>q3
-::перед тем как обойти стол, и с лёгкой улыбкой пожимает вам руку.::
+::выходит из-за стола и с лёгкой улыбкой пожимает вам руку.::
 
 $(context.player.Name). Меня зовут Мистер Эдстром, но вы можете звать меня Гуннар.
 
-::Его голос звучит дружелюбно и ровно. Он продолжает говорить, возвращаясь к столу.::
+::Его голос звучит расслабленно и дружелюбно. Он возвращается за стол.::
 
 Наконец мне выпал шанс встретиться с вами.<end>
 
@@ -40,9 +40,9 @@ I can say the same, sir.<end>
 And you, you fit that description. You've served JKK well so far, and now's the time to give you your reward.<end>
 
 =>q5
-::Он улыбается.:: Здесь все свои. И не нужно называть меня «сэр». Я многое о вас слышал. Вы знаете, как здесь тяжело вести дела, $(context.player.Name). Я имею в виду -- трансляции с Арены, ставки, ремонт оборудования, охрана, отлов зверей и транспортировка их на Арену... всему этому нужно управление. Но управление -- это ничто, если у вас нет людей, способных выполнить работу. 
+::Он улыбается.:: Здесь все свои, не нужно называть меня «сэр». Я многое о вас слышал. Вы знаете, как здесь тяжело вести дела, $(context.player.Name). Я имею в виду -- трансляции с Арены, ставки, ремонт оборудования, охрана, отлов зверей и транспортировка их на Арену... всему этому нужно управление. Но что есть управление, если у вас нет людей, способных выполнить работу. 
 
-И вы -- вы как раз такой человек. Вы уже хорошо послужили КБР, и теперь настало время наградить вас.<end>
+И вы, -- вы как раз такой человек. Вы уже хорошо послужили КБР, и теперь настало время наградить вас.<end>
 
 =>q6_original
 But first, allow me to congratulate you on your success, Invictus. Know that I have been watching your matches with great delight, and that I'm sure your performance as a JKK operative is as impressive as the one in the Arena.<end>
@@ -60,7 +60,7 @@ Oh well, I'm just dominating.<end>
 Yes, you are. ::He smiles.:: $(context.player.Name)... I'm very glad you're here. I was looking for someone that can be trusted, that is honest and above all - a real human being. You now have full access to JKK's equipment merchant; in other words, Ola.<end>
 
 =>q8
-Да, ещё как. ::Он улыбается.:: $(context.player.Name)... я очень рад, что вы здесь. Я искал кого-то, кому можно доверять, кого-то честного и, прежде всего, настоящего человека. Теперь у вас есть полный доступ к продавцу снаряжения КБР; иными словами, Уле.<end>
+Да, ещё как. ::Он улыбается.:: $(context.player.Name)... я очень рад, что вы здесь. Я искал кого-то, кому можно доверять, кого-то честного и, прежде всего, настоящего человека. Теперь у вас есть полный доступ к продавцу снаряжения КБР -- иными словами, Уле.<end>
 
 =>q9_original
 Also, regarding all further operations, you answer to me directly from now on. In addition to that, if you are experiencing any problems with anyone or anything within JKK, feel free to talk to me, okay? My doors are always open.<end>
@@ -124,7 +124,7 @@ Oh? Is that so? Your statement surely reinforces my opinion of them. But, even i
 Simmons' son, Miland, killed Edmund. And apparently, it all has to do with an item the Acid Hunters brought here. Now, Knight doesn't know this; if he found out, it would be a disaster. I'm sure of it and that is the reason I want to prevent it from happening.<end>
 
 =>q18
-Сын Симмонса, Миланд, убил Эдмунда. И видимо, это всё связано с предметом, что Кислотные охотники принесли в город. Найт об этом не знает, но, если он узнает, это будет катастрофа. Я в этом уверен, и поэтому хочу её предотвратить.<end>
+Сын Симмонса, Миланд, убил Эдмунда. И видимо, это всё связано с предметом, что Кислотные охотники принесли в город. Найт об этом не знает, но если он узнает, это будет катастрофа. Я в этом уверен, и поэтому хочу её предотвратить.<end>
 
 =>a19_original
 That item, is it perhaps an unusually shaped device with strange markings, contained in a metal box?<end>
@@ -164,7 +164,7 @@ So, where do I fit in?<end>
 I want you to go and talk to these Acid Hunters. I want a confirmation, and possibly a further explanation as to what happened back there and what that device actually is. If Coretech acquired something powerful... we must know about it. Knowledge is power; dangerous things might happen here quite soon, and the more we know, the greater our chances to avoid them and come up on top.<end>
 
 =>q24
-Я хочу, чтобы вы пошли и поговорили с этими Кислотными охотниками. Я хочу подтверждения, и, желательно, побольше подробностей того, что же там произошло, и чем на самом деле является это устройство. Если в КорТех получили нечто могущественное... мы должны знать об этом. Знание -- сила; довольно скоро здесь могут произойти опасные события, и чем больше мы знаем, тем выше наши шансы избежать их и выйти победителями.<end>
+Я хочу, чтобы вы пошли и поговорили с этими Кислотными охотниками. Я хочу подтверждения, и желательно, побольше подробностей того, что же там произошло и чем на самом деле является это устройство. Если КорТех получили нечто могущественное... мы должны знать об этом. Знание -- сила; довольно скоро здесь могут произойти опасные события, и чем больше мы знаем, тем выше наши шансы избежать их и выйти победителями.<end>
 
 =>q25_original
 And to make your job even simpler, <end>
@@ -212,7 +212,7 @@ The leader of Acid Hunters, Cornell, confirmed everything you said.<end>
 Perfect! So, they were cooperative. Now, for the most important thing: Did they tell you what was actually the device they gave to Miland?<end>
 
 =>q32
-Отлично! Значит они были готовы к сотрудничеству. Теперь самое главное: они сказали вам, чем на самом деле было устройство, которое они дали Миланду?<end>
+Отлично! Значит, они были готовы к сотрудничеству. Теперь самое главное: они сказали вам, чем на самом деле было устройство, которое они дали Миланду?<end>
 
 =>a33_original
 Well, the only thing I found out is that the Faceless are after them, but other than that, they don't know anything about the device or it's origin.<end>
@@ -224,7 +224,7 @@ Well, the only thing I found out is that the Faceless are after them, but other 
 It confirms my suspicions! There had to be a connection between the two. But, I was hoping for something more on the device. We'll just have to proceed with a little less info.<end>
 
 =>q34
-Это подтверждает мои подозрения! Должна была быть связь между ними. Но я надеялся узнать побольше об устройстве. Нам просто придётся действовать с чуть меньшим объёмом информации.<end>
+Это подтверждает мои подозрения! Должна была быть связь между ними. Но я надеялся узнать побольше об устройстве. Видимо, нам просто придётся действовать с чуть меньшим объёмом информации.<end>
 
 =>a35_original
 Proceed with what?<end>
@@ -250,9 +250,9 @@ He won't be an issue. The device is the real problem, though. The Faceless are h
 Luckily, we have undisputable evidence of it's location. Coretech scientist were seen entering an abandoned passage in the lower level of Core City. And, upon further inspection, JKK operatives confirmed this must be where they keep this device. I want you to go there and discover as much as possible about it.<end>
 
 =>q38
-Он не будет проблемой. Устройство -- вот настоящая проблема. Безликие здесь из-за него, и, если мы не вернём его им, я боюсь, что они пересилят нас. 
+Он не будет проблемой. Устройство -- вот настоящая проблема. Безликие здесь из-за него, и если мы не вернём его им, я боюсь, что они пересилят нас. 
 
-К счастью, у нас есть проверенная информация о его местоположении. Учёного КорТех заметили на входе в заброшенный проход на нижнем уровне Кор-Сити. И в ходе дальнейшего расследования, оперативники КБР подтвердили, что это должно быть то место, где они держат это устройство. Я хочу, чтобы вы отправились туда и разузнали как можно больше об устройстве.<end>
+К счастью, у нас есть проверенная информация о его местоположении. Учёного КорТех заметили на входе в заброшенный проход на нижнем уровне Кор-Сити, и в ходе дальнейшего расследования, оперативники КБР подтвердили, что это должно быть то место, где они держат это устройство. Я хочу, чтобы вы отправились туда и разузнали как можно больше об устройстве.<end>
 
 =>q39_original
 <end>
@@ -270,7 +270,7 @@ I've already been to this research facility.<end>
 You have? Well, do you have the device?<end>
 
 =>q41
-У вас? Устройство у вас?<end>
+Вот как? Устройство у вас?<end>
 
 =>q42_original
 <end>
@@ -300,7 +300,7 @@ Now what?<end>
 ::He makes a lengthy pause, after which he continues.:: Come to think of it, maybe this is not such a bad outcome after all. Once the Faceless realize that the device is not here - and we will help them with that - they'll go after the Tchortists. Perfect. ::He chuckles.:: As long as that wretched thing is out of Core City, I think this will end good for us.<end>
 
 =>q46
-::Он делает продолжительную паузу, после которой продолжает.:: Если подумать, быть может, это не такой уж плохой результат, в конце концов. Как только безликие узнают, что устройства здесь нет -- и мы им в этом поможем -- они погонятся за чортистами. Превосходно. ::Он хихикает.:: Чем дальше эта несчастная штуковина находится от Кор-Сити, тем лучше всё это закончится для нас.<end>
+::Он делает продолжительную паузу.:: Если подумать, быть может, это не такой уж плохой результат, в конце концов. Как только безликие узнают, что устройства здесь нет -- и мы им в этом поможем -- они погонятся за чортистами. Превосходно. ::Он хихикает.:: Чем дальше эта несчастная штуковина находится от Кор-Сити, тем лучше всё это закончится для нас.<end>
 
 =>q47_original
 We are done for now, well, almost: I've arranged something for you. Speak to Ola; he will tell you all you need to know. 
@@ -322,7 +322,7 @@ I'm sorry I failed you.<end>
 You haven't failed me. I know you did your best. ::He makes a lengthy pause, after which he continues.:: Come to think of it, maybe this is not such a bad outcome after all. Once the Faceless realize that the device is not here - and we will help them with that - they'll go after the Tchortists. Perfect. ::He chuckles.:: As long as that wretched thing is out of Core City, I think this will end good for us.<end>
 
 =>q49
-Вы не подвели меня. Я знаю, вы сделали всё, что могли. ::Он делает продолжительную паузу, после которой продолжает.:: Если подумать, быть может, это не такой уж плохой результат, в конце концов. Как только безликие узнают, что устройства здесь нет -- и мы им в этом поможем -- они погонятся за чортистами. Превосходно. ::Он хихикает.:: Чем дальше эта несчастная штуковина находится от Кор-Сити, тем лучше всё это закончится для нас.<end>
+Вы не подвели меня. Я знаю, вы сделали всё, что могли. ::Он делает продолжительную паузу.:: Если подумать, быть может, это не такой уж плохой результат, в конце концов. Как только безликие узнают, что устройства здесь нет -- и мы им в этом поможем -- они погонятся за чортистами. Превосходно. ::Он хихикает.:: Чем дальше эта несчастная штуковина находится от Кор-Сити, тем лучше всё это закончится для нас.<end>
 
 =>a50_original
 Well, that's that.<end>
@@ -334,7 +334,7 @@ Well, that's that.<end>
 It sure is. ::He makes a lengthy pause, after which he continues.:: Come to think of it, maybe this is not such a bad outcome after all. Once the Faceless realize that the device is not here - and we will help them with that - they'll go after the Tchortists. Perfect. ::He chuckles.:: As long as that wretched thing is out of Core City, I think this will end good for us.<end>
 
 =>q51
-Это точно. ::Он делает продолжительную паузу, после которой продолжает.:: Если подумать, быть может, это не такой уж плохой результат, в конце концов. Как только безликие узнают, что устройства здесь нет -- и мы им в этом поможем -- они погонятся за чортистами. Превосходно. ::Он хихикает.:: Чем дальше эта несчастная штуковина находится от Кор-Сити, тем лучше всё это закончится для нас.<end>
+Это точно. ::Он делает продолжительную паузу.:: Если подумать, быть может, это не такой уж плохой результат, в конце концов. Как только безликие узнают, что устройства здесь нет -- и мы им в этом поможем -- они погонятся за чортистами. Превосходно. ::Он хихикает.:: Чем дальше эта несчастная штуковина находится от Кор-Сити, тем лучше всё это закончится для нас.<end>
 
 =>a52_original
 Won't this affect your relationship with Coretech?<end>
@@ -384,9 +384,9 @@ He won't be an issue. The device is the problem, though. Even though we aren't o
 Luckily, we have undisputable evidence of it's location. Coretech scientist were seen entering an abandoned passage in the lower level of Core City. And, upon further inspection, JKK operatives confirmed this must be where they keep this device. I want you to go there and acquire it.<end>
 
 =>q59
-Он не будет проблемой. Устройство -- вот настоящая проблема. Хоть мы и не уверены в этом на сто процентов, мы думаем, что безликие здесь из-за него. И, если мы не вернём его им, я боюсь, что они пересилят нас. 
+Он не будет проблемой. Устройство -- вот настоящая проблема. Хоть мы и не уверены в этом на сто процентов, но мы думаем, что безликие здесь из-за него. И если мы не вернём его им, я боюсь, что они пересилят нас. 
 
-К счастью, у нас есть проверенная информация о его местоположении. Учёного КорТех заметили на входе в заброшенный проход на нижнем уровне Кор-Сити. И в ходе дальнейшего расследования, оперативники КБР подтвердили, что это должно быть то место, где они держат это устройство. Я хочу, чтобы вы отправились туда и заполучили его.<end>
+К счастью, у нас есть проверенная информация о его местоположении. Учёного КорТех заметили на входе в заброшенный проход на нижнем уровне Кор-Сити, и в ходе дальнейшего расследования, оперативники КБР подтвердили, что это должно быть то место, где они держат это устройство. Я хочу, чтобы вы отправились туда и заполучили его.<end>
 
 =>q60_original
 So, this is what we know so far: We've learned absolutely nothing from the Acid Hunters, which is an unfortunate fact. Nevertheless, Archibald is yet unaware who is the real murderer, and we intend to keep it that way.<end>
@@ -452,7 +452,7 @@ I understand everything.<end>
 Marvelous, I knew I could count on you. ::He smiles.:: This is what I've been told about finding the Acid Hunters: "Go into the sewers and find a large drain pipe, one a man can walk into. This large pipe has exits to different chambers, and one of them has a crack in the wall. Put your hand in the crack and you'll find a lever. Pull the lever, and the entrance to their lair will be revealed." <end>
 
 =>q70
-Чудесно, я знал, что могу рассчитывать на вас. ::Он улыбается.:: Вот что мне сообщили о местонахождении Кислотных охотников: «Иди в канализацию и найди большую сливную трубу, такую, где человек может пройти в полный рост. Из этой большой трубы можно попасть в несколько камер, и в одной из них имеется трещина в стене. Засунь руку в трещину, и ты найдёшь рычаг. Дёрни за рычаг, и откроется вход в их логово». <end>
+Чудесно, я знал, что могу рассчитывать на вас. ::Он улыбается.:: Вот, что мне сообщили о местонахождении Кислотных охотников: «Иди в канализацию и найди большую сливную трубу, такую, где человек может пройти в полный рост. Из этой большой трубы можно попасть в несколько камер, и в одной из них имеется трещина в стене. Засунь руку в трещину, и ты найдёшь рычаг. Дёрни за рычаг, и откроется вход в их логово». <end>
 
 =>q71_original
 I'm sure you'll use your skills to find them without problems.<end>
@@ -488,7 +488,7 @@ Where can I find them?<end>
 This is what I've been told about finding the Acid Hunters: "Go into the sewers and find a large drain pipe, one a man can walk into. This large pipe has exits to different chambers, and one of them has a crack in the wall. Put your hand in the crack and you'll find a lever. Pull the lever, and the entrance to their lair will be revealed." <end>
 
 =>q76
-Вот что мне сообщили о местонахождении Кислотных охотников: «Иди в канализацию и найди большую сливную трубу, такую, где человек может пройти в полный рост. Из этой большой трубы можно попасть в несколько камер, и в одной из них имеется трещина в стене. Засунь руку в трещину, и ты найдёшь рычаг. Дёрни за рычаг, и откроется вход в их логово». <end>
+Вот, что мне сообщили о местонахождении Кислотных охотников: «Иди в канализацию и найди большую сливную трубу, такую, где человек может пройти в полный рост. Из этой большой трубы можно попасть в несколько камер, и в одной из них имеется трещина в стене. Засунь руку в трещину, и ты найдёшь рычаг. Дёрни за рычаг, и откроется вход в их логово». <end>
 
 =>q77_original
 we caught a man who knows where they're hiding. <end>
@@ -506,7 +506,7 @@ What could be so important to force these men to kill each other?<end>
 Oh, it appears these *gentlemen,* and I do mean the Acid Hunters, had a strange device with them. They stole it or found it somewhere, it matters not, but both Miland and Edmund wanted it. A fight broke out, a gun was fired, and Edmund was soon dead. My daughter was with them at the time, and she explained to me that after that, Miland took this device with him.<end>
 
 =>q79
-О, оказалось, что эти *господа* -- я имею в виду Кислотных охотников -- имели с собой странное устройство. Они его украли или нашли его где-то, не имеет значения -- важно, что и Миланд и Эдмунд хотели его заполучить. Завязалась драка, прозвучал выстрел, и вскоре Эдмунд погиб. Моя дочь была с ними в этот момент, и она сказала мне, что именно Миланд в итоге забрал устройство.<end>
+О, оказалось, что эти *господа* -- я имею в виду Кислотных охотников -- имели с собой странное устройство. Они его украли или нашли его где-то -- не имеет значения, -- важно, что и Миланд и Эдмунд хотели его заполучить. Завязалась драка, прозвучал выстрел, и вскоре Эдмунд погиб. Моя дочь была с ними в этот момент, и она сказала мне, что именно Миланд в итоге забрал устройство.<end>
 
 =>a80_original
 What was that something?<end>
@@ -530,7 +530,7 @@ Never heard of them.<end>
 The Acid Hunters are a gang of scavengers that roam the Underrail. Nothing unusual... Well, we'll get to that, but the crucial thing is that they are not Edmund's murderers.<end>
 
 =>q83
-Кислотные охотники -- это банда мусорщиков, скитающаяся по Подземке. Ничего особенного... Ну, мы вернёмся к этому позже, главное в том, что это не они убили Эдмунда.<end>
+Кислотные охотники -- это банда мусорщиков, скитающихся по Подземке. Ничего особенного... Ну, мы вернёмся к этому позже, главное в том, что это не они убили Эдмунда.<end>
 
 =>a84_original
 Perhaps, but I'm not sure.<end>
@@ -560,7 +560,7 @@ Thank you. It's good to be appreciated.<end>
 It's nothing. Believe me. ::He smiles.:: $(context.player.Name)... I'm very glad you're here. I was looking for someone that can be trusted, that is honest and above all - a real human being. You now have full access to JKK's equipment merchant; in other words, Ola.<end>
 
 =>q88
-Не стоит благодарности. Поверьте. ::Он улыбается.:: $(context.player.Name)... я очень рад, что вы здесь. Я искал кого-то, кому можно доверять, кого-то честного и, прежде всего, настоящего человека. Теперь у вас есть полный доступ к продавцу снаряжения КБР; иными словами, Уле.<end>
+Не стоит благодарности. Поверьте. ::Он улыбается.:: $(context.player.Name)... я очень рад, что вы здесь. Я искал кого-то, кому можно доверять, кого-то честного и, прежде всего, настоящего человека. Теперь у вас есть полный доступ к продавцу снаряжения КБР -- иными словами, Уле.<end>
 
 =>a89_original
 So, about this reward...<end>
@@ -572,7 +572,7 @@ So, about this reward...<end>
 Yes, let's not get distracted. $(context.player.Name)... I'm very glad you're here. I was looking for someone that can be trusted, that is honest and above all - a real human being. You now have full access to JKK's equipment merchant; in other words, Ola.<end>
 
 =>q90
-Да, давайте не будем отвлекаться. $(context.player.Name)... я очень рад, что вы здесь. Я искал кого-то, кому можно доверять, кого-то честного и, прежде всего, настоящего человека. Теперь у вас есть полный доступ к продавцу снаряжения КБР; иными словами, Уле.<end>
+Да, давайте не будем отвлекаться. $(context.player.Name)... я очень рад, что вы здесь. Я искал кого-то, кому можно доверять, кого-то честного и, прежде всего, настоящего человека. Теперь у вас есть полный доступ к продавцу снаряжения КБР -- иными словами, Уле.<end>
 
 =>q91_original
 But first, allow me to congratulate you on your success in the Arena... what was it? $(context.playerArenaTitle)! Know that I have been watching your matches with great delight, and that I'm sure your performance as a JKK operative is as impressive as the one in the Arena.<end>
@@ -592,7 +592,7 @@ Thank you for your kindness.<end>
 And you, you fit that description. You've served JKK well so far, and now is time to give you your reward.<end>
 
 =>q93
-::Он улыбается.:: Благодарю вас за честность и преданность КБР. Вы знаете, как здесь тяжело вести дела, $(context.player.Name). Я имею в виду -- трансляции с Арены, ставки, ремонт оборудования, охрана, отлов зверей и транспортировка их на Арену... всему этому нужно управление. Но управление -- это ничто, если у вас нет людей, способных выполнить работу. 
+::Он улыбается.:: Благодарю вас за честность и преданность КБР. Вы знаете, как здесь тяжело вести дела, $(context.player.Name). Я имею в виду -- трансляции с Арены, ставки, ремонт оборудования, охрана, отлов зверей и транспортировка их на Арену... всему этому нужно управление. Но что есть управление, если у вас нет людей, способных выполнить работу. 
 
 И вы, -- вы как раз такой человек. Вы уже хорошо послужили КБР, и теперь настало время наградить вас.<end>
 
@@ -608,7 +608,7 @@ Cool? ::He smiles.:: Most casual response I've ever heard. I like it... I've hea
 And you, you fit that description. You've served JKK well so far, and now is time to give you your reward.<end>
 
 =>q95
-Круто? ::Он улыбается.:: Самый непринуждённый ответ, какой я когда-либо слышал. Мне нравится... Я многое о вас слышал. Вы знаете, как здесь тяжело вести дела, $(context.player.Name). Я имею в виду -- трансляции с Арены, ставки, ремонт оборудования, охрана, отлов зверей и транспортировка их на Арену... всему этому нужно управление. Но управление -- это ничто, если у вас нет людей, способных выполнить работу. 
+Круто? ::Он улыбается.:: Самый непринуждённый ответ, какой я когда-либо слышал. Мне нравится... Я многое о вас слышал. Вы знаете, как здесь тяжело вести дела, $(context.player.Name). Я имею в виду -- трансляции с Арены, ставки, ремонт оборудования, охрана, отлов зверей и транспортировка их на Арену... всему этому нужно управление. Но что есть управление, если у вас нет людей, способных выполнить работу. 
 
 И вы, -- вы как раз такой человек. Вы уже хорошо послужили КБР, и теперь настало время наградить вас.<end>
 
@@ -616,7 +616,7 @@ And you, you fit that description. You've served JKK well so far, and now is tim
 ::admiring a bottle of Northern King, a strong liquor you remember reading about along time ago; you also remember that its price had far too many zeros for your liking, despite the taste having been described as being worth it. He puts the bottle ::<end>
 
 =>q96
-::любуясь бутылкой Северного короля -- крепкого напитка, о котором вы читали давным-давно; вы также помните впечатление, что в цене многовато нулей, хотя по описаниям вкус того стоит. Он ставит бутылку ::<end>
+::, любуясь бутылкой Северного короля -- крепкого напитка, о котором вы читали давным-давно; вы также помните впечатление, что в цене многовато нулей, хотя по описаниям вкус того стоит. Он ставит бутылку, ::<end>
 
 =>q97_original
 Good to see you, $(context.player.Name). I have something important to discuss with you.<end>
@@ -646,7 +646,7 @@ About the Acid Hunters...<end>
 Ah. What did you discover?<end>
 
 =>q101
-Ах. Что ты обнаружил?<end>
+Ах. Что, вы обнаружили?<end>
 
 =>a102_original
 I've been to the research facility.<end>
@@ -670,13 +670,13 @@ How do I get to that research facility again?<end>
 Listen carefully this time: It's on the lower level, near an under-passages exit in Drop Zone. There, you will find a door that can be unlocked with the keycard I gave you.<end>
 
 =>q105
-Слушайте внимательно на этот раз: она на нижнем уровне, рядом с выходом из подземных проходов в Зону провала. Там вы найдёте дверь, которую можно открыть с помощью ключ-карты, что я дал вам.<end>
+Слушайте внимательно на этот раз: вход на нижнем уровне, рядом с выходом из подземных проходов в Зоне провала. Там вы найдёте дверь, которую можно открыть с помощью ключ-карты, что я дал вам.<end>
 
 =>q106_original
 It's that simple. ::He smiles.::<end>
 
 =>q106
-Настолько просто. ::Он улыбается.::<end>
+Очень просто. ::Он улыбается.::<end>
 
 =>a107_original
 How do I find the Acid Hunters again?<end>
@@ -688,13 +688,13 @@ How do I find the Acid Hunters again?<end>
 This is what I've been told about finding the Acid Hunters: "Go into the sewers and find a large drain pipe, one a man can walk into. This large pipe has exits to different chambers, and one of them has a crack in the wall. Put your hand in the crack and you'll find a lever. Pull the lever, and the entrance to their lair will be revealed." <end>
 
 =>q108
-Вот что мне сообщили о местонахождении Кислотных охотников: «Иди в канализацию и найди большую сливную трубу, такую, где человек может пройти в полный рост. Из этой большой трубы можно попасть в несколько камер, и в одной из них имеется трещина в стене. Засунь руку в трещину, и ты найдёшь рычаг. Дёрни за рычаг, и откроется вход в их логово». <end>
+Вот, что мне сообщили о местонахождении Кислотных охотников: «Иди в канализацию и найди большую сливную трубу, такую, где человек может пройти в полный рост. Из этой большой трубы можно попасть в несколько камер, и в одной из них имеется трещина в стене. Засунь руку в трещину, и ты найдёшь рычаг. Дёрни за рычаг, и откроется вход в их логово». <end>
 
 =>q109_original
 Happy hunting.<end>
 
 =>q109
-Счастливой охоты.<end>
+Удачной охоты.<end>
 
 =>a110_original
 Have you ever heard of the Acorn, a.k.a ACoNR?<end>
@@ -718,7 +718,7 @@ I'm afraid I haven't.<end>
 I don't know much about it myself, but from my understanding it's a highly valuable piece of technology that could serve our organization greatly.<end>
 
 =>a113
-Я сам$(#/а) не очень многое знаю об этом, но, насколько я понимаю, это очень ценная технология, которая может очень помочь нашей организации.<end>
+Я сам$(#/а) не очень многое знаю об нём, но насколько я понимаю, это очень ценная технология, которая может очень помочь нашей организации.<end>
 
 =>q114_original
 Oh. Interesting. <end>
@@ -730,13 +730,13 @@ Oh. Interesting. <end>
 I'm certain it would.<end>
 
 =>q115
-Я уверен, что так и будет.<end>
+Не сомневаюсь, что это возможно.<end>
 
 =>q116_original
 However: <end>
 
 =>q116
-Однако: <end>
+Однако... <end>
 
 =>q117_original
 The conversation we've had about the device the Tchortists took... Well, you see what that little thing has brought to this city. That... little piece of technology - all that trouble. 
@@ -744,9 +744,9 @@ The conversation we've had about the device the Tchortists took... Well, you see
 The consequences of its short stay will surely linger on for years to come.<end>
 
 =>q117
-Мы уже говорили про устройство, взятое чортистами... Что ж, вы видите, до чего довела этот город такая маленькая фитюлька. Такой... маленький кусочек технологии и... такие большие проблемы.
+Помните наш разговор об устройстве, которое похитили чортисты?.. Что ж, вы видели, до чего довела этот город такая маленькая фитюлька. Такой... маленький кусочек технологии -- и такие большие проблемы.
 
-Последствия его короткого пребывания здесь, несомненно, сохранятся на долгие годы.<end>
+Последствия его короткого пребывания здесь, несомненно, оставят след на долгие годы.<end>
 
 =>q118_original
 And this Acorn, it has the same air about it as the aforementioned. 
@@ -754,7 +754,7 @@ And this Acorn, it has the same air about it as the aforementioned.
 Yes... ::He pauses.::<end>
 
 =>q118
-И этот Жёлудь, от него исходит та же аура, как и от уже упомянутого.
+И этот Жёлудь -- от него исходит та же аура, как и от уже упомянутого.
 
 Да... ::Он делает паузу.::<end>
 
@@ -764,21 +764,21 @@ $(context.player.Name), keep this Acorn away from this city, at least for the ti
 ::He smiles.:: It's for the best. It's for the best.<end>
 
 =>q119
-$(context.player.Name), держи этот Жёлудь подальше от этого города, по крайней мере, пока. И особенно от остальных двоих.
+$(context.player.Name), унесите этот Жёлудь подальше из города, по крайней мере, пока. И особенно от остальных двоих.
 
-::Он улыбается.:: Так будет лучше. Намного лучше.<end>
+::Он улыбается.:: Так будет лучше. Лучше для всех.<end>
 
 =>q120_original
 But it'll have to wait. <end>
 
 =>q120
-Но придётся подождать. <end>
+Но с этим придётся подождать. <end>
 
 =>q121_original
 Finish your tasks - <end>
 
 =>q121
-Закончи свои дела - <end>
+Закончите свои дела -- <end>
 
 =>q122_original
 then we will discuss the Acorn. ::He smiles.::<end>
@@ -790,25 +790,25 @@ then we will discuss the Acorn. ::He smiles.::<end>
 After certain other matters have been dealt with - <end>
 
 =>q123
-После того как некоторые вопросы были рассмотрены - <end>
+После того как мы закончим некоторые другие дела -- <end>
 
 =>a124_original
 All I know is that it's somehow connected to some high-tech machines capable of traversing great distances, even reaching the Surface. It could serve our organization greatly.<end>
 
 =>a124
-Всё, что я знаю, это то, что он каким-то образом связан с некоторыми высокотехнологичными машинами, способными преодолевать большие расстояния, и даже выходить на поверхность. Это могло бы хорошо послужить нашей организации.<end>
+Всё, что я знаю, это то, что он имеет отношение к каим-то высокотехнологичным машинам, способным преодолевать большие расстояния и даже выходить на Поверхность. Он мог бы хорошо послужить нашей организации.<end>
 
 =>a125_original
 It seems to be a device capable of manufacturing highly advanced things, like objects and machinery. It could serve our organization greatly.<end>
 
 =>a125
-Кажется, это устройство, способное производить высокотехнологичные предметы, такие как устройства и машины. Оно может хорошо послужить нашей организации.<end>
+Кажется, это устройство, способное производить высокотехнологичные изделия, такие как устройства и машины. Оно может хорошо послужить нашей организации.<end>
 
 =>q126_original
 *Oh*. That is... very interesting. <end>
 
 =>q126
-*О*. Это... очень интересно. <end>
+*Оу.* Это... очень интересно. <end>
 
 =>a127_original
 It's a device capable of utilizing materials from its surroundings in order to construct complex objects and machinery. It could serve our organization greatly.<end>
@@ -826,7 +826,7 @@ It's a supercomputer capable of controlling nanobots that can use materials from
 Never mind. There was something else I wanted to ask you.<end>
 
 =>a129
-Забудь. Я хотел$(#/а) поговорить ещё кое о чём.<end>
+Забудьте. Я хотел$(#/а) поговорить ещё кое о чём.<end>
 
 =>q130_original
 Go ahead.<end>
@@ -850,7 +850,7 @@ I'm waiting.<end>
 Can we discuss the Acorn now?<end>
 
 =>a133
-Мы можем поговорить о Жёлуде сейчас?<end>
+Теперь мы можем поговорить о Жёлуде?<end>
 
 =>q134_original
 Yes, yes - the Acorn. <end>
@@ -862,7 +862,7 @@ Yes, yes - the Acorn. <end>
 Can you tell me how the Oligarchy came to be?<end>
 
 =>a135
-Можете рассказать мне, как появились олигархи?<end>
+Можете рассказать мне, откуда взялись олигархи?<end>
 
 =>q136_original
 Oh, that story started even before I came to Core City. Archie and Rupert both used to work for Biocorp, the New Biocorp, a supercorporation that owned nearly everything in Underrail. Internal problems - internal bleeding as I like to call it - weakened it and eventually lead to its slow demise. By the time the Underrail Protectorate came in for the kill, Biocorp was already standing over its grave... waiting to be pushed in.<end>
@@ -876,7 +876,7 @@ Moving on, several years into the future, I came to a place that's falling apart
 One of the reasons for the cease of fire was the shocking success of the Arena! Look at it now, it's marvelous, but then it was a just an open space for gangs to settle their differences. And - it was waiting for me. I knew what I had to do...<end>
 
 =>q137
-Переместимся на несколько лет вперёд, когда я пришёл в этот разваливавшийся на части город. Затянувшийся конфликт оставил шрамы на каждом кирпиче и камне этого некогда великого города, но, к счастью, когда всё уже было на грани краха, КорТех и Преторианская служба безопасности решили заключить соглашение. О да, сегодня об этом нечасто услышишь, но не *только* бунтовщики и банды были в ответе за годы беспорядков. Две воюющие организации держали друг друга за горло, боролись за власть, и при этом громили всё, что их окружало.
+Переместимся на несколько лет вперёд, когда я пришёл в этот разваливавшийся на части город. Затянувшийся конфликт оставил шрамы на каждом кирпиче и камне этого некогда великого города, но к счастью, когда всё уже было на грани краха, КорТех и Преторианская служба безопасности решили заключить соглашение. О да, сегодня об этом нечасто услышишь, но не *только* бунтовщики и банды были в ответе за годы беспорядков. Две воюющие организации держали друг друга за горло, боролись за власть, и при этом громили всё, что их окружало.
 
 Одной из причин прекращения огня послужил невероятный успех Арены! Посмотрите на неё сейчас -- она изумительна, но тогда это было просто открытое пространство, где банды решали свои разногласия. И она ждала меня. Я знал, что нужно было делать...<end>
 
@@ -886,7 +886,7 @@ I had some connections, some money and I saw the potential. First, we started br
 I decided to spice it up a little, you know. Let's bring in some exotic animals, let's make it glamorous, let's make it the biggest thing ever. And it did become just that. Even with the Faceless knocking at our door, the people haven't stopped coming.<end>
 
 =>q138
-У меня было несколько связей, немного денег, и я увидел возможность. Сначала мы начали транслировать матчи! И толпа пришла в дикий восторг! Люди хлынули в Кор-Сити, чтобы насладиться кровавой бойней, и принесли деньги. Арена росла, наш бизнес рос, и со временем мы стали самыми влиятельными людьми в Кор-Сити. 
+У меня были нужные связи, немного денег, и я увидел возможность. Начали мы с того, что стали транслировать матчи! И толпа пришла в дикий восторг! Люди хлынули в Кор-Сити, чтобы насладиться кровавой бойней, и принесли деньги. Арена росла, наш бизнес рос, и со временем мы стали самыми влиятельными людьми в Кор-Сити. 
 
 Я решил немного оживить зрелище, знаете ли. Давайте привезём экзотических животных, сделаем всё эффектно, создадим самое большое шоу всех времён. И у меня получилось. Даже когда безликие на пороге, люди не перестали приходить.<end>
 
@@ -896,7 +896,7 @@ I decided to spice it up a little, you know. Let's bring in some exotic animals,
 We can only make this city even better, trust me, but that requires some... intervention from time to time.<end>
 
 =>q139
-::Он смеётся.:: Посмотрите на нас сейчас. Каждый олигарх имеет свои собственные войска; оперативники, агенты, бойцы -- как их ни называй. 
+::Он смеётся.:: Посмотрите на нас сейчас. Каждый олигарх имеет свои собственные войска: оперативники, агенты, бойцы -- как их ни называй. 
 
 Мы можем сделать этот город ещё лучше, поверьте мне, но это требует некоторого... вмешательства, время от времени.<end>
 

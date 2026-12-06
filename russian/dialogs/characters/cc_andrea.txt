@@ -4,9 +4,9 @@
 What? I mean, good day... and how may I help you?<end>
 
 =>q1
-::Вы останавливаетесь перед длинной стойкой, такой же грязной, как земля под вашими ногами, и глядите на стоящую за ней женщину. С какой стороны ни посмотри, глубокие морщины на её лице говорят об усталости, и, после значительной паузы, она приветствует вас растерянным взглядом, который еле выползает из-под её тяжёлых век, после чего следует вербальное представление. В конце концов ей удаётся произнести нужные слова.::
+::Вы останавливаетесь перед длинной стойкой, такой же грязной, как земля под вашими ногами, и глядите на стоящую за ней женщину. Глубокие морщины на её лице говорят об усталости, и после значительной паузы, она приветствует вас растерянным взглядом, который еле выползает из-под тяжёлых век, после чего ей не сразу удаётся произнести нужные слова.::
 
-Чего? То есть, добрый день... и как я могу вам помочь?<end>
+Чего?.. То есть, добрый день... и как я могу вам помочь?<end>
 
 =>q2_original
 <end>
@@ -30,7 +30,7 @@ Um, yeah, congratulations. ::She yawns.:: That was a good run. Here is your mone
 You are one of the rare ones who get to take their money. ::A short delay ensues.:: Um, what I meant was - have a nice day.<end>
 
 =>q5
-Вы один из немногих, кто возвращается за деньгами. ::Следует короткая пауза.:: М-м-м, ну то есть я имею в виду -- хорошего дня.<end>
+Вы один из немногих, кто возвращается за деньгами. ::Следует короткая пауза.:: М-м-м, ну, то есть я имею в виду -- хорошего дня.<end>
 
 =>a6_original
 I'm ready to start the Gauntlet.<end>
@@ -120,13 +120,13 @@ Um, it all goes like this: The Gauntlet itself is composed of multiple rooms con
 That's the fun part. Right? Um, anyway, the objective is to go through all those rooms and get to the end before other runners do, and stuff like that. Also, you can't use your own gear; you get to pick from the lockers at the start what you want to use. You can use what you find during your run, though.<end>
 
 =>q18
-Так интереснее. Да? М-м-м, в любом случае, задача -- пройти через все эти комнаты и добраться до конца раньше остальных, ну и всё такое. А ещё нельзя использовать собственное снаряжение, перед началом забега можете взять из шкафчиков всё, что вам может потребоваться. И, конечно же, вы можете использовать и то, что найдёте по дороге.<end>
+Так интереснее. Да? М-м-м, в любом случае, задача -- пройти через все эти комнаты и добраться до конца раньше остальных, ну и всё такое. А ещё нельзя использовать собственное снаряжение, перед началом забега можете взять из шкафчиков всё, что вам может потребоваться. И конечно же, вы можете использовать и то, что найдёте по дороге.<end>
 
 =>q19_original
 Oh, yeah, the more time you spend in one room, the more difficult next ones will become. *But,* in some rooms you can find keys which you can use during the final stretch, um, the final room, to unlock doors which enable you to use shortcuts to the end. So it's up to you to choose the way you run the Gauntlet.<end>
 
 =>q19
-Ах да, чем больше времени проводишь в одной комнате, тем сложнее будет следующая. *Но* в некоторых комнатах есть ключи, которые можно использовать на последнем отрезке, м-м-м, в последней комнате. Они открывают двери, через которые можно срезать путь к финишу. Так что вы сами решаете, каким образом проходить Смертельный забег.<end>
+Ах да, чем больше времени проводишь в одной комнате, тем сложнее будет следующая. *Но* в некоторых комнатах есть ключи, которые можно использовать на последнем отрезке, м-м-м, в последней комнате. Они открывают двери, через которые можно срезать путь к финишу. Так что, вы сами решаете, каким образом проходить Смертельный забег.<end>
 
 =>q20_original
 And that's it. You get to the end, pull the lever, other runners die, you live. If someone else gets there first, that someone lives and you die. Um, so do you have more questions or are you ready to start? We need only one more runner.<end>
@@ -138,7 +138,7 @@ And that's it. You get to the end, pull the lever, other runners die, you live. 
 Are you the gladiator Lanista called about? Um, $(context.playerArenaTitle)?<end>
 
 =>q21
-Это вы тот гладиатор, по поводу которого звонил Ланиста? М-м-м, $(context.playerArenaTitle)?<end>
+Это вы тот гладиатор, по поводу которого звонил Ланиста? М-м-м... $(context.playerArenaTitle)?<end>
 
 =>a22_original
 Yes, I am.<end>
@@ -162,7 +162,7 @@ Um, I don't know how familiar you are with how a run, through the Gauntlet that 
 I guess I'm not famous enough. Yes, I am the one.<end>
 
 =>a25
-Полагаю, я не недостаточно знаменит$(#/а). Да, это точно я.<end>
+Пожоже, я недостаточно знаменит$(#/а). Да, это точно я.<end>
 
 =>q26_original
 Guess not, let me just, um, one second. ::She goes through several papers.:: Damn it, um, oh, here it is.<end>
@@ -222,13 +222,13 @@ Um, it all goes like this: The Gauntlet itself is composed of multiple rooms con
 That's the fun part. Right? Um, anyway, the objective is to go through all those rooms and get to the end before other runners do, and stuff like that. Also, you can't use your own gear; you get to pick from the lockers at the start what you want to use. You can use what you find during your run, though.<end>
 
 =>q35
-Так интереснее. Да? М-м-м, в любом случае, задача -- пройти через все эти комнаты и добраться до конца раньше остальных, ну и всё такое. А ещё нельзя использовать собственное снаряжение, перед началом забега можете взять из шкафчиков всё, что вам может потребоваться. И, конечно же, вы можете использовать и то, что найдёте по дороге.<end>
+Так интереснее. Да? М-м-м, в любом случае, задача -- пройти через все эти комнаты и добраться до конца раньше остальных, ну и всё такое. А ещё нельзя использовать собственное снаряжение, перед началом забега можете взять из шкафчиков всё, что вам может потребоваться. И конечно же, вы можете использовать и то, что найдёте по дороге.<end>
 
 =>q36_original
 Oh, yeah, the more time you spend in one room, the more difficult next ones will be. Will be, but in some rooms you can find keys which you can use during the final strech, um, the final room, to unlock doors and use shortcuts. So it's up to you to choose how you run the Gauntlet.<end>
 
 =>q36
-Ах да, чем больше времени проводишь в одной комнате, тем сложнее будет следующая. *Но* в некоторых комнатах есть ключи, которые можно использовать на последнем отрезке, м-м-м, в последней комнате. Они открывают двери, через которые можно срезать путь к финишу. Так что вы сами решаете, каким образом проходить Смертельный забег.<end>
+Ах да, чем больше времени проводишь в одной комнате, тем сложнее будет следующая. *Но* в некоторых комнатах есть ключи, которые можно использовать на последнем отрезке, м-м-м, в последней комнате. Они открывают двери, через которые можно срезать путь к финишу. Так что, вы сами решаете, каким образом проходить Смертельный забег.<end>
 
 =>q37_original
 And that's it. You get to the end, pull the lever, other runners die, you live. If someone else gets there first, that someone lives and you die. That's really all there is to it.<end>
@@ -240,7 +240,7 @@ And that's it. You get to the end, pull the lever, other runners die, you live. 
 What is the reward for completing the Gauntlet?<end>
 
 =>a38
-Какая награда за победу в Смертельном забеге?<end>
+Какова награда за победу в Смертельном забеге?<end>
 
 =>q39_original
 Didn't I mention this? Um, it's two thousand charons. That's *two* *thousand.*<end>

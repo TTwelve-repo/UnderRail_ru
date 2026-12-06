@@ -14,7 +14,7 @@ Yup, that's me.<end>
 Good, I've been waiting here for an hour or so; thought you weren't gonna show up... Anyway, as I mentioned, I have an important message for you.<end>
 
 =>q3
-Отлично, я жду вас здесь уже порядка часа, думал, что вы уже не появитесь... В любом случае, как я уже сказал, у меня есть для вас важное сообщение.<end>
+Отлично, я жду вас здесь уже порядка часа, -- думал, что вы уже не появитесь... Так вот, как я уже сказал, у меня есть для вас важное сообщение.<end>
 
 =>q4_original
 <end>
@@ -50,7 +50,7 @@ See you around then. Goodbye.<end>
 Thank you. Here's a charon for your troubles. ::Give him one charon.::<end>
 
 =>a9
-Спасибо. Вот вам харон за ваши услуги. ::Дать ему один харон.::<end>
+Спасибо. Вот харон за ваши услуги. ::Дать ему один харон.::<end>
 
 =>q10_original
 I don't ne-- ::He takes the charon.:: Thank you very much! Have a nice day.<end>
@@ -68,13 +68,13 @@ Goodbye.<end>
 Joseph Harlan from Coretech wishes to speak with you. The matter is very important and you should go to him without delay.<end>
 
 =>q12
-Джозеф Арлан из КорТех желает поговорить с вами. У него к вам есть очень важное дело, и вы должны направиться к нему без промедления.<end>
+Джозеф Арлан из КорТех желает поговорить с вами. У него к вам есть очень важное дело, посетите его без промедления.<end>
 
 =>q13_original
 Ola Halidorson from JKK wishes to speak with you. The matter is very important and you should go to him without delay.<end>
 
 =>q13
-Ула Халидорсон из КБР желает поговорить с вами. У него к вам есть очень важное дело, и вы должны направиться к нему без промедления.<end>
+Ула Халидорсон из КБР желает поговорить с вами. У него к вам есть очень важное дело, посетите его при первой возможности.<end>
 
 =>a14_original
 That's me, but you can also call me $(context.playerArenaTitle). I'm a gladiator.<end>
@@ -86,7 +86,7 @@ That's me, but you can also call me $(context.playerArenaTitle). I'm a gladiator
 Don't you recognize me? I'm $(context.player.Name), also known as $(context.playerArenaTitle) - the mighty Invictus. Speak, little man - what is this message you have for me, hm?<end>
 
 =>a15
-Разве ты не узнаёшь меня? Я $(context.player.Name), также известн$(#ый/ая) как $(context.playerArenaTitle) могущественный инвиктус. Говори, маленький человек, что там у тебя за сообщение, хм-м?<end>
+Разве ты не узнаёшь меня? Я $(context.player.Name), также известн$(#ый/ая) как $(context.playerArenaTitle), могущественный инвиктус. Говори, маленький человек, что там у тебя за сообщение, хм-м?<end>
 
 =>q16_original
 I'm sorry, please don't be mad. It's just a habit, I... I recognized you right away! As I mentioned, I have a message for you, Invictus.<end>

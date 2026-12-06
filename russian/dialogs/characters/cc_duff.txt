@@ -24,7 +24,7 @@ You like this? It's hardcore, huh? Yeah, it is! You know it, $(#man/sister).<end
 
 Йоу, эй, ты! $(#Чувак/Сестра), йоу! Узнаёшь меня?
 
-::Теперь ещё более увешанный побрякушками, Дафф красуется перед вами в новом образе: на нём новые кроссовки, с виду очень лёгкие и удобные; качественные штаны и костюм из кожи пещерника -- возможно, слишком тесные местами; кожаный пояс с простой, но стильной металлической пряжкой; чёрная рубашка; и наконец, цепь на шее, судя по всему, сделанная из сверхстали. Даже его ирокез аккуратно подстрижен.::
+::Теперь ещё более увешанный побрякушками, Дафф красуется перед вами в новом образе: на нём новые кроссовки, с виду очень лёгкие и удобные; качественные штаны и костюм из кожи пещерника -- возможно, слишком тесные местами; кожаный пояс с простой, но стильной металлической пряжкой; чёрная рубашка и наконец цепь на шее, судя по всему, сделанная из сверхстали. Даже его ирокез аккуратно подстрижен.::
 
 Нравится прикид? Хардкор, да? Ещё какой! Не спорь, $(#мужик/сестра).<end>
 
@@ -46,9 +46,9 @@ While we're here, I wanna... well, I wanted to thank you. I've thought about wha
 Now, who thought that robbing some squeezer would have such a happy ending, huh? ::He laughs.:: So, thanks again... eh, um, what's your name?<end>
 
 =>q6
-Раз уж мы встретились, я хотел... ну, я хотел поблагодарить тебя. Я думал о том, что тогда было, и... э... Каким-то большим людям нужна была эта штука, да? Толстым крысам с кучей денег, которые бы нас скорее в Зону отправили за так. Но ты этого не сделал$(#/а). Ты не позвал$(#/а) отряд убийц или типа того. Вместо этого ты купил$(#/а) её у нас, дал$(#/а) нам *кучу* денег и оставил$(#/а) нас в покое. Я это уважаю. Я бы сделал наоборот, но я... ::Он не договаривает и пожимает плечами.::
+Раз уж мы встретились, я хотел... ну, я хотел поблагодарить тебя. Я думал о том, что тогда было, и... э... Каким-то большим людям нужна была эта штука, да? Толстым крысам с кучей денег, которые бы нас скорее в зону отправили за так. Но ты этого не сделал$(#/а). Ты не позвал$(#/а) отряд убийц или типа того. Вместо этого ты купил$(#/а) её у нас, дал$(#/а) нам *кучу* денег и оставил$(#/а) нас в покое. Я это уважаю. Я бы сделал наоборот, но я... ::Он не договаривает и пожимает плечами.::
 
-Вот кто бы мог подумать, что ограбление какого-то кретина будет иметь такой счастливый конец, а? ::Он смеётся.:: Так что ещё раз спасибо... э, хм, как тебя зовут?<end>
+Вот кто бы мог подумать, что ограбление какого-то кретина будет иметь такой счастливый конец, а? ::Он смеётся.:: Так что, ещё раз спасибо... э, хм, как тебя зовут?<end>
 
 =>a7_original
 $(context.player.Name).<end>
@@ -106,13 +106,13 @@ Sure. Drop by whenever you like.<end>
 Hardcore. I'll talk with the girls. Damn... we got neighbors that ain't scared we're gonna zone them out. How awesome is that, huh?<end>
 
 =>q15
-Хардкор. Я расскажу девочкам. Блин... у нас есть соседи, которые не боятся, что мы их в Зону отправим. Разве не круто, а?<end>
+Хардкор. Я расскажу девочкам. Блин... у нас есть соседи, которые не боятся, что мы их в зону отправим. Разве не круто, а?<end>
 
 =>a16_original
 So you left the Zone for good?<end>
 
 =>a16
-Так вы насовсем ушли из Зоны?<end>
+Так, вы насовсем ушли из Зоны?<end>
 
 =>q17_original
 ::He nods.:: I feel like a proper citizen now. I got tired of all the scavenging, robbing and zoning out. Gotta think of the girls too. They're hardcore in their own right, but they're still women. Maybe I'll get a job or something. <end>
@@ -172,7 +172,7 @@ Hold on one more second. ::He pauses, looks you straight in the eye and speaks.:
 So what do you say, girl, huh? You like the idea?<end>
 
 =>q25
-Погоди ещё секунду. ::Он замолкает, смотрит вам прямо в глаза и говорит.:: Э, если тебе интересно... может, ты могла бы, знаешь, присоединиться ко мне и девочкам. Даффа хватит на ещё одну женщину. ::Он улыбается.:: А, а, и ни о чём не беспокойся -- другие девочки не будут ревновать. Ну... может быть, Присцилла поначалу, но если она смогла принять Светлану, то примет и тебя.
+Погоди ещё секунду. ::Он замолкает, смотрит вам прямо в глаза и говорит: ::Э, если тебе интересно... может, ты могла бы, знаешь, присоединиться ко мне и девочкам. Даффа хватит на ещё одну женщину. ::Он улыбается.:: А, а, и ни о чём не беспокойся -- другие девочки не будут ревновать. Ну... может быть, Присцилла поначалу, но если она смогла принять Светлану, то примет и тебя.
 
 Так, что скажешь, девушка, а? Как тебе такая идея?<end>
 
@@ -186,7 +186,7 @@ You are not my type.<end>
 Can't zone out a man for trying, huh? ::He laughs.:: Duff doesn't mind. Yeah.<end>
 
 =>q27
-Не отправишь же ты меня в Зону за вопрос, а? ::Он смеётся.:: Дафф не возражает. Не-а.<end>
+Не отправишь же ты меня в зону за вопрос, а? ::Он смеётся.:: Дафф не возражает. Не-а.<end>
 
 =>q28_original
 Well, see ya. Stay hardcore. <end>
@@ -198,7 +198,7 @@ Well, see ya. Stay hardcore. <end>
 ::He then turns toward the crispy, moist meat as it rotates so tantalizingly right before his eyes.:: That's the stuff. No more stinking barrel soup for ol' Duffie.<end>
 
 =>q29
-::Затем он разворачивается к шкварчащему сочному куску мяса, который дразняще вращается перед его глазами.:: Вот это вещь. Никакого больше вонючего супа из бочки для старины Даффи.<end>
+::Затем он разворачивается к шкворчащему сочному куску мяса, который дразняще вращается перед его глазами.:: Вот это вещь. Никакого больше вонючего супа из бочки для старины Даффи.<end>
 
 =>a30_original
 I'll think about it.<end>
@@ -310,7 +310,7 @@ Who paid you to wear that?<end>
 ::He scratches his mohawk.:: Huh? ::He stares at you some more, then replies.:: Oh, I dig. You did, $(#man/sister)! It's hardcore, right?<end>
 
 =>q47
-::Он чешет свой ирокез.:: А? ::Он некоторое время смотрит на вас, затем отвечает.:: А, въехал. Ты заплатил$(#/а), $(#мужик/сестра)! Хардкор, да?<end>
+::Он чешет свой ирокез.:: А? ::Он некоторое время смотрит на вас, затем отвечает: ::А, въехал. Ты заплатил$(#/а), $(#мужик/сестра)! Хардкор, да?<end>
 
 =>a48_original
 Where are your ladies? Did they leave you because of the horrible outfit?<end>
@@ -322,7 +322,7 @@ Where are your ladies? Did they leave you because of the horrible outfit?<end>
 What!? No, they're waiting for me to grab some food. I mean... I just wanted to say hi, and what do you do? You insult me. If this here was the Zone I'd... ::He takes a glimpse around him before continuing.:: But no, I owe you, so how about you just drop off, huh? Alright? Hardcore. ::He turns his back to you.::<end>
 
 =>q49
-Что?! Не, они меня ждут, пока я за хавкой вышел. В смысле... Я только хотел поздороваться, а ты что? Ты меня оскорбляешь. Если б мы щас были в Зоне, я б... ::Он оглядывается вокруг, прежде чем продолжить.:: Но нет, я у тебя в долгу, так что давай ты просто провалишься, а? Ладно? Хардкор. ::Он разворачивается к вам спиной.::<end>
+Что?! Не, они меня ждут, пока я за хавкой вышел. В смысле... Я только хотел поздороваться, а ты что? Ты меня оскорбляешь. Если б мы щас были в Зоне, я б... ::Он оглядывается вокруг.:: Но нет, я у тебя в долгу, так что давай ты просто провалишься, а? Ладно? Хардкор. ::Он разворачивается к вам спиной.::<end>
 
 =>a50_original
 Did you just tell me to drop off? You want me to take all those fine coins back, punk?<end>
@@ -380,7 +380,7 @@ You mistook me for someone else. Goodbye.<end>
 Ooooooh. I see. Yeah, I get it, I get it. ::He looks around, then quickly whispers at you before turning his back toward you.:: Thank you, uh, stranger. Bye.<end>
 
 =>q58
-А-а-а-а. Я понял. Да, дошло, дошло. ::Он оглядывается, потом быстро шепчет вам, прежде чем обернуться обратно.:: Спасибо, э, незнаком$(#ец/ка). Пока.<end>
+А-а-а-а. Я понял. Да, дошло, дошло. ::Он оглядывается, потом быстро шепчет вам, прежде чем отвернуться: ::Спасибо, э, незнаком$(#ец/ка). Пока.<end>
 
 =>a59_original
 I don't know you.<end>
@@ -416,7 +416,7 @@ No more barrel soup for Duff and the girls.<end>
 I saw this old, filthy zoner dumpster diving near our new place. Vermin.<end>
 
 =>q64
-Видел такого старого грязного зонера в мусорке около нашего нового дома. Свинья.<end>
+Видел такого старого грязного зонера в мусорке около нашего нового дома. Паразит.<end>
 
 =>q65_original
 I can now take the train the normal way. No more hanging from the side.<end>
@@ -502,7 +502,7 @@ I guess you are... ow, not a bad fist fighter after all, huh? ::He turns to the 
 Let $(#him/her) go, girls. Ow... I think I'm gonna need some rest.<end>
 
 =>q78
-Похоже, что ты, ох, всё-таки умеешь драться, а? ::Он поворачивается к трём женщинам.:: Успокойтесь девочки, сделка есть сделка, и я человек слова. Вот, держи, пожалуйста. ::Он даёт вам ДВД.:: 
+Похоже, что ты, ох, всё-таки умеешь драться, а? ::Он поворачивается к трём женщинам.:: Успокойтесь девочки, сделка есть сделка, и я человек слова. Вот, держи, забирай. ::Он даёт вам ДВД.:: 
 
 Пусть идёт, девочки. Ой... мне надо присесть.<end>
 
@@ -544,7 +544,7 @@ Duffie, $(#he/she)'s gotta be talkin' about that whatever-it's-called ya took fr
 ::He laughs.:: Yes, I remember the guy. What a meathead. So, is that what you're after? This, huh? ::He produces a peculiar, high-tech device.::<end>
 
 =>q84
-::Он смеётся.:: Да, я помню этого парня. Такой придурок. Так это ты ищешь? Это, да? ::Он показывает вам любопытное высокотехнологичное устройство.::<end>
+::Он смеётся.:: Да, я помню этого парня. Такой придурок. Так, это ты ищешь? Это, да? ::Он показывает вам любопытное высокотехнологичное устройство.::<end>
 
 =>a85_original
 Yeah, that appears to be it.<end>
@@ -876,7 +876,7 @@ Ya can dominate $(#his/her) butt, Duffie! Yer the best! <end>
 ::She laughs.:: Yeah, dominate this pipeworker!<end>
 
 =>q136
-::Она смеётся.:: Да, доминируй эт$(#ого/у) трубочист$(#а/ку)!<end>
+::Она смеётся.:: Да, задоминируй эт$(#ого/у) трубочист$(#а/ку)!<end>
 
 =>q137_original
 Girls, calm down - calm down. You! ::He points his finger at you.:: Why would you want to fight me?<end>
@@ -936,7 +936,7 @@ Five hundred charons<end>
 Hmm, I don't know... That sounds like some decent coin, actually.<end>
 
 =>q146
-Хм, я не знаю... неплохие деньги, конечно.<end>
+Хм-м, я не знаю... неплохие деньги, конечно.<end>
 
 =>q147_original
 Duffie, look at $(#him/her). Ya can get more coins than that! Ya deserve it.<end>
@@ -1080,7 +1080,7 @@ So long.<end>
 =>q169
 ::Он смеётся.:: Я до сих пор не могу в это поверить! Это хардкор. ::Он продолжает смеяться.::
 
-Теперь мне надо назад посмотреть на Арену, просто, чтобы успокоиться немного. 
+Теперь... мне надо посмотреть Арену, просто чтобы успокоиться немного. 
 
 Пока!<end>
 
@@ -1118,7 +1118,7 @@ Just get on with it, will you? I'm gonna miss the freakin' match.<end>
 ::He laughs.:: Yes, I remember the guy. What a meathead. So, is that what you're after? This, huh? ::He searches for the device, but he can't seem to find it.:: Where is that thing? I had it right here!<end>
 
 =>q175
-::Он смеётся.:: Да, я помню этого парня. Такой придурок. Так это ты ищешь? Это, да? ::Он ищет устройство, но не может найти его.:: Куда подевалась эта штука? Она была здесь!<end>
+::Он смеётся.:: Да, я помню этого парня. Такой придурок. Так, это ты ищешь? Это, да? ::Он ищет устройство, но не может найти его.:: Куда подевалась эта штука? Она была здесь!<end>
 
 =>a176_original
 I need that device you stole from Luben.<end>
@@ -1130,7 +1130,7 @@ I need that device you stole from Luben.<end>
 Stole what from who, huh?<end>
 
 =>q177
-Украл у кого, что, а?<end>
+Что у кого, что, а?<end>
 
 =>q178_original
 Huh? The match is on, talk fast.<end>
