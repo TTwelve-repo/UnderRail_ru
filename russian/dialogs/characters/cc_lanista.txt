@@ -7,7 +7,7 @@ L-Look at me - I'm completely bamboozled! What you did was... amazing! Brutal! H
 =>q1
 Вау, вау, ВАУ! Я... ::Он замолкает.:: Я... понятия не имею, что сейчас сказать. Карнифекс? Что? Когда? Эм-м... ты убил$(#/а) моего любимого гладиатора! Я... я...
 
-Посмотри на меня -- я совершенно сбит с толку! Это было потрясающе! Зверски! Хардкорно! ::Он делает паузу.:: И... Похоже, что мне придётся привыкать называть тебя инвиктусом. Блин...
+Посмотри на меня -- я совершенно сбит с толку! Это было потрясающе! Зверски! Хардкорно! ::Он делает паузу.:: И... похоже, что мне придётся привыкать называть тебя инвиктусом. Блин...
 <end>
 
 =>q2_original
@@ -36,7 +36,7 @@ You want more? ::He smiles.:: A true gladiator! But there is nothing available a
 Few are willing to fight the Invictus, and considering you dominated a fair number of the top gladiators in such a short time... You get some rest and enjoy your success for a while. Time for new matches will come, don't worry.<end>
 
 =>q5
-Немного желающих биться с инвиктусом, учитывая, что ты победил$(#/а) многих лучших гладиаторов. Отдохни пока и насладись своим успехом. Время новых боёв придёт, не волнуйся.<end>
+Не слишком много желающих биться с инвиктусом, учитывая, что ты победил$(#/а) многих лучших гладиаторов. Отдохни пока и насладись своим успехом. Время новых боёв придёт, не волнуйся.<end>
 
 =>q6_original
 <end>
@@ -54,7 +54,7 @@ I'm ready to battle Dread Lord.<end>
 This is it, $(context.player.Name): The time has come for you to become the Invictus! I'm not gonna give you some cliche speech before the match, I'm just gonna say this: Get in there - and dominate!<end>
 
 =>q8
-Вот оно, $(context.player.Name) пришло время тебе стать инвиктусом! Я не буду говорить громких слов перед матчем. Я просто скажу: иди и одержи верх!<end>
+Вот оно, $(context.player.Name) пришло время тебе стать инвиктусом! Я не буду говорить громких слов перед матчем. Я просто скажу: иди и доминируй!<end>
 
 =>a9_original
 ::Start the match.::<end>
@@ -90,7 +90,7 @@ Oh, and you're on prime time now. Make sure to, I dunno, entertain the crowd.<en
 Next opponent is... Master Exploder! Now, this is your first fight as a gladiator so keep calm and, I dunno, dominate him! Ready to go $(context.playerArenaTitle)?<end>
 
 =>q14
-Следующий противник... Мастер-Детонатор! Это твой первый бой как гладиатора, так что сохраняй спокойствие и, я не знаю, одолей его! Ты готов$(#/а), $(context.playerArenaTitle)?<end>
+Следующий противник... Мастер-Детонатор! Это твой первый бой как гладиатора, так что сохраняй спокойствие и, я не знаю, задоминируй его! Ты готов$(#/а), $(context.playerArenaTitle)?<end>
 
 =>a15_original
 ::Start the match.::<end>
@@ -102,7 +102,7 @@ Next opponent is... Master Exploder! Now, this is your first fight as a gladiato
 This guy is no halfwit, believe me! Chemical Agent is his name, and if you've seen any of his fights you know only a pile of melted goo remains of his opponents once he's done with them. But, don't let that scare you! You can do this.<end>
 
 =>q16
-Этот парень не дурень, поверь! Химикат его имя, и, если ты видел$(#/а) его бои, ты знаешь, что когда он расправляется со своими противниками, то от них остаётся лишь лужа расплавленной слизи. Но не позволяй этому напугать тебя! Ты сможешь уделать его.<end>
+Этот парень не дурень, поверь! Химикат его имя, и если ты видел$(#/а) его бои, ты знаешь, что когда он расправляется со своими противниками, то от них остаётся лишь лужа расплавленной слизи. Но не позволяй этому напугать тебя! Ты сможешь уделать его.<end>
 
 =>a17_original
 ::Start the match.::<end>
@@ -120,7 +120,7 @@ I have some news for you: The death of Chemical Agent caused some serious ruckus
 Anyhow, you're up against the Surgeon. Now this guy can be described as, I dunno - a freakin' psychopath! You think the fans are the only bloodthirsty maniacs around here? Think again, $(context.playerArenaTitle)...<end>
 
 =>q19
-В любом случае, твой противник -- Хирург. Этого парня можно охарактеризовать... я не знаю, как долбаного психопата! Ты думаешь, что это здешние болельщики -- кровожадные маньяки? Подумай ещё раз, $(context.playerArenaTitle)...<end>
+В любом случае, твой противник -- Хирург. Этого парня можно охарактеризовать... я не знаю -- как долбаного психопата! Ты думаешь, что это здешние болельщики -- кровожадные маньяки? Подумай ещё раз, $(context.playerArenaTitle)...<end>
 
 =>a20_original
 ::Start the match.::<end>
@@ -132,7 +132,7 @@ Anyhow, you're up against the Surgeon. Now this guy can be described as, I dunno
 Hey, you're up against Zap. Now that guy is one nasty zoner, let me tell you that! He just dominated his way through anything with a pulse! If that wasn't enough - he brought a plasma sentry with him and, I dunno - dominated some more! But he's not better than you, so go in there and waste the pipeworker and send his junkbots to the scrapyard.<end>
 
 =>q21
-Эй, против тебя будет Трах. Этот парень -- весьма неприятный зонер, позволь тебе сказать! Он просто задоминировал всех на своём пути! Как будто этого было недостаточно, он притащил с собой плазменного стража, и, я не знаю, стал доминировать ещё больше! Но он не опаснее чем ты, так что идти туда и завали этого трубочиста и отправь его хламоботов на свалку.<end>
+Эй, против тебя будет Трах. Этот парень -- весьма неприятный зонер, позволь тебе сказать! Он просто задоминировал всех на своём пути! Как будто этого было недостаточно, он притащил с собой плазменного стража и, я не знаю, стал доминировать ещё больше! Но он не опаснее чем ты, так что идти туда и завали этого трубочиста и отправь его хламоботов на свалку.<end>
 
 =>a22_original
 ::Start the match.::<end>
@@ -222,7 +222,7 @@ He used to be a pretty good gladiator back in the day, but then he really starte
 He's not a prime time fighter anymore... He has dropped down to fighting halfwits lik-- khm, challengers like you. If you dominate him, you might just put yourself under the spotlight.<end>
 
 =>q36
-Он больше не боец для прайм-тайм... он скатился до драк с дурнями.. кхм, претендентами вроде тебя. Если ты возьмёшь над ним верх, то сможешь привлечь к себе внимание.<end>
+Он больше не боец для прайм-тайм... он скатился до драк с дурнями... кхм, претендентами вроде тебя. Если ты задоминируешь его, то сможешь привлечь к себе внимание.<end>
 
 =>a37_original
 ::Start the match.::<end>
@@ -256,7 +256,7 @@ Good. You'll be fighting some rathounds with two other poor ha--
 =>q41
 Хорошо. Ты будешь биться с несколькими крысоволками в компании двух других несчастных ду...
 
-*Претендентов*. Двух других претендентов. Давай начинать.<end>
+*Претендентов.* Двух других претендентов. Давай начинать.<end>
 
 =>a42_original
 ::Start the match.::<end>
@@ -268,13 +268,13 @@ Good. You'll be fighting some rathounds with two other poor ha--
 I would like to apply for the Gauntlet.<end>
 
 =>a43
-Я хотел$(#/а) записаться на Смертельный забег.<end>
+Я хотел$(#/а) бы записаться на Смертельный забег.<end>
 
 =>q44_original
 Sure, you need to go to a different building though. To get there, go past Hardcore City Bar, then take a turn to the north, then west over a small bridge. I dunno, it's very hard to miss.<end>
 
 =>q44
-Тебе нужно идти в другое здание. Чтобы попасть туда, иди мимо бара Хардкор-Сити, поверни на север, затем на запад через небольшой мост. Не знаю, очень трудно пройти мимо.<end>
+Конечно, но тебе нужно идти в другое здание. Чтобы попасть туда, иди мимо бара Хардкор-Сити, поверни на север, затем на запад через небольшой мост. Не знаю, очень трудно пройти мимо.<end>
 
 =>q45_original
 Just don't expect a flashy building; unlike the Arena, the Gauntlet has no live audience so there is no need for anything “grandiose.” The personnel there should recognize you easily, so just find miss Andrea and she'll explain everything to you.<end>
@@ -286,7 +286,7 @@ Just don't expect a flashy building; unlike the Arena, the Gauntlet has no live 
 Sure, I'll contact Andrea and tell her you're coming. You need to go to a different building though. To get there, go past Hardcore City Bar, then take a turn to the north, then west over a small bridge. I dunno, it's very hard to miss.<end>
 
 =>q46
-Конечно, я свяжусь с Андреа и скажу ей, что ты придёшь. Тебе нужно идти в другое здание. Чтобы попасть туда, иди мимо бар Хардкор-Сити, поверни на север, затем на запад через небольшой мост. Не знаю, очень трудно пройти мимо.<end>
+Конечно, я свяжусь с Андреа и скажу ей, что ты придёшь. Тебе нужно идти в другое здание. Чтобы попасть туда, иди мимо бара Хардкор-Сити, поверни на север, затем на запад через небольшой мост. Не знаю, очень трудно пройти мимо.<end>
 
 =>q47_original
 Don't expect a flashy building; unlike the Arena, the Gauntlet has no live audience so there is no need for anything “grandiose.” Anyway, just talk to miss Andrea there and she will explain everything.<end>
@@ -298,7 +298,7 @@ Don't expect a flashy building; unlike the Arena, the Gauntlet has no live audie
 Hold on halfwit, you can't just apply to the Gauntlet. It's not like the Arena where anyone can just, I dunno, go in there and fight... and probably die. The Gauntlet is highly challenging; only those who have already proven themselves to be hardcore enough can become runners.<end>
 
 =>q48
-Постой, дур$(#ень/очка), нельзя просто взять и записаться на Смертельный забег. Это не Арена, где любой желающий может просто, я не знаю, зайти и драться... и, скорее всего, сдохнуть. Смертельный забег является сложным испытанием; только те, кто уже показал себя достаточно хардкорно, могут стать бегунами.<end>
+Постой, дур$(#ень/очка), нельзя просто взять и записаться на Смертельный забег. Это не Арена, где любой желающий может просто, я не знаю, зайти и драться... и скорее всего, сдохнуть. Смертельный забег является сложным испытанием; только те, кто уже показал себя достаточно хардкорно, могут стать бегунами.<end>
 
 =>q49_original
 And you haven't. Yet...<end>
@@ -328,7 +328,7 @@ $(context.player.Name).<end>
 Good. Now, I dunno... ::He scratches his head.:: unless you've been living in Deep Caverns or something like that, you should be familiar with how the Arena works? Right?<end>
 
 =>q53
-Хорошо. Дальше, я не знаю... ::Он чешет голову.:: если только ты не из Глубоких пещер или типа того, ты ведь знаешь как работает Арена? Да?<end>
+Хорошо. Дальше, я не знаю... ::Он чешет голову.:: ...если только ты не из Глубоких пещер или типа того, ты ведь знаешь как работает Арена? Да?<end>
 
 =>a54_original
 Some explaining wouldn't hurt.<end>
@@ -342,7 +342,7 @@ Some explaining wouldn't hurt.<end>
 At first you'll be fighting various beasts, and then - if you survive through that - you get to fight other challengers. Next: Once a fight is over, you come to me and receive your reward. Now, if the crowd likes you *and* you manage to survive a couple of matches, you could earn some pretty good money out of this.<end>
 
 =>q55
-::Он вздыхает.:: Всё просто: как только ты записываешься претендентом, ты идёшь и дерёшься пока или не сдохнешь или не задоминируешь противника. Толпа может решить твою судьбу, если ты сдаёшься или ещё как-то не можешь закончить бой, но обычно они хотят тебя убить. Ага.
+::Он вздыхает.:: Всё просто: как только ты записываешься претендентом, ты идёшь и дерёшься, пока или не сдохнешь или не задоминируешь противника. Толпа может решить твою судьбу, если ты сдаёшься или ещё как-то не можешь закончить бой, но обычно они хотят тебя убить. Ага.
 
 Сначала ты будешь драться с разными тварями, а затем, если выживешь, ты получишь возможность сражаться с другими претендентами. Далее, как только бой закончится, ты приходишь ко мне и получаешь своё вознаграждение. Так вот, если ты понравишься толпе *и* тебе удастся пережить пару матчей, то можно заработать неплохие деньги.<end>
 
@@ -366,13 +366,13 @@ Anyway, if you can make it to prime time, you get to fight gladiators. If you ki
 =>q58
 ::Он вздыхает ещё тяжелее, чем раньше.:: Пожалуйста, постарайся протянуть хотя бы пару матчей, чтобы это не оказалось пустой тратой моего времени.
 
-Рассказываю: если ты сможешь попасть в прайм-тайм, то получишь возможность сражаться с гладиаторами. Если убьёшь гладиатора, ты сам$(#/а) становишься одн$(#им/ой) из них. А вот это непростая задача: нужно быть умелым, нужно быть хардкорным, и толпе должно нравиться, как ты дерёшься. И если ты справишься, в чём я сомневаюсь, получаешь больше денег, и более сложные матчи. Высший титул называется инвиктус, но тебе до него очень, очень далеко.<end>
+Рассказываю: если ты сможешь попасть в прайм-тайм, то получишь возможность сражаться с гладиаторами. Если убьёшь гладиатора, ты сам$(#/а) становишься одн$(#им/ой) из них. А вот это непростая задача: нужно быть умелым, нужно быть хардкорным, и толпе должно нравиться, как ты дерёшься. И если ты справишься, в чём я сомневаюсь, получаешь больше денег и более сложные матчи. Высший титул называется инвиктус, но тебе до него очень, очень далеко.<end>
 
 =>q59_original
 And that covers the basics. If you understood all that, just sign here. ::He hands you a piece of paper.:: If you don't know how to write your whole name, just put "X" instead.<end>
 
 =>q59
-Это всё основы. Если ты понял$(#/а), то подпиши здесь. ::Он вручает вам бумажку.:: Если не знаешь, как написать своё имя, просто поставь крестик.<end>
+Это все основы. Если ты понял$(#/а), то подпиши здесь. ::Он вручает вам бумажку.:: Если не знаешь, как написать своё имя, просто поставь крестик.<end>
 
 =>a60_original
 What am I signing?<end>
@@ -436,7 +436,7 @@ So, one thing before you can start your first match. Sign here. ::Hands you a pi
 Let's skip the talk - and start the fighting!<end>
 
 =>a69
-Давай прекратим разговоры и начнём бой!<end>
+Давай пропустим болтовню и начнём бой!<end>
 
 =>q70_original
 Good, good, good! ::He smiles.:: This is gonna be quick! There is just one thing before you can start your first match: Sign here! ::He hands you a piece of paper.:: If you don't know how to write your whole name, just write "x."<end>
@@ -576,7 +576,7 @@ When do I get to become a gladiator?<end>
 You have to kill a gladiator to become one.<end>
 
 =>q91
-Тебе надо убить гладиатора, чтобы стать одним из них.<end>
+Тебе надо убить гладиатора, чтобы стать одн$(#им/ой) из них.<end>
 
 =>q92_original
 Simple.<end>
@@ -618,7 +618,7 @@ Let's discuss something else.<end>
 ::He sighs.:: Sure, go ahead. I dunno, what do you want to know?<end>
 
 =>q98
-::Он вздыхает.:: Конечно, валяй. Ну не знаю... что тебе рассказать?<end>
+::Он вздыхает.:: Конечно, валяй. Ну, не знаю... что тебе рассказать?<end>
 
 =>a99_original
 See you later.<end>
@@ -648,7 +648,7 @@ Finally, I need some rest.<end>
 You should get some rest. I don't think I can arrange any more matches for you at the moment. Maybe later. ::He shrugs.::<end>
 
 =>q103
-И тебе нужно немного отдохнуть. Я не думаю, что смогу организовать ещё матчей для тебя в данный момент. Может быть позже. ::Он пожимает плечами.::<end>
+Тебе и правда не помешает немного отдохнуть. Я не думаю, что смогу организовать ещё матчей для тебя в данный момент. Может быть, позже. ::Он пожимает плечами.::<end>
 
 =>q104_original
 You should get some rest while I set up the match.<end>
@@ -692,7 +692,7 @@ Oh, one important thing: I talked to some people and, long story short, I think 
 =>q109
 У тебя неплохо получается! Химикат и его щенки оставались непобеждёнными, пока не появил$(#ся/ась) ты и не задоминировал$(#/а) их. ::Он протягивает вам 500 стигийских монет.::
 
-Ах да, ещё одна важная вещь: я поговорил кое с кем, короче говоря, я думаю, в Смертельном забеге у тебя всё будет супер. Если ты заинтересован$(#/а) в том, чтобы стать бегуном, поговори со мной.<end>
+Ах да, ещё одна важная вещь: я поговорил кое с кем -- короче говоря, я думаю, в Смертельном забеге у тебя всё будет супер. Если ты заинтересован$(#/а) в том, чтобы стать бегуном, поговори со мной.<end>
 
 =>q110_original
 ::He laughs.:: Good, good, good! I guess you weren't blown away by Master Exploder! ::He continues laughing.:: You know the drill; take this. ::He gives you 400 stygian coins.::<end>
@@ -704,7 +704,7 @@ Oh, one important thing: I talked to some people and, long story short, I think 
 You halfwit! ::He laughs.:: I can't believe it, you sure know how to entertain the crowd! They all yelled $(context.playerArenaTitle)! Do you know how rare it is for a challenger to be so loved by the audience during $(#his/her) first fight with a gladiator? Do you?<end>
 
 =>q111
-Ты дур$(#ень/очка)! ::Он смеётся.:: Я не могу в это поверить, ты точно знаешь как развлечь толпу! Они все кричали $(context.playerArenaTitle)! Знаешь ли ты, как часто претендент настолько нравится зрителям в свой первый бой с гладиатором? Знаешь?<end>
+Ты дур$(#ень/очка)! ::Он смеётся.:: Я не могу в это поверить, ты точно знаешь как развлечь толпу! Они все кричали: «$(context.playerArenaTitle)»! Знаешь ли ты, как часто претендент настолько нравится зрителям в свой первый бой с гладиатором? Знаешь?<end>
 
 =>a112_original
 I don't really care - that was awesome!<end>
@@ -764,7 +764,7 @@ That was one hell of a fight! Good job, $(context.player.Name). Now brace yourse
 ::He makes a dramatic pause.:: You're gonna be a prime time challenger! Not a gladiator yet, you gotta defeat one to earn that title. But this is big anyway! And to think I almost threw away that application form you signed!<end>
 
 =>q121
-::Он делает драматическую паузу.:: Ты будешь в прайм-тайм, претендент! Ты пока ещё не гладиатор, но тебе нужно победить одного из них, чтобы заработать этот титул. Но это всё равно круто! И подумать только, я чуть было не выбросил твою заявку!<end>
+::Он делает драматическую паузу.:: Ты будешь в прайм-тайм, претендент! Ты пока ещё не гладиатор -- тебе нужно победить одного из них, чтобы заработать этот титул, -- но это всё равно круто! И подумать только, я чуть было не выбросил твою заявку!<end>
 
 =>q122_original
 Now, I'm gonna schedule your first prime time match. You come back later and get ready for some real domination!<end>
@@ -786,7 +786,7 @@ Oh, I forgot your reward! Why didn't you say something? ::Hands you 200 stygian 
 Congratulations, most challengers can't make it this far. Halfwits! ::He laughs.:: You know the drill, take this. ::He gives you 150 stygian coins.::<end>
 
 =>q124
-Поздравляю, большинство претендентов не заходят так далеко. Дурни! ::Он смеётся.:: Ты знаешь что дальше, вот деньги. ::Он даёт вам 150 стигийских монет.::<end>
+Поздравляю, большинство претендентов не заходят так далеко. Дурни! ::Он смеётся.:: Ты знаешь, что дальше: вот деньги. ::Он даёт вам 150 стигийских монет.::<end>
 
 =>q125_original
 I'm starting to like you... you're turning out better than I originally thought. I apologize if I ever called you a halfwit! Here's some coins, as usual. ::He gives you 100 stygian coins.::<end>
@@ -808,7 +808,7 @@ Also, everything in the loot locker - right behind me - is yours.<end>
 =>q127
 Хорошо, хорошо, хорошо. Ты выжил$(#/а); ты не так$(#ой/ая) дур$(#ень/очка), в конце концов. Вот твоя награда. ::Он даёт вам 50 стигийских монет.:: 
 
-Кроме того, всё, что в шкафчике, прямо за мной, твоё.<end>
+Кроме того, всё, что в шкафчике за моей спиной, -- твоё.<end>
 
 =>a128_original
 Only fifty?<end>
@@ -836,7 +836,7 @@ Thanks, I'm ready for more.<end>
 I'm sure you are...<end>
 
 =>q131
-Ну конечно же...<end>
+Не сомневаюсь...<end>
 
 =>q132_original
 ::Your approach transforms the man's sharply lined face into one dull expression, further emphasized by a drawn out sigh that follows it. The big fellow lazily rises from behind his desk and greets you with a level of enthusiasm already implied by the first few seconds of your encounter. Even his initial words - which come after he scratches his beard for two good seconds - sound like they have just woken up and are stumbling on their way out; however, already the second sentence gets carried by a fully projected and articulate voice fitting for a man of his stature.::
