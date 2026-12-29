@@ -42,7 +42,7 @@ Nice try, but no one by that name works here. You're coming with me. ::He aims h
 Wait, I am one of you guys. Corporal $(context.player.Name). Stationed at Fort Apogee.<end>
 
 =>a7
-Подождите, я один из ваших. Капрал $(context.player.Name). Я прибыл$(#/а) из форта Апогей.<end>
+Подождите, я $(#один/одна) из ваших. Капрал $(context.player.Name). Я прибыл$(#/а) из форта Апогей.<end>
 
 =>q8_original
 Shut up and put your hands in the air, zoner!<end>
@@ -174,7 +174,7 @@ This... is temporary. I left my armor inside.<end>
 No you didn't...<end>
 
 =>q29
-Нет, не оставил...<end>
+Нет, ничего подобного...<end>
 
 =>q30_original
 And why aren't you in your uniform?<end>
@@ -270,7 +270,7 @@ But I am a corporal. I have a higher rank.<end>
 Listen, $(#sir/ma'am), I am going to talk slower now: I... cannot... let... you... in. $(#Sir/Ma'am).<end>
 
 =>q45
-Слушайте, $(#сэр/мэм), я буду сейчас говорить медленно: Я... не... могу... позволить... вам... войти. $(#Сэр/Мэм).<end>
+Слушайте, $(#сэр/мэм), я буду сейчас говорить медленно: я... не... могу... позволить... вам... войти. $(#Сэр/Мэм).<end>
 
 =>a46_original
 May I speak to your commanding officer?<end>

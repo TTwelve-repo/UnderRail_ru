@@ -4,7 +4,7 @@
 Don't move a muscle, or I'll blow your face to pieces! Do you hear me, scumbag!? To pieces!<end>
 
 =>q1
-::Испуганный мужчина немедленно направляет своё оружие на вас, хотя ему и трудно прицелиться из-за трясущихся рук. Он рассматривает вас секунду, а затем говорит дрожащим, напряжённым голосом.::
+::Испуганный мужчина немедленно направляет своё оружие на вас, хотя ему и трудно прицелиться из-за трясущихся рук. Он рассматривает вас секунду, а затем говорит дрожащим, напряжённым голосом: ::
  
 Не двигайся или я разнесу тебе голову на куски! Ты слышишь меня, тварь?! На куски!<end>
 
@@ -18,7 +18,7 @@ Calm down, man. I only wanted to ask you some questions.<end>
 Don't you calm me down, you scum! I know who sent you. I... ::He falls silent.::<end>
 
 =>q3
-Не тебе меня успокаивать, мразь! Я знаю кто тебя послал. Я... ::Он замолкает.::<end>
+Не тебе меня успокаивать, мразь! Я знаю, кто тебя послал. Я... ::Он замолкает.::<end>
 
 =>q4_original
 <end>
@@ -54,7 +54,7 @@ I'll let you go if you give me the device.<end>
 I don't have it anymore, I got intercepted on my way through the Drop Zone. Some hardcore-looking zoner with three chicks robbed me. Damn it! And to think it was a better idea to go through that wretched slum. I had no choice, it was either my head or the ICPD.<end>
 
 =>q9
-У меня его больше нет, меня остановили по дороге через Зону провала. Какой-то хардкорный зонер с тремя чиксами ограбили меня. Проклятье! А я-то думал, что это была отличная идея -- пройти через эти поганые трущобы. У меня не было выбора, если бы я не отдал им ДВД, они забрали бы мою голову!<end>
+У меня его больше нет, меня остановили по дороге через Зону провала. Какой-то хардкорный зонер с тремя чиксами ограбили меня. Проклятье! А я-то думал, что это была отличная идея -- пройти через эти поганые трущобы. У меня не было выбора, -- если бы я не отдал им ДВД, они забрали бы мою голову!<end>
 
 =>a10_original
 Where are they now?<end>
@@ -174,7 +174,7 @@ I am here for the ICPD.<end>
 I know. Do you think I'm an id-- ::He suddenly falls silent.:: Yes, um, I know why you're here.<end>
 
 =>q29
-Я знаю. Вы думаете, я идиот? ::Он внезапно замолкает.:: Да, м-м-м, я знаю зачем ты здесь.<end>
+Я знаю. Вы думаете, я идиот? ::Он внезапно замолкает.:: Да, э-э, я знаю зачем вы здесь.<end>
 
 =>a30_original
 Well, where is it?<end>
@@ -198,7 +198,7 @@ Deal. Speak.<end>
 I stole the ICPD like your boss requested. As I made my way out, I thought it would be best to run through the Drop Zone because I was worried they might block the elevators and all the main city entrances. Get it? But, I ran into some hardcore-looking zoner with three chicks - and they robbed me! Damn it! And to think it was a better idea to go through that... that wreched slum.<end>
 
 =>q33
-Я украл ДВД, как ваш босс и просил. Когда я уходил, то подумал, что лучше быстро проскочить через Зону провала, потому что они могут заблокировать лифты и перекрыть все главные входы в город. Понимаете? Но меня остановили какой-то хардкорный зонер с тремя чиксами, и они ограбили меня! Проклятье! А я-то думал, что это была отличная идея -- пройти через эти поганые трущобы.<end>
+Я украл ДВД, как ваш босс и просил. Когда я уходил, то подумал, что лучше быстро проскочить через Зону провала, потому что они могут заблокировать лифты и перекрыть все главные входы в город. Понимаете? Но меня остановил какой-то хардкорный зонер с тремя чиксами, и они ограбили меня! Проклятье! А я-то думал, что это была отличная идея -- пройти через эти поганые трущобы.<end>
 
 =>q34_original
  I had no choice, it was either my head or the ICPD!<end>
@@ -222,7 +222,7 @@ I don't know, damn it! I don't know the area that well. Uhm, slanted roofs. Larg
 That's all I know, I swear. I know I messed up, damn it. If you could talk to your boss, you know, perhaps explain what happened. I'll disappear if it's necessary. I'll be gone in an instant!<end>
 
 =>q37
-Это всё, что я знаю, клянусь. Я знаю, что всё испортил. Может быть, вы могли бы поговорить со своим боссом и объяснить что произошло. Я исчезну, если это необходимо. Исчезну в один миг!<end>
+Это всё, что я знаю, клянусь. Я знаю, что всё испортил. Может быть, вы могли бы поговорить со своим боссом и объяснить, что произошло? Я исчезну, если это необходимо. Исчезну в один миг!<end>
 
 =>a38_original
 Who is my boss exactly?<end>
@@ -234,7 +234,7 @@ Who is my boss exactly?<end>
 What do you... Who the hell *are* you!? You tricked me! Drop off! ::A frightened, murderous stare erupts from his eyes as he gets ready to fire.::<end>
 
 =>q39
-Что вы... да *кто* же ты?! Ты обманул$(#/а) меня! Выходи! ::Решимость вспыхивает в его испуганных глазах, и он собирается открыть огонь.::<end>
+Что вы... да *кто* же ты?! Ты обманул$(#/а) меня! Провались! ::Решимость вспыхивает в его испуганных глазах, и он собирается открыть огонь.::<end>
 
 =>a40_original
 You're free to go.<end>
@@ -294,4 +294,4 @@ Be careful with that gun, or else *someone* might get hurt.<end>
 Hey! Don't you try anything! I know why you're here and who sent you. Just freakin' drop off!<end>
 
 =>q49
-Эй! Даже не пытайся! Я знаю зачем ты здесь и кто тебя послал. Просто провались!<end>
+Эй! Даже не пытайся! Я знаю, зачем ты здесь и кто тебя послал. Просто провались!<end>

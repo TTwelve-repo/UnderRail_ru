@@ -14,7 +14,7 @@ Goodbye, $(#Mister/Miss) $(context.player.Name).<end>
 Well, here we are. This is the entrance hallway, which you have already seen as evidenced by your earlier comment...<end>
 
 =>q3
-Ну, вот мы и здесь. Это прихожая, которую вы уже видели, о чём свидетельствует ваш комментарий раньше...<end>
+Ну вот мы и здесь. Это прихожая, которую вы уже видели, как я понял из ваших слов...<end>
 
 =>a4_original
 Indeed, but I'm more interested in you explaining the existence of this large pile of debris which implies that the rest of my residence is in similar condition.<end>
@@ -26,19 +26,19 @@ Indeed, but I'm more interested in you explaining the existence of this large pi
 Do not be concerned with it - it will be taken care of on city's expense. Please, allow me to explain the whole situation to you before you jump to conclusions...<end>
 
 =>q5
-Не беспокойтесь, об этом позаботятся за городской счёт. Пожалуйста, позвольте мне объяснить ситуацию, прежде чем вы сделаете поспешные выводы...<end>
+Не беспокойтесь, об этом позаботятся за городской счёт. Пожалуйста, позвольте мне объяснить ситуацию прежде чем делать поспешные выводы...<end>
 
 =>q6_original
 Structurally speaking, the building is in excellent condition; what you see here is only the product of an unfortunate accident caused by the previous owner, Mister Hank Wardell, an aging Northerner with too much time on his hands.<end>
 
 =>q6
-В конструктивном смысле, здание находится в отличном состоянии; то, что вы видите здесь -- всего лишь результат несчастного случая, произошедшего по вине предыдущего владельца -- мистера Хэнка Уорделла, стареющего северянина с избытком свободного времени.<end>
+В конструктивном смысле, здание находится в отличном состоянии; то, что вы видите здесь -- всего лишь результат несчастного случая, произошедшего по вине предыдущего владельца -- мистера Хэнка Уорделла, немолодого северянина с избытком свободного времени.<end>
 
 =>a7_original
 What did he do, make explosives?<end>
 
 =>a7
-Что он делал, варил взрывчатку?<end>
+Что он здесь делал, варил взрывчатку?<end>
 
 =>q8_original
 You can say that; at least, he *was* successful in creating an explosion powerful enough to demolish the whole residence - if you can call that a success. Mister Wardell had a laboratory set up inside and apparently had an interest in, ehm, experimenting with highly volatile substances for reasons unknown to anyone but him. The results were his premature death, of course, and the severe damaging of the building, as you can see. 
@@ -60,7 +60,7 @@ Now we move to the part that interests you the most, I presume: The renovation o
 Interesting. Anyway, what can you tell me about the house layout before handing me my keys?<end>
 
 =>a10
-Интересно. А что вы можете рассказать мне о планировке дома, прежде чем передадите мне ключи?<end>
+Интересно. А что вы можете рассказать мне о планировке дома прежде чем передадите мне ключи?<end>
 
 =>q11_original
 Yes, well, the house, as I already mentioned, has three floors: The ground floor is where the living room, kitchen, dining room as well as several other small rooms are located; the second floor has the main bedroom, gym, work room and a lovely balcony overlooking the entrance to the house.<end>
@@ -84,7 +84,7 @@ I see. Can I have the keys now?<end>
 But of course. Here is your key. ::He hands you the residence key.::<end>
 
 =>q14
-Ну конечно. Вот ваш ключ. ::Он вручает вам ключ от дома.::<end>
+Ну конечно же. Вот ваш ключ. ::Он вручает вам ключ от дома.::<end>
 
 =>q15_original
 <end>
@@ -108,7 +108,7 @@ There is nothing else for me to say but - goodbye!<end>
 Do you have any further questions before we depart?<end>
 
 =>q18
-У вас есть ещё вопросы, прежде чем мы расстанемся?<end>
+У вас есть ещё вопросы прежде чем мы расстанемся?<end>
 
 =>q19_original
 <end>
@@ -144,13 +144,13 @@ What can you tell me about the neighborhood?<end>
 Your residence is situated in Core City's major residential district, and therefore one can expect much higher living conditions than anywhere else: low crime rates, availability and proximity of goods and services providers, high level sanitation... need I go on. The bottom line is - you have nothing to worry about.<end>
 
 =>q24
-Ваша резиденция расположена в главном жилом районе Кор-Сити, и поэтому вы можете ожидать гораздо более высокие условия жизни, чем где-либо ещё: низкий уровень преступности, доступность и близость товаров и услуг, высокий уровень санитарии... стоит ли продолжать? Короче говоря, вам не о чем беспокоиться.<end>
+Ваша резиденция расположена в главном жилом районе Кор-Сити, и поэтому вы можете ожидать гораздо более элитные условия жизни, чем где-либо ещё: низкий уровень преступности, доступность и близость товаров и услуг, высокий уровень санитарии... стоит ли продолжать? Короче говоря, вам не о чем беспокоиться.<end>
 
 =>q25_original
 Of course, with the Faceless at our doorstep, nothing is certain anymore. But thankfully our brave defenders will keep us safe from that menace.<end>
 
 =>q25
-Конечно, когда безликие на нашем пороге, ни в чём больше нет определённости. Но, к счастью, наши храбрые защитники будут охранять нас от этой угрозы.<end>
+Конечно, когда безликие на нашем пороге, ни в чём больше нет определённости. Но к счастью, наши храбрые защитники будут охранять нас от этой угрозы.<end>
 
 =>q26_original
 Still, recently there have been a few minor reports of, ehm, zoners disturbing public order. I suppose the stand-off with the Faceless allowed for such things to happen. So keep that in mind, but don't concern yourself with it too much.<end>
@@ -162,13 +162,13 @@ Still, recently there have been a few minor reports of, ehm, zoners disturbing p
 What else can you tell me about the previous owner, other than he demolished the whole place?<end>
 
 =>a27
-Что ещё вы можете рассказать мне о предыдущем владельце, кроме того, что он взорвал весь дом?<end>
+Что ещё вы можете рассказать мне о предыдущем владельце кроме того, что он взорвал весь дом?<end>
 
 =>q28_original
 I'm afraid I can't reveal any more of his personal details.<end>
 
 =>q28
-Боюсь, я не могу раскрывать его личной информации.<end>
+Боюсь, я не могу раскрывать личной информации.<end>
 
 =>q29_original
 Any other questions?<end>
@@ -186,7 +186,7 @@ Why won't the city pay for the whole renovation?<end>
 While I, unfortunately, don't have an answer to that question, I feel the need to remind you of one thing: You have been given this residence completely free; you suffered no expenses for the property, nor the documentation, nor anything else, and while it is true that it is... mmm, not in the best condition at the moment, it is one of the largest and most prestigious residences in the district, which is also one of the most desirable living location not just in Core City - but in whole South Underrail.<end>
 
 =>q31
-Несмотря на то, что я, к сожалению, не имею ответа на этот вопрос, я вынужден напомнить вам одну вещь: вы получили этот дом совершенно бесплатно; вы не понесли расходов ни на имущество, ни на документацию, ни на что-либо ещё, и хотя это правда, что это здание... м-м-м, на данный момент не в лучшем состоянии, это одна из крупнейших и наиболее престижных резиденций в районе, который также является одним из самых желанных мест для жизни не только в Кор-Сити, но и в целом на юге Подземки.<end>
+Несмотря на то, что я, к сожалению, не имею ответа на этот вопрос, я вынужден напомнить вам одну вещь: вы получили этот дом совершенно бесплатно; вы не понесли расходов ни на право владения, ни на документацию, ни на что-либо ещё, и хотя это правда, что это здание... м-м-м, на данный момент не в лучшем состоянии, это одна из крупнейших и наиболее престижных резиденций в районе, который также является одним из самых желанных мест для жизни не только в Кор-Сити, но и в целом на юге Подземки.<end>
 
 =>q32_original
 I'm sure there were good reasons for the partial renovation. Now, did you have any other questions for me?<end>
@@ -238,7 +238,7 @@ What the bloody hell...?<end>
 Please, while I do understand the reasoning behind your frustration, I must firmly ask you to calm down and watch your tone. It is not how it seems, so let's not jump to conclusions here. Allow me to explain everything to you now...<end>
 
 =>q39
-Пожалуйста, хотя я понимаю ваше разочарование, я должен настоятельно попросить вас успокоиться и следить за своим тоном. Всё не так, как кажется, поэтому давайте не делать поспешных выводов. Позвольте мне всё объяснить вам...<end>
+Пожалуйста, хотя я понимаю ваше разочарование, я должен настоятельно попросить вас успокоиться и следить за своим тоном. Всё не так как кажется, поэтому давайте не будем делать поспешных выводов. Позвольте мне всё объяснить вам...<end>
 
 =>a40_original
 Stop being such a smartass and tell me why does my house look like it was used as an explosive test site!<end>
@@ -250,7 +250,7 @@ Stop being such a smartass and tell me why does my house look like it was used a
 Well, here we are now. First off, this is the entrance hallway...<end>
 
 =>q41
-Ну, вот мы и здесь. Во-первых, это прихожая...<end>
+Ну вот, мы и здесь. Во-первых, это прихожая...<end>
 
 =>a42_original
 What is the meaning of this!? Why is my house in ruins?<end>
@@ -290,7 +290,7 @@ I can't wait to see it, Mister Morgan.<end>
 Yes, your enthusiasm is perfectly understandable, and in that case, I suggest we go inside and continue the conversation there. Follow me, $(#Mister/Miss) $(context.player.Name).<end>
 
 =>q47
-Да, ваш энтузиазм вполне понятен, и, в таком случае, я предлагаю пройти внутрь и продолжить разговор там. Следуйте за мной, мис$(#тер/с) $(context.player.Name).<end>
+Да, ваш энтузиазм вполне понятен, и в таком случае, я предлагаю пройти внутрь и продолжить разговор там. Следуйте за мной, мис$(#тер/с) $(context.player.Name).<end>
 
 =>q48_original
 <end>

@@ -8,7 +8,7 @@ Leave.<end>
 ::This young man appears to be drawing some intricate graffiti on the wall. The artist seems focused on getting the final details right on his almost finished piece; perhaps he doesn't notice you are there, or he is simply ignoring you. In addition, he seems to be faintly humming a catchy melody, one you are unable to recognize, however.::<end>
 
 =>q2
-::Похоже, что этот молодой парень рисует какое-то замысловатое граффити на стене. Художник, кажется, сосредоточен на последних деталях своего почти законченного произведения; он не замечает вашего присутствия или, возможно, просто игнорирует вас. При этом он тихо напевает интересную мелодию, которую вы, однако, не узнаёте.::<end>
+::Похоже, что этот молодой человек рисует какое-то замысловатое граффити на стене. Художник, кажется, сосредоточен на последних деталях своего почти законченного произведения; он не замечает вашего присутствия или, возможно, просто игнорирует вас. При этом он тихо напевает интересную мелодию, которую вы, однако, не узнаёте.::<end>
 
 =>a3_original
 Khm. Excuse me.<end>
@@ -96,7 +96,7 @@ There's so much of that stuff to talk about, but I don't have time now. Gotta fi
 Don't you throw up on me, or I'll bust your face.<end>
 
 =>a16
-Даже не думай блевать на меня, или я разобью тебе лицо.<end>
+Даже не думай блевать на меня или я разобью тебе лицо.<end>
 
 =>q17_original
 Thanks, man. Most graffiti in Core City were done by me. Actually, all of them. I'm the only writer around here. Oh, and I'm not counting what the Free Drones have been scribbling on the walls - that's amateur work!<end>
@@ -262,7 +262,7 @@ You know, there's a lot of graffiti in Underrail...<end>
 The good ones were done by me.<end>
 
 =>q43
-И все хорошие нарисовал я.<end>
+И все хорошие -- мои.<end>
 
 =>q44_original
 What? It's the truth.<end>
@@ -286,7 +286,7 @@ I'm not talking to you anymore, $(#zoner/zoner babe). <end>
 Core City? Hmm, you know what, babe? There's this place called Hardcore City Bar, it looks pretty cool. Pleasant on the eyes - not as much as you are - but still... very pleasant.<end>
 
 =>q47
-Кор-Сити? Хм-м, знаешь что, детка? Есть такое место -- бар Хардкор-Сити, выглядит довольно круто. Радует глаз, не настолько, как ты, но всё же... очень приятное.<end>
+Кор-Сити? Хм-м, знаешь что, детка? Есть такое место -- бар Хардкор-Сити, выглядит довольно круто. Радует глаз -- не настолько, как ты, но всё же... очень приятное.<end>
 
 =>q48_original
 I go there from time to time. You should too.<end>
@@ -322,7 +322,7 @@ I don't know. Probably nothing you haven't heard already. It's the big thing in 
 But, you know, babe, there's something hardcore for ya: I made the graffiti they used in the Gauntlet ad. Seen that one? It was colorful at first, but those dopes made it all green. It makes no sense.<end>
 
 =>q53
-Но знаешь что хардкорно, детка: моё граффити использовали в рекламе Смертельного забега. Видела? Было красочно, но эти болваны залили всё зелёным. Ну что за бред.<end>
+Но знаешь, что хардкорно, детка: моё граффити использовали в рекламе Смертельного забега. Видела? Было красочно, но эти болваны залили всё зелёным. Ну что за бред.<end>
 
 =>q54_original
 I did make the graffiti they used in the Gauntlet ad. It was colorful at first, but those dopes made it all green. It makes no sense.<end>
@@ -340,7 +340,7 @@ What can you tell me about Drop Zone?<end>
 The Zone... Well, it's pretty bad in here, $(#man/babe). I think my graffiti add some beauty to this death z... Drop Zone.<end>
 
 =>q56
-Зона... Ну, тут всё довольно плохо, $(#мужик/детка). Надеюсь, что мои граффити добавят немного красоты в эту Зону смерти... Зону провала.<end>
+Зона... Ну, тут всё довольно плохо, $(#мужик/детка). Надеюсь, что мои граффити добавят немного красоты в эту зону смерти... Зону провала.<end>
 
 =>q57_original
 Just look around: Use your eyes and you're bound to see more than I can ever explain with words. $(#/::Winks.::)<end>
@@ -364,7 +364,7 @@ Couldn't care less.<end>
 Maybe they should destroy Core City, you know. It would mean a change of scenery, which would be hardcore. Plus, it's not like I can't find better places to work, and I got tired of this place anyway. Time to move on to something new. Hmm, maybe I should move to North Underrail next... I'll think about it.<end>
 
 =>q60
-Знаешь, может, будет лучше, если они уничтожат Кор-Сити. Была бы хардкорная смена обстановки. Плюс, не то чтобы мне было не найти места получше, да и надоело мне здесь. Пора двигаться дальше. Хм-м, может быть в Северную Подземку... Я ещё подумаю.<end>
+Знаешь, может, будет лучше, если они уничтожат Кор-Сити. Была бы хардкорная смена обстановки. Плюс, не то чтобы мне было не найти места получше, да и надоело мне здесь. Пора двигаться дальше. Хм-м, может быть, в Северную Подземку... Я ещё подумаю.<end>
 
 =>a61_original
 Actually, I'll be going now.<end>
@@ -378,9 +378,9 @@ Actually, I'll be going now.<end>
 Hey, babe, how's it going? At first I though it was some ugly zoner chick bothering me again, but luckily it's not. What can Mac do for ya? <end>
 
 =>q62
-::Мужчина прерывает работу и переключает внимание на вас. Его глаза сканируют вас вверх и вниз, и наконец он произносит.::
+::Мужчина прерывает работу и переключает внимание на вас. Его глаза сканируют вас вверх и вниз, и наконец он произносит: ::
 
-Привет, детка, как дела? Сперва я думал, это опять какая-нибудь уродливая зонерша ко мне пристаёт, но, к счастью, я ошибался. Чем Мак может тебе помочь? <end>
+Привет, детка, как дела? Сперва я думал, это опять какая-нибудь уродливая зонерша ко мне пристаёт, но к счастью, я ошибался. Чем Мак может тебе помочь? <end>
 
 =>a63_original
 Do you have a moment, perhaps?<end>
@@ -418,4 +418,4 @@ Hey man.<end>
 The babe is back. How can Mac help?<end>
 
 =>q67
-Детка вернулась. Чем Мак может помочь?<end>
+Детка вернулась. Что Мак может сделать для тебя?<end>

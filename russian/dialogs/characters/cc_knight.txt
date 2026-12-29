@@ -2,13 +2,13 @@
 I'd appreciate it if you'd let me rest for a while. Thank you.<end>
 
 =>q1
-Я был бы признателен, если бы вы позволили мне немного передохнуть. Спасибо.<end>
+Я был бы признателен, если бы вы позволили мне немного отдохнуть. Спасибо.<end>
 
 =>q2_original
 I apologize, but I must deal with important matters now.<end>
 
 =>q2
-Я прошу прощения, но сейчас мне нужно разобраться с важными делами.<end>
+Прошу меня извинить, но сейчас мне нужно разобраться с важными делами.<end>
 
 =>q3_original
 ::Upon entering the spacious office, you see an older man looking through the window. Despite his age, he appears to be in good physical condition, as he turns around swiftly, as though not wearing metal armor at all. He directs his gaze toward you; if you had met this man on the street, dressed in rags and covered in muck, you'd know just by his eyes that he commands an army, and his stare alone seems potent enough to make it redundant. Luckily, you don't seem to be his target today.::
@@ -16,9 +16,9 @@ I apologize, but I must deal with important matters now.<end>
 At ease, Enforcer. It is always a pleasure to meet Praetorian Security's finest officers. I am Archibald Knight, and due to the Faceless situation, only now do we get to meet.<end>
 
 =>q3
-::Войдя в просторный кабинет, вы видите пожилого мужчину, смотрящего в окно. Несмотря на свой возраст, он находится в хорошей физической форме. Мужчина оборачивается резко, как будто не носит полные металлические доспехи. Он устремляет свой взор на вас; если бы вы встретили этого человека на улице, одетого в лохмотья и покрытого грязью, только по его глазам вы бы поняли, что он командует армией. К счастью, кажется, не вы его цель на сегодня.::
+::Войдя в просторный кабинет, вы видите пожилого мужчину, который смотрит в окно. Несмотря на свой возраст, он находится в хорошей физической форме; он оборачивается энергичным движением, будто совершенно не стеснённый полным металлическим доспехом. Он устремляет свой взор на вас -- даже если бы вы встретили этого человека на улице, одетого в лохмотья и покрытого грязью, уже только по его глазам вы бы поняли, что он командует армией. К счастью, кажется, не вы его цель на сегодня.::
 
-Вольно, боец. Мне всегда приятно познакомиться с лучшими офицерами Преторианской службы безопасности. Я Арчибальд Найт, и из-за ситуации с безликими мы смогли встретиться только сейчас.<end>
+Вольно, боец. Я всегда рад лично познакомиться с лучшими офицерами Преторианской службы безопасности. Я Арчибальд Найт, и из-за ситуации с безликими мы смогли встретиться только сейчас.<end>
 
 =>a4_original
 It's a pleasure to meet you too, sir.<end>
@@ -30,13 +30,13 @@ It's a pleasure to meet you too, sir.<end>
 Indeed. I've heard a lot about your endeavors so far, and considering the number of underwhelming recruits we've had lately it is pleasing when someone with true willingness and courage to put his or her life on the line for the good of this city applies for service. Do tell me, do you know why I summoned you here?<end>
 
 =>q5
-Действительно. Я много слышал о ваших начинаниях до сих пор, и учитывая количество сопливых новобранцев, которые у нас были в последнее время, приятно, когда кто-то с истинной готовностью поставить свою жизнь на карту для блага этого города предлагает помощь. Скажи мне, Ты знаешь, почему я вызвал тебя сюда?<end>
+Прекрасно. Я наслышан о ваших успехах, и учитывая количество сопливых новобранцев, которые поступают к нам в последнее время, приятно видеть кого-то с истинной готовностью поставить свою жизнь на карту для блага этого города. Скажите, вы догадываетесь, почему я вызвал вас?<end>
 
 =>a6_original
 To give me a promotion?<end>
 
 =>a6
-Дать мне повышение?<end>
+Чтобы дать мне повышение?<end>
 
 =>q7_original
 Very good, enforcer. That one was obvious, I believe.<end>
@@ -48,7 +48,7 @@ Very good, enforcer. That one was obvious, I believe.<end>
 From now on, you hold a rank of senior enforcer. Therefore, you are given full access to Praetorian Security armory and can purchase weapons and equipment there. For any further details, you are to talk to Lieutenant Stratford.<end>
 
 =>q8
-Отныне ваше звание -- старший боец. Таким образом, вам предоставляется полный доступ к оружейной Преторианской службы безопасности, там можно приобрести оружие и снаряжение. Для получения более подробной информации вам нужно поговорить с лейтенантом Стратфордом.<end>
+Отныне ваше звание -- старший боец. Также, вам предоставляется полный доступ к оружейной Преторианской службы безопасности, где вы можете приобрести оружие и снаряжение. Для получения более подробной информации, поговорите с лейтенантом Стратфордом.<end>
 
 =>a9_original
 Thank you very much, sir.<end>
@@ -60,7 +60,7 @@ Thank you very much, sir.<end>
 Very good, Senior Enforcer. Very good. Well, I must deal with certain important matters and I sincerely apologize. You will be summoned again if the need arises. Have a nice day, and continue making us look good. You are dismissed.<end>
 
 =>q10
-Очень хорошо, старший боец. Очень хорошо. Что же, я должен разобраться с некоторыми важными вопросами, так что прошу прощения. Вас вызовут снова, если возникнет такая необходимость. Хорошего дня, и продолжайте делать отличную работу. Вы свободны.<end>
+Очень хорошо, старший боец. Очень хорошо. Что же, я должен разобраться с некоторыми важными вопросами, так что прошу меня извинить. Вас вызовут снова, если возникнет такая необходимость. Хорошего дня, и продолжайте делать отличную работу. Вы свободны.<end>
 
 =>a11_original
 ::Salute and leave.::<end>
@@ -72,7 +72,7 @@ Very good, Senior Enforcer. Very good. Well, I must deal with certain important 
 I will, sir.<end>
 
 =>a12
-Да, сэр.<end>
+Так точно, сэр.<end>
 
 =>a13_original
 Cool.<end>
@@ -84,19 +84,19 @@ Cool.<end>
 "Cool," indeed. Well, I must deal with certain important matters and I sincerely apologize. You will be summoned again if the need arises. Have a nice day, and continue making us look good. You are dismissed.<end>
 
 =>q14
-Действительно, круто. Что же, я должен разобраться с некоторыми важными вопросами, так что прошу прощения. Вас вызовут снова, если возникнет такая необходимость. Хорошего дня, и продолжайте делать отличную работу. Вы свободны.<end>
+Действительно, «круто». Что же, я должен разобраться с некоторыми важными вопросами, так что прошу меня извинить. Вас вызовут снова, если возникнет такая необходимость. Хорошего дня, и продолжайте делать отличную работу. Вы свободны.<end>
 
 =>a15_original
 To send me on a super secret mission to destroy the Faceless threat and save Core City?<end>
 
 =>a15
-Отправить меня на суперсекретное задание уничтожить угрозу безликих и спасти Кор-Сити?<end>
+Отправить меня на суперсекретное задание, чтобы уничтожить угрозу безликих и спасти Кор-Сити?<end>
 
 =>q16_original
 If I could, I would do that. But, I'm afraid it's impossible at the moment. I appreciate the suggestion, though. No, you are here to be promoted.<end>
 
 =>q16
-Если бы я мог, я бы сделал это. Но, боюсь, это невозможно на данный момент. Хотя я ценю ваше рвение. Нет, вы здесь, чтобы получить повышение.<end>
+Если бы я мог, я бы сделал это. Но боюсь, это невозможно на данный момент, хотя я и ценю ваше рвение. Нет, вы здесь, чтобы получить повышение.<end>
 
 =>a17_original
 I don't know.<end>
@@ -114,13 +114,13 @@ I think this one is pretty obvious, but that could just be me. Enforcer, you are
 I'd say there are finer officer here than me, but thank you.<end>
 
 =>a19
-Скажу, что здесь есть офицеры получше чем я, но всё равно спасибо.<end>
+Скажу, что здесь есть офицеры получше, чем я, но всё равно спасибо.<end>
 
 =>q20_original
 Perhaps, but with that said, considering the number of very frail recruits we've had lately, I'm happy to see we still have men and women of courage. Like yourself. Do tell me, do you know why I summoned you here?<end>
 
 =>q20
-Возможно, но учитывая качество тех немногих рекрутов, которые были у нас в последнее время, я рад видеть, что у нас есть ещё храбрые мужчины и женщины. Вроде вас. Скажите мне, вы знаете, зачем я позвал вас?<end>
+Возможно, но учитывая, сколько никчёмных рекрутов мы набираем в последнее время, я рад видеть, что у нас есть ещё храбрые мужчины и женщины вроде вас. Скажите, вы догадываетесь, почему я вызвал вас?<end>
 
 =>a21_original
 Order through strength!<end>
@@ -132,7 +132,7 @@ Order through strength!<end>
 I see you keep our motto close to your heart. Very good. I've heard a lot about your endeavors so far, and considering the number of very frail recruits we've had lately, I'm happy to see we still have men and women of courage. Do tell me, do you know why I summoned you here?<end>
 
 =>q22
-Я вижу, вы принимаете наш девиз близко к сердцу. Очень хорошо. Я много слышал о ваших делах, а учитывая качество тех немногих рекрутов, которые были у нас в последнее время, я рад видеть, что у нас есть ещё храбрые мужчины и женщины. Скажите мне, вы знаете, зачем я позвал вас?<end>
+Я вижу, вы принимаете наш девиз близко к сердцу. Очень хорошо. Я наслышан о ваших успехах, и учитывая количество никчёмных рекрутов мы набираем в последнее время, я рад видеть, что у нас есть ещё храбрые мужчины и женщины. Скажите, вы догадываетесь, почему я вызвал вас?<end>
 
 =>q23_original
 ::Upon entering the spacious office, you see an older man looking through the window. Despite his age, he appears to be in good physical condition, as he turns around swiftly, as though not wearing metal armor at all. He directs his gaze toward you; if you had met this man on the street, dressed in rags and covered in muck, you'd know by his eyes that he commands an army, and his stare alone seems potent enough to make it redundant. However, a hint of something, some deep sorrow still finds a way to dull his gaze.::
@@ -140,9 +140,9 @@ I see you keep our motto close to your heart. Very good. I've heard a lot about 
 At ease, Enforcer. It is always a pleasure to meet Praetorian Security's finest officers. I am Archibald Knight, and due to the Faceless situation, only now do we get to meet.<end>
 
 =>q23
-::Войдя в просторный кабинет, вы видите пожилого мужчину, смотрящего в окно. Несмотря на свой возраст, он находится в хорошей физической форме. Он оборачивается стремительно, как будто не носит полные металлические доспехи. Он устремляет свой взор на вас; если бы вы встретили этого человека на улице, одетого в лохмотья и покрытого грязью, только по его глазам вы бы поняли, что он командует армией. Впрочем, намёк на глубокую скорбь притупляет его взгляд.::
+::Войдя в просторный кабинет, вы видите пожилого мужчину, который смотрит в окно. Несмотря на свой возраст, он находится в хорошей физической форме; он оборачивается энергичным движением, будто совершенно не стеснённый полным металлическим доспехом. Он устремляет свой взор на вас -- даже если бы вы встретили этого человека на улице, одетого в лохмотья и покрытого грязью, уже только по его глазам вы бы поняли, что он командует армией. Впрочем, в его взгляде читается глубокая печаль.::
 
-Вольно, боец. Мне всегда приятно познакомиться с лучшими офицерами Преторианской службы безопасности. Я Арчибальд Найт, и из-за ситуации с безликими мы смогли встретиться только сейчас.<end>
+Вольно, боец. Я всегда рад лично познакомиться с лучшими офицерами Преторианской службы безопасности. Я Арчибальд Найт, и из-за ситуации с безликими мы смогли встретиться только сейчас.<end>
 
 =>a24_original
 It's a pleasure to meet you too, sir.<end>
@@ -154,7 +154,7 @@ It's a pleasure to meet you too, sir.<end>
 Indeed. I've heard a lot about your endeavors so far, and considering the number of very frail recruits we've had lately, I'm happy to see we still have men and women of courage. ::He sighs.:: Do tell me, do you know why I summoned you here?<end>
 
 =>q25
-Действительно. Я много слышал о ваших делах, а учитывая качество тех немногих рекрутов, которые были у нас в последнее время, я рад видеть, что у нас есть ещё храбрые мужчины и женщины. ::Он вздыхает.:: Скажите мне, вы знаете, зачем я позвал вас?<end>
+Прекрасно. Я наслышан о ваших успехах, и учитывая количество никчёмных рекрутов мы набираем в последнее время, я рад видеть, что у нас есть ещё храбрые мужчины и женщины. ::Он вздыхает.:: Скажите, вы догадываетесь, почему я вызвал вас?
 
 =>q26_original
 <end>
@@ -166,7 +166,7 @@ Indeed. I've heard a lot about your endeavors so far, and considering the number
 To give me a promotion?<end>
 
 =>a27
-Дать мне повышение?<end>
+Чтобы дать мне повышение?<end>
 
 =>q28_original
 Very good. That one was obvious, I believe.<end>
@@ -178,13 +178,13 @@ Very good. That one was obvious, I believe.<end>
 From now on, you hold a rank of senior enforcer. Therefore, you are given full access to Praetorian Security armory and can purchase weapons and equipment there. For any further details, you are to talk to Lieutenant Stratford.<end>
 
 =>q29
-Отныне ваше звание -- старший боец. Таким образом, вам предоставляется полный доступ к оружейной Преторианской службы безопасности, там можно приобрести оружие и снаряжение. Для получения более подробной информации вам нужно поговорить с лейтенантом Стратфордом.<end>
+Отныне ваше звание -- старший боец. Также, вам предоставляется полный доступ к оружейной Преторианской службы безопасности, где вы можете приобрести оружие и снаряжение. Для получения более подробной информации, поговорите с лейтенантом Стратфордом.<end>
 
 =>q30_original
 There is also another reason why you are here today...<end>
 
 =>q30
-Есть также другая причина, почему вы здесь сегодня...<end>
+Есть также другая причина, почему вы находитесь здесь сегодня...<end>
 
 =>q31_original
 ::He makes a longer pause, and it is apparent that something is deeply bothering him.:: 
@@ -218,7 +218,7 @@ It's horrible. I have all this! Look! Power, wealth, everything I want! Yet, I l
 Was the murderer caught?<end>
 
 =>a35
-Убийца был пойман?<end>
+Убийцу поймали?<end>
 
 =>q36_original
 No. I... I've been told he was murdered by... Cornell. Some Cornell and his band of criminals called the Acid Hunters.<end>
@@ -230,7 +230,7 @@ No. I... I've been told he was murdered by... Cornell. Some Cornell and his band
 I know about them. They caused trouble in other stations as well.<end>
 
 =>a37
-Я знаю о них; они стали причиной неприятностей и на других станциях.<end>
+Я знаю о них; они стали причиной неприятностей на других станциях.<end>
 
 =>q38_original
 In that I had no doubts. ::He sighs.:: However, something doesn't add up.<end>
@@ -252,7 +252,7 @@ Apparently his son Miland was there and had seen the whole thing happen. Erika, 
 =>q40
 После того как моего мальчика... После инцидента все мы -- олигархи -- собрались и обсудили... инцидент. Руперт -- президент КорТех -- утверждал, что эти Кислотные охотники хладнокровно убили моего мальчика.
 
-По его словам, его сын Миланд был там и видел, как всё случилось. Дочь Эдстрома Эрика тоже там присутствовала, но они меня не убедили в том, что всё случилось именно так.<end>
+По его словам, его сын Миланд был там и видел, как всё случилось. Дочь Эдстрома Эрика тоже там присутствовала, но они не убедили меня в том, что всё случилось именно так.<end>
 
 =>a41_original
 So, you want me to kill the Acid Hunters?<end>
@@ -264,7 +264,7 @@ So, you want me to kill the Acid Hunters?<end>
 Not yet. ::He sighs.:: I want you to find them and bring them to me. I want to know what happened. Find these Acid Hunters and... Cornell. If he is the killer, I want his head brought to me. But if he is not, I want to know what in the bloody hell happened there and who pulled the trigger that blew my Edmund's brains all over the pavement!<end>
 
 =>q42
-Пока нет. ::Он вздыхает.:: Я хочу, чтобы вы нашли их и привели их ко мне. Я хочу знать, что случилось. Найдите этих Кислотных охотников и... Корнелла. Если он убийца, принесите мне его голову. Но если это не он, я хочу знать, какого хрена там произошло и кто нажал на курок и разнёс мозги моего Эдмунда по тротуару!<end>
+Пока нет. ::Он вздыхает.:: Я хочу, чтобы вы нашли их и привели ко мне. Я хочу знать, что случилось. Найдите этих Кислотных охотников и... Корнелла. Если он убийца, принесите мне его голову. Но если это не он, я хочу знать, какого хрена там произошло и кто нажал на спуск и разнёс мозги моего Эдмунда по тротуару!<end>
 
 =>q43_original
 I need to calm down. ::He takes a deep breath.:: Enforcer... *Senior* Enforcer, my men <end>
@@ -276,7 +276,7 @@ I need to calm down. ::He takes a deep breath.:: Enforcer... *Senior* Enforcer, 
 have found someone who knew where the Acid Hunters are located. He himself was murdered, but the information on his computer revealed <end>
 
 =>q44
-нашли человека, который знал, где находятся Кислотные охотники. Сам он был убит, но информация на его кпк раскрыла, что они сосредоточены <end>
+нашли человека, который знал, где скрываются Кислотные охотники. Сам он был убит, но информация на его компьютере раскрыла, что их надо искать <end>
 
 =>q45_original
 that they are hiding beneath the city - in the sewers. Go there, and follow these directions...<end>
@@ -288,7 +288,7 @@ that they are hiding beneath the city - in the sewers. Go there, and follow thes
 As my investigators explained: <end>
 
 =>q46
-Как объяснили мои следователи: <end>
+Вот что передали мои следователи: <end>
 
 =>q47_original
 "Go into the sewers and find a large drain pipe, one a man can walk into. This pipe has ladders to different chambers, and one of them has a crack in the wall. Put your hand in the crack and you'll find a lever. Pull the lever, and the entrance to their lair will be revealed."<end>
@@ -300,7 +300,7 @@ As my investigators explained: <end>
 I've already been to their hideout.<end>
 
 =>a48
-Я был$(#/а) в их убежище.<end>
+Я уже был$(#/а) в их убежище.<end>
 
 =>q49_original
 ::Your answer prompts a confused pause. He then continues.:: 
@@ -308,9 +308,9 @@ I've already been to their hideout.<end>
 Well tell me - did you find them?<end>
 
 =>q49
-::Ваш ответ вызывает растерянную паузу. Затем он продолжает.::
+::Ваш ответ на мгновение вызывает его замешательство.::
 
-Говорите - вы нашли их?<end>
+Что же, говорите -- вы нашли их?<end>
 
 =>q50_original
 <end>
@@ -322,7 +322,7 @@ Well tell me - did you find them?<end>
 Cornell confessed. He is the one who killed your son. And this is his head. ::Show him Cornell's head.::<end>
 
 =>a51
-Корнелл во всём признался. Это он убил вашего сына. Вот его голова. ::Показать ему голову Корнелла.::<end>
+Корнелл во всём признался, -- это он убил вашего сына. Вот его голова. ::Показать ему голову Корнелла.::<end>
 
 =>q52_original
 So, it is true! Very good. Very good. I had my doubts, as I never liked Miland... but if that swine confessed...<end>
@@ -334,7 +334,7 @@ So, it is true! Very good. Very good. I had my doubts, as I never liked Miland..
 Thank you for this, $(context.player.Name). Now I can be at peace. Accept this. ::He gives you 600 charons.::<end>
 
 =>q53
-Спасибо вам за это, $(context.player.Name). Теперь я могу быть спокоен. Примите это. ::Он даёт вам 600 харонов.::<end>
+Спасибо вам за это, $(context.player.Name). Теперь я смогу найти покой. Примите это. ::Он даёт вам 600 харонов.::<end>
 
 =>q54_original
 Time to move forward, if possible. I have another matter that calls for your assistance.<end>
@@ -394,7 +394,7 @@ How do I find the Acid Hunters again?<end>
 As my investigators explained: <end>
 
 =>q63
-Как объяснили мои следователи: <end>
+Как передали мои следователи: <end>
 
 =>q64_original
 "Go into the sewers and find a large drain pipe, one a man can walk into. This large pipe has ladders to different chambers, and one of them has a crack in the wall. Put your hand in the crack and you'll find a lever. Pull the lever, and the entrance to their lair will be revealed."<end>
@@ -432,7 +432,7 @@ The invasion, I will not lie, surprised all of us; what happened after the initi
 Certain - recent - discoveries have brought me closer to answering these questions: They are probing us, they are looking for something - and I now believe I can pinpoint where that thing is located.<end>
 
 =>q69
-Это вторжение -- врать не буду -- стало неожиданностью для нас всех; оно нас всех озадачило. Зачем использовать такие силы, чтобы просто отрезать нас от Северной Подземки? Зачем они здесь на самом деле, что им нужно?
+Это вторжение -- врать не буду -- стало неожиданностью для нас всех; оно нас всех озадачило. К чему задействовать такие силы, чтобы просто отрезать нас от Северной Подземки? Зачем они здесь на самом деле, что им нужно?
 
 Анализ полученных недавно сведений дал мне некоторые ответы: они прощупывают нас, они ищут что-то, и я теперь думаю, что могу определить, где находится это «что-то».<end>
 
@@ -452,7 +452,7 @@ Cornell said that the Faceless were following them.<end>
 Indeed! The Faceless want that device, and it is held in one of Coretech's research facilities. Simmons thinks he can outsmart us, but not only have we confirmed the location of this facility, we also have a way to get *you* in there. We are, after all, Praetorian Security.<end>
 
 =>q72
-Действительно! Безликие хотят это устройство, и оно находится в одной из лабораторий КорТех. Симмонс думает, что может перехитрить нас, но нам не только известно местоположение данного объекта, у нас есть также возможность внедрить *вас* туда. Мы, в конце концов, Преторианская служба безопасности.<end>
+Действительно! Безликие хотят заполучить это устройство, и оно сейчас находится в одной из лабораторий КорТех. Симмонс думает, что может перехитрить нас, но нам не только известно местоположение данного объекта, -- у нас есть также возможность внедрить *вас* туда. Мы, в конце концов, Преторианская служба безопасности.<end>
 
 =>a73_original
 Won't this affect your relationship with Coretech?<end>
@@ -496,7 +496,7 @@ It won't. Even if they do find us out - unlikely as it may be - what could they 
 But... we won't be found out - you will make sure of it.<end>
 
 =>q79
-Не повлияет. Даже если они обо всём узнают, что маловероятно -- что они могут сделать? Если я прав, наши действия избавят Кор-Сити от угрозы безликих. Если я ошибаюсь, значит мы вмешиваемся ввиду угрозы безопасности. Любая отговорка подойдёт. Мы должны защитить порядок, а его драгоценная лаборатория у нас на пути. Как бы то ни было, Симмонсу скрывать больше чем нам, так что, вероятнее всего, он будет просто помалкивать.
+Не повлияет. Даже если они обо всём узнают, -- что маловероятно, -- что они могут сделать? Если я прав, наши действия избавят Кор-Сити от угрозы безликих. Если я ошибаюсь, значит мы вмешиваемся ввиду угрозы безопасности. Любая отговорка подойдёт. Мы должны защитить порядок, а его драгоценная лаборатория у нас на пути. Как бы то ни было, Симмонсу есть что скрывать больше чем нам, так что, вероятнее всего, он будет просто помалкивать.
 
 Но... они же ничего не узнают -- вы об этом позаботитесь.<end>
 
@@ -510,7 +510,7 @@ I've already been to this research facility.<end>
 You have? Very good - *very* good. What did you discover?<end>
 
 =>q81
-Очень *хорошо*! Что вы обнаружили?<end>
+Очень, *очень* хорошо! Что вы обнаружили?<end>
 
 =>q82_original
 <end>
@@ -522,19 +522,19 @@ You have? Very good - *very* good. What did you discover?<end>
 The device was indeed in the research facility, but at the last moment, Tchortists stormed in and stole the device. Then they disappeared.<end>
 
 =>a83
-Устройство действительно было в лаборатории, но в последний момент чортисты вломились и похитили его. Затем они исчезли.<end>
+Устройство действительно было в лаборатории, но в последний момент чортисты вломились туда штурмом и похитили его. Затем они исчезли.<end>
 
 =>q84_original
 Tchortists? What in bloody hell do they intend to do with that thing?<end>
 
 =>q84
-Чортисты? Что они собираются делать с этой штукой?<end>
+Чортисты? Они-то что собираются делать с этой штукой?<end>
 
 =>a85_original
 I went through the logs at the facility. The researchers there discovered that the device is actually a xeno-artifact. They never learned how to use it, if it's even possible, but the bottom line is that the artifact is potentially extremely powerful.<end>
 
 =>a85
-Я просмотрел$(#/а) журналы на объекте. Исследователи обнаружили, что устройство -- на самом деле, ксено-артефакт. Они ничего не узнали о том, как его использовать, если это вообще возможно, но суть в том, что этот артефакт потенциально очень могущественный.<end>
+Я просмотрел$(#/а) журналы на объекте. Исследователи обнаружили, что устройство на самом деле ксено-артефакт. Они ничего не узнали о том, как его использовать, если это вообще возможно, но суть в том, что этот артефакт потенциально очень могущественный.<end>
 
 =>q86_original
 Xeno-artifact? I don't know what to say to this. A man thinks he learns a lot with age, but the more time passes, the more I realize how little I actually know about this world.<end>
@@ -552,7 +552,7 @@ The Faceless... Edmund... Coretech... I...<end>
 It's too much... ::He takes a deep breath.:: Get a hold of yourself, Archie... You can overcome this, just get a hold of yourself! Just need some time to think, that's all...<end>
 
 =>q88
-Это слишком... ::Он делает глубокий вдох.:: Держи себя в руках, Арчи... ты можешь преодолеть всё, просто возьми себя в руки! Просто нужно немного подумать, вот и всё...<end>
+Это слишком... ::Он делает глубокий вдох.:: Держи себя в руках, Арчи... ты можешь преодолеть всё, просто возьми себя в руки! Просто нужно хорошо подумать, вот и всё...<end>
 
 =>q89_original
 ::He looks at you.:: Senior Enforcer, you did very good today, and you have my gratitude. Report to Lieutenant Stratford when you have the time, it's about something you might find really interesting. Now I must ask of you to leave me. I need some time for myself.
@@ -580,13 +580,13 @@ That I don't know. I discovered nothing.<end>
 So this is it. In the end, we can only hope the Faceless will leave now that the Tchortists have the device, if they were after it at all! Indeed, this is just... too much.<end>
 
 =>q92
-Значит, вот и всё. В итоге нам остаётся только надеяться, что безликие уйдут -- теперь, когда устройство у чортистов, если они действительно за ним гоняются! Это просто... это слишком.<end>
+Значит, вот и всё. В итоге нам остаётся только надеяться, что безликие уйдут теперь, когда устройство у чортистов, если они действительно за ним гоняются! Это просто... это слишком.<end>
 
 =>a93_original
 There was a strange device being kept in the facility. But before I could get to it, Tchortists stormed in and stole the device. Then they disappeared.<end>
 
 =>a93
-Там хранилось странное устройство. Но прежде чем я успел$(#/а) добраться до него, чортисты вломились и похитили его. Затем они исчезли.<end>
+Там хранилось странное устройство. Но прежде чем я успел$(#/а) добраться до него, чортисты взяли лабораторию штурмом и похитили его. Затем они исчезли.<end>
 
 =>q94_original
 A strange device? That must be it! I'm sure the Faceless are after it, there is no other explanation. But what do the Tchortists want to do with it?<end>
@@ -604,13 +604,13 @@ Please continue, sir.<end>
 It's quite obvious: The Faceless want that device, and it is held in one of Coretech's research facilities. Simmons thinks he can outsmart us, but not only have we confirmed the location of this facility, we also have a way to get *you* in there. We are, after all, Praetorian Security.<end>
 
 =>q96
-Это совершенно очевидно: безликие хотят это устройство, и оно находится в одной из лабораторий КорТех. Симмонс думает, что может перехитрить нас, но нам не только известно местоположение данного объекта, у нас есть также возможность внедрить *вас* туда. Мы, в конце концов, Преторианская служба безопасности.<end>
+Это совершенно очевидно: безликие хотят заполучить это устройство, и оно сейчас находится в одной из лабораторий КорТех. Симмонс думает, что может перехитрить нас, но нам не только известно местоположение данного объекта, -- у нас есть также возможность внедрить *вас* туда. Мы, в конце концов, Преторианская служба безопасности.<end>
 
 =>q97_original
 We have detected some strange movement near one of, in Simmon's mind, hidden research facilities. Intel gathered there led me to believe that Coretech has something in that facility that the Faceless are after. I don't know what, but I'm positive *you* need to infiltrate the facility and discover what is the cause for all this hell.<end>
 
 =>q97
-Мы обнаружили какую-то странную активность возле одного из -- как думает Симмонс -- «скрытых» научно-исследовательских учреждений. Из собранных нами данных, я сделал вывод, что КорТех прячет там что-то, за чем охотятся безликие. Я не знаю что, но я уверен, что *вам* необходимо проникнуть на объект и узнать, что является причиной всего этого ада.<end>
+Мы обнаружили некую странную активность возле одного из -- как думает Симмонс -- его «скрытых» научно-исследовательских учреждений. Из собранных нами данных, я сделал вывод, что КорТех прячет там что-то, за чем охотятся безликие. Я не знаю, что это, но я уверен, что нам -- а именно, *вам* -- необходимо проникнуть на объект и узнать, что является причиной всего этого ада.<end>
 
 =>a98_original
 I have reason to believe that the Faceless are after a certain device that was brought here by the Acid Hunters.<end>
@@ -628,7 +628,7 @@ Is that so? In that case, this might shed some more light on this situation. The
 ::Let him continue.::<end>
 
 =>a100
-::Ждать пока он продолжит.::<end>
+::Ждать, пока он продолжит.::<end>
 
 =>q101_original
 More so, we also have a way to get you in there. We are, after all, Praetorian Security.<end>
@@ -658,7 +658,7 @@ Have you ever heard of the Acorn, a.k.a ACoNR?<end>
 No. Is it something I should be aware of?<end>
 
 =>q105
-Нет. Есть что-то, что я должен знать ?<end>
+Нет. Вы считаете, мне следует об этом знать?<end>
 
 =>q106_original
 <end>
@@ -670,7 +670,7 @@ No. Is it something I should be aware of?<end>
 I don't know much about it myself, but from my understanding it's a highly valuable piece of technology that could aid our forces greatly.<end>
 
 =>a107
-Я сам$(#/а) мало что знаю об этом, но, насколько я понимаю, это очень ценная технология, которая может очень помочь нашим войскам.<end>
+Я сам$(#/а) мало что о нём знаю, но насколько я понимаю, это очень ценная технология, которая может очень помочь нашим войскам.<end>
 
 =>q108_original
 I see. <end>
@@ -682,7 +682,7 @@ I see. <end>
 ::He pauses.:: It doesn't have anything to do with the Faceless, does it?<end>
 
 =>q109
-::Он делает паузу.:: Это не имеет ничего общего с безликим, не так ли?<end>
+::Он делает паузу.:: Это не имеет ничего общего с безликими, не так ли?<end>
 
 =>a110_original
 No.<end>
@@ -696,15 +696,15 @@ No.<end>
 Unless it is a question of utmost importance, urgency, or one your assignments, then I can't be bothered with it.<end>
 
 =>q111
-::Он медленно кивает.:- Старший Энфорсер, это, кажется, больше относится к нашему отделу Исследований и Разработок, чем к тому, с чем мне нужно иметь дело прямо сейчас.
+::Он медленно кивает.: Старший боец, я полагаю, этим заинтересуется наш отдел исследований и разработок, но в данный момент у меня есть более неотложные дела.
 
-Если это не вопрос чрезвычайной важности или одного из ваших заданий, тогда я не стану беспокоиться об этом.<end>
+Не беспокойте меня, если это не вопрос чрезвычайной важности или дело не касается одного из ваших заданий.<end>
 
 =>q112_original
 With that in mind, what else do you have for me?<end>
 
 =>q112
-Имея это в виду, что ещё у вас есть для меня?<end>
+С учётом этого, у вас есть ещё что добавить?<end>
 
 =>a113_original
 New Frontier Technologies<end>
@@ -716,13 +716,13 @@ New Frontier Technologies<end>
 All I know is that it's somehow connected to some high-tech machines capable of traversing great distances, even reaching the Surface. It could aid our forces greatly.<end>
 
 =>a114
-Всё, что я знаю, это то, что он каким-то образом связан с некоторыми высокотехнологичными машинами, способными преодолевать большие расстояния, и даже выходить на поверхность. Это могло бы очень помочь нашим войскам.<end>
+Всё, что я знаю, это то, что он имеет какое-то отношение к высокотехнологичным машинам, способным преодолевать большие расстояния и даже выходить на Поверхность. Это могло бы очень помочь нашим войскам.<end>
 
 =>a115_original
 It seems to be a device capable of manufacturing highly advanced things, like objects and machinery. It could aid our forces greatly.<end>
 
 =>a115
-Кажется, это устройство, способное производить высокотехнологичные предметы, такие как устройства и машины. Оно может очень помочь нашим войскам.<end>
+Кажется, это устройство, способное производить высокотехнологичные объекты, такие как устройства и машины. Оно может очень помочь нашим войскам.<end>
 
 =>q116_original
 Incredible. <end>
@@ -746,13 +746,13 @@ It's a supercomputer capable of controlling nanobots that can use materials from
 Never mind. There was something else I wanted to ask you.<end>
 
 =>a119
-Забудь. Я хотел$(#/а) поговорить ещё кое о чём.<end>
+Забудьте. Я хотел$(#/а) поговорить ещё кое о чём.<end>
 
 =>q120_original
 ::He looks at you sternly.:: Speak.<end>
 
 =>q120
-::Он строго смотрит на вас.:: Говори.<end>
+::Он строго смотрит на вас.:: Я слушаю.<end>
 
 =>a121_original
 About the Acorn again...<end>
@@ -794,13 +794,13 @@ Can you tell me how the Oligarchy came to be?<end>
 Indeed I can. You seem too young to remember much of Biocorp, right? You see, I used to work for them. They were a supercorporation that owned nearly everything in Underrail. In this city, Biocorp had one of the largest research centres back then, and I used to work there as the chief of Biocorp Security Forces.<end>
 
 =>q127
-Конечно, я могу. Вы, похоже, слишком молоды, чтобы помнить Биокорп, верно? Видите ли, я раньше работал на них. Это была суперкорпорация, которая владела почти всем в Подземке. В этом городе у Биокорп тогда был один из крупнейших научно-исследовательских центров, и я там работал в качестве начальника службы безопасности в составе ВСБК -- Вооружённых Сил Биокорп.<end>
+Конечно, могу. Вы, похоже, слишком молоды, чтобы помнить Биокорп, верно? Видите ли, я когда-то работал на них. Это была суперкорпорация, которая владела почти всем в Подземке. В этом городе у Биокорп тогда был один из крупнейших научно-исследовательских центров, и я там работал в качестве начальника службы безопасности в составе ВСБК -- Вооружённых Сил Биокорп.<end>
 
 =>q128_original
 The mighty Biocorp had its own problems, however. Quite serious. The Old Biocorp fragmented some two hundred years ago, but was reformed about a century later. However, it too suffered a similar fate and was soon reduced to clinging to the edge of the abyss, when Underrail Protectorate came in and stepped on its fingers some sixteen or so years ago. Biocorp couldn't fight them - we were simply too weak. North Underrail headquarters fell quickly. The head of the Core HQ, an apex technocrat called Louis Thorne, wanted us to resist them, to fight back, but it would only mean signing our death warrants.<end>
 
 =>q128
-У могучей Биокорп однако были свои проблемы. Довольно серьёзные. Старая Биокорп была разрушена около двухсот лет назад, но была воссоздана в следующем веке. Несмотря на это, она повторила свою судьбу и уже цеплялась за край обрыва до тех пор, пока около шестнадцати лет назад не пришёл Протекторат Подземки и не наступил им на пальцы. Биокорп не могла бороться с ними, мы были просто слишком слабы. Штаб Северной Подземки вскоре пал. Глава центра Кор-Сити, верховный технократ по имени Луи Торн -- он хотел дать им отпор, но это означало бы только то, что мы подпишем себе смертный приговор.<end>
+У могучей Биокорп, однако, были свои проблемы -- довольно серьёзные. Старая Биокорп распалась на части около двухсот лет назад, но была воссоздана в следующем веке. Несмотря на это, она вновь повторила свою судьбу и уже висела на краю обрыва, когда около шестнадцати лет назад пришёл Протекторат Подземки и наступил ей на пальцы. Биокорп не могла противостоять Протекторату, мы были просто слишком слабы. Штаб Северной Подземки вскоре пал. Глава центра Кор-Сити, верховный технократ по имени Луи Торн -- он хотел дать отпор, но это означало бы только то, что мы подпишем себе смертный приговор.<end>
 
 =>q129_original
 We had to remove him from power. Soon after, me and Rupert, Rupert Simmons, who was the technocrat in charge of the research sector, both took over the city. Everything was now in our hands, and those hands turned out to be full of problems. Indeed, we had a decadent city to manage. No order, no law - nothing. I formed Praetorian Security from former Biocorp Security soldiers, but we were few in numbers and were under-equipped to tame the situation.
@@ -808,21 +808,21 @@ We had to remove him from power. Soon after, me and Rupert, Rupert Simmons, who 
 People were fighting throughout the city, killing each other in the most violent ways possible, while others fled, or stayed to watch. When I saw that, I knew what I had to do to get this place on its feet again. Slowly but surely - we created the Arena.<end>
 
 =>q129
-Нам пришлось отстранить его от власти. Вскоре после этого я и Руперт -- Руперт Симмонс, который был главным технократом в научно-исследовательском секторе, -- взяли город под свой контроль. Всё было в наших руках -- и это был ворох проблем. В наших руках оказался распадающийся город. Ни порядка, ни закона -- ничего. Я сформировал Преторианскую службу безопасности из бывших солдат ВСБК, но нас было мало, и мы были недостаточно оснащены, чтобы переломить ситуацию.
+Нам пришлось отстранить его от власти. Вскоре после этого я и Руперт -- Руперт Симмонс, который был главным технократом в научно-исследовательском секторе, -- взяли Кор под свой контроль. Всё было в наших руках -- и это оказался ворох проблем. Нам пришлось ставить на ноги распадающийся город. Ни порядка, ни закона -- ничего. Я сформировал Преторианскую службу безопасности из бывших солдат ВСБК, но нас было мало и мы были недостаточно оснащены, чтобы переломить ситуацию.
 
-Одни люди дрались по всему городу, убивая друг друга самыми жестокими способами из возможных, в то время как другие бежали либо наблюдали со стороны. Когда я увидел это, то понял что нужно делать, чтобы снова поставить это место на ноги. Медленно, но верно, мы создали Арену.<end>
+Пока одни превращали город в поле битвы, убивая всех подряд самыми жестокими способами из возможных, другие бежали либо просто наблюдали со стороны. Когда я увидел это, то понял, что нужно делать, чтобы снова поставить это место на ноги. Постепенно, шаг за шагом, мы создали Арену.<end>
 
 =>q130_original
 A few years later, Edstrom came along and did his magic, and elevated Arena to what it is now. The rest you know. With Arena's popularity, we had enough funds to begin rebuilding this place again. The three of us remained in power ever since.<end>
 
 =>q130
-Несколько лет спустя, Эдстром пришёл и сотворил свою магию, и раскрутили Арену. Остальное вы знаете. С ростом популярности Арены, у нас было достаточно средств, чтобы отстроить это место заново. Мы трое до сих пор у власти.<end>
+Несколько лет спустя, пришёл Эдстром и сотворил свою магию, по-настоящему раскрутив Арену. Остальное вы знаете. С ростом популярности Арены, мы получили достаточно средств, чтобы отстроить город заново. Мы втроём с тех пор у власти.<end>
 
 =>a131_original
 I couldn't connect all the dots at the time, but now I'm certain he is the one who killed your son. And this is his head. ::Show him Cornell's head.:: He was guilty of some other crimes as well.<end>
 
 =>a131
-В то время я не мог(#/ла) связать все точки, но теперь я уверен(#/а). Это он убил вашего сына. Вот его голова. ::Показать ему голову Корнелла.:: Он был виновен и в других преступлениях.<end>
+В то время я не смог(#/ла) связать все сведения воедино, но теперь я уверен(#/а). Это он убил вашего сына. Вот его голова. ::Показать ему голову Корнелла.:: Он был виновен и в других преступлениях.<end>
 
 =>a132_original
 I interrogated them, and they told a different story regarding Edmund's death.<end>
@@ -834,13 +834,13 @@ I interrogated them, and they told a different story regarding Edmund's death.<e
 ::He calmly observes you, responding after the delay.:: Speak...<end>
 
 =>q133
-::Он несколько секунд пристально смотрит на вас, затем отвечает.:: Говорите...<end>
+::Он несколько секунд пристально смотрит на вас.:: Говорите...<end>
 
 =>a134_original
 Miland shot your son. The Acid Hunters were selling a strange device that both Miland and Edmund wanted to buy. Edmund kept outbidding Miland, and they got into a fight. Things escalated, and it ended with Edmund getting shot. Miland then took the device and escaped with it.<end>
 
 =>a134
-Миланд застрелил вашего сына. Кислотные охотники пытались продать странное устройство, которое хотели купить и Миланд и Эдмунд. Эдмунд перебивал ставку, и они с Миландом поссорились. Обстановка накалилась, и в итоге Эдмунда застрелили. Потом Миланд взял устройство и убежал с ним.<end>
+Миланд застрелил вашего сына. Кислотные охотники искали покупателей на некое странное устройство, и ими оказались Миланд и Эдмунд. Эдмунд неоднократно перебивал ставку Миланда, и дошло до драки между ними. Обстановка накалилась, и в итоге Эдмунд оказался убит. После этого Миланд забрал устройство и убежал с ним.<end>
 
 =>q135_original
 ::He listens to your story, and you can slowly feel his eyes radiate pure rage. Once you are finished, he bursts.:: 
@@ -848,33 +848,33 @@ Miland shot your son. The Acid Hunters were selling a strange device that both M
 So, that is why Simmons was so relentless on hunting down the Acid Hunters! To protect his little bastard son! Bloody hell, I should have ended him all those years ago, but now, I will kill them both... I... I...!<end>
 
 =>q135
-::Он слушает ваш рассказ, и вы можете видеть, как его глаза начинают излучать чистую ярость.
+::Пока он слушает ваш рассказ, вы можете видеть, как в его глазах нарастает ярость. Едва дав вам закончить, он взрывается.::
 
-Как только вы заканчиваете, он взрывается.:: Так вот почему Симмонс так неустанно разыскивал Кислотных охотников! Чтобы прикрыть своего маленького ублюдка! Должен был прикончить его несколько лет назад, но теперь я убью их обоих... я... я...<end>
+Так вот почему Симмонс так неустанно разыскивал Кислотных охотников! Чтобы прикрыть своего маленького ублюдка! Сколько лет у меня было, чтобы прикончить его, но теперь я убью их обоих... я... я...<end>
 
 =>q136_original
 I must remain calm... ::He takes a deep breath.:: Thank you for this, $(context.player.Name). I am in your debt. Even though it won't return my boy, now I truly know who the real killer is. Simmons - hell awaits you. Accept this for your actions. ::He gives you 600 charons.::<end>
 
 =>q136
-Я должен сохранять спокойствие... ::Он делает глубокий вдох.:: Спасибо вам за это, $(context.player.Name). Я у вас в долгу. Хотя это и не вернёт моего мальчика, теперь я знаю, кто настоящий убийца. Симмонс, тебя ждёт ад. Примите это за вашу работу. ::Он даёт вам 600 харонов.::<end>
+Я должен сохранять спокойствие... ::Он делает глубокий вдох.:: Спасибо вам за всё, $(context.player.Name). Я у вас в долгу. Хотя это и не вернёт моего мальчика, теперь я знаю, кто настоящий убийца. Симмонс, тебя ждёт ад. Примите это за вашу работу. ::Он даёт вам 600 харонов.::<end>
 
 =>q137_original
 Indeed, the information you've given me is *in-valuable*. I have another matter that calls for your assistance, and it is closely related to what you just told me.<end>
 
 =>q137
-Информация, которую вы сообщили мне, действительно *бесценна*. У меня есть другое дело, которое требует вашего участия, и это тесно связанно с тем, что вы только что сказали мне.<end>
+Информация, которую вы сообщили мне, поистине *бесценна.* У меня есть дело, которое требует вашего участия, и оно тесно связанно с тем, что вы только что сказали мне.<end>
 
 =>a138_original
 I couldn't connect all the dots at the time, but then I learned from them a different story regarding Edmund's death.<end>
 
 =>a138
-В то время я не мог(#/ла) связать все точки, но от них я узнал(#/а) другую историю, связанную со смертью Эдмунда.<end>
+В то время я не смог(#/ла) связать все сведения воедино, но от них я узнал(#/а) другую историю о смерти Эдмунда.<end>
 
 =>a139_original
 They escaped before I got there.<end>
 
 =>a139
-Они сбежали прежде, чем я добрал$(#ся/ась) до них.<end>
+Они сбежали прежде чем я добрал$(#ся/ась) до них.<end>
 
 =>q140_original
 I see, so it's like everything's against me and my son. Bloody Acid Hunters! Bloody... Bloody everything!<end>
@@ -940,7 +940,7 @@ Straight from the informant's mouth: <end>
 have brought someone for questioning who knows where the Acid Hunters are located. After some persuasion, he revealed <end>
 
 =>q150
-привели кое-кого на допрос - того, кто знает, где находятся Кислотные охотники. После некоторого убеждения он показал, что они сосредоточены <end>
+привели кое-кого на допрос -- того, кто знает, где находятся Кислотные охотники. После некоторого убеждения, он показал, что они скрываются <end>
 
 =>a151_original
 You want me to find them and bring them to justice?<end>
@@ -952,7 +952,7 @@ You want me to find them and bring them to justice?<end>
 Close... ::He sighs.:: I want you to find them and bring them to me. I want to find out what happened. Find these Acid Hunters and... Cornell. If he is the killer, I want his head brought to me. But if he is not, I want to know what in the bloody hell happened there and who pulled the trigger that blew my Edmund's brain all over the pavement!<end>
 
 =>q152
-Почти... ::Он вздыхает.:: Я хочу, чтобы вы нашли их и привели их ко мне. Я хочу знать, что случилось. Найдите этих Кислотных охотников и... Корнелла. Если он убийца, принесите мне его голову. Но если это не он, я хочу знать, какого хрена там произошло и кто нажал на курок и разнёс мозги моего Эдмунда по тротуару!<end>
+Да, но... ::Он вздыхает.:: Я хочу, чтобы вы нашли их и привели ко мне. Я хочу знать, что случилось. Найдите этих Кислотных охотников и... Корнелла. Если он убийца, принесите мне его голову. Но если это не он, я хочу знать, какого хрена там произошло и кто нажал на спуск и разнёс мозги моего Эдмунда по тротуару!<end>
 
 =>a153_original
 What do you want me to do?<end>
@@ -964,7 +964,7 @@ What do you want me to do?<end>
 ::He sighs.:: I want you to find them and bring them to me. I want to find out what happened. Find these Acid Hunters and... Cornell. If he is the killer, I want his head brought to me. But if he is not, I want to know what in the bloody hell happened there and who pulled the trigger that blew my Edmund's brains all over the pavement!<end>
 
 =>q154
-::Он вздыхает.:: Я хочу, чтобы вы нашли их и привели их ко мне. Я хочу знать, что случилось. Найдите этих Кислотных охотников и... Корнелла. Если он убийца, принесите мне его голову. Но если это не он, я хочу знать, какого хрена там произошло и кто нажал на курок и разнёс мозги моего Эдмунда по тротуару!<end>
+::Он вздыхает.:: Я хочу, чтобы вы нашли их и привели ко мне. Я хочу знать, что случилось. Найдите этих Кислотных охотников и... Корнелла. Если он убийца, принесите мне его голову. Но если это не он, я хочу знать, какого хрена там произошло и кто нажал на спуск и разнёс мозги моего Эдмунда по тротуару!<end>
 
 =>a155_original
 They caused trouble in other stations as well.<end>
@@ -1012,7 +1012,7 @@ I'm very sorry to hear that, sir. Accept my condolences.<end>
 Thank you... My dear Edmund. He was young, he was smart, he was...<end>
 
 =>q162
-Спасибо... мой дорогой Эдмунд. Он был молод, он был умён, он был...<end>
+Благодарю... мой дорогой Эдмунд. Он был молод, он был умён, он был...<end>
 
 =>a163_original
 To send me on a super secret mission to destroy the Faceless threat and save Core City!<end>
