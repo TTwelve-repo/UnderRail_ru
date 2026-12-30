@@ -10,9 +10,9 @@ You really want those hostages to die, don't you? Get going.<end>
 Glad you could make it in one piece, $(#bro/sis). The area is clear, as I had hoped, so let's get started.<end>
 
 =>q2
-::Улу, похоже, не беспокоит вонь в этом месте, должно быть, в этом заслуга его респиратора. Он кивает при вашем приближении.:: 
+::Улу, похоже, не беспокоит вонь в этом месте -- должно быть, в этом заслуга его респиратора. Он кивает, заметив ваше приближение.:: 
 
-Рад видеть, что ты добрал$(#ся/ась) в целости и сохранности, $(#брат/сестра). Тут чисто, как я и ожидал, так что давай начнём.<end>
+Рад видеть, что ты добрал$(#ся/ась) в целости и сохранности, $(#брат/сестра). Тут всё чисто, как я и ожидал, так что давай приступать.<end>
 
 =>q3_original
 I'll now unlock this door for you, what you need to do is as we have talked about: You go through the caves, and at the far end you'll find the back entrance to the security room, below the warehouse. Once you're inside, find a way to disable the security system. Whether it's a console or some other controls, make sure to smash them just in case; we don't want anyone turning the defenses back on at the wrong moment.
@@ -20,9 +20,9 @@ I'll now unlock this door for you, what you need to do is as we have talked abou
 As soon as the defenses are down, our team will move in and take care of the rest. Then we all meet back in JKK building and have a brew or something. Any questions?<end>
 
 =>q3
-Я тебе сейчас открою дверь, действуй как договорились: иди через пещеры, в дальнем конце найдёшь запасной вход в комнату охраны под складом. Когда окажешься внутри, найди способ отключить систему безопасности. Будь то консоль или другие элементы управления, лучше разбей их, на всякий случай; нам ни к чему, чтобы кто-то включил её опять в самый неподходящий момент.
+Я тебе сейчас открою дверь, действуй как договорились: иди через пещеры, в дальнем конце найдёшь запасной вход в комнату охраны под складом. Когда окажешься внутри, найди способ отключить систему безопасности. Будь то консоль или другие элементы управления, лучше разбей их, на всякий случай: нам ни к чему, чтобы кто-то включил её опять в самый неподходящий момент.
 
-Как только защита будет отключена, наша команда вступит в игру и позаботится обо всём остальном. Потом мы все встретимся в здании КБР и выпьем, или ещё чего. Вопросы?<end>
+Как только защита будет отключена, наша команда вступит в игру и позаботится обо всём остальном. Потом мы встретимся в здании КБР и выпьем вместе или ещё чего. Вопросы?<end>
 
 =>q4_original
 <end>
@@ -46,7 +46,7 @@ Let's just say these people are very important, $(#bro/sis), and their deaths wo
 So be very careful what you do, and stay focused.<end>
 
 =>q7
-Так что будь очень осторож$(#ен/на) и сохраняй хладнокровие.<end>
+Так что, будь очень осторож$(#ен/на) и сосредоточься на миссии.<end>
 
 =>a8_original
 Who holds those hostages and why?<end>
@@ -58,7 +58,7 @@ Who holds those hostages and why?<end>
 All we know is that it is a mercenary group, highly trained and well-equipped from what we've learned, but who is behind them... that we don't know yet. <end>
 
 =>q9
-Всё, что мы знаем: это команда наёмников, хорошо обученных и хорошо оснащённых, но кто стоит за ними... Это нам пока не известно. <end>
+Всё, что мы знаем: это команда наёмников, хорошо обученных и оснащённых, но кто стоит за ними... Это нам пока не известно. <end>
 
 =>q10_original
 Once we secure the hostages, though, we should have more answers.<end>
@@ -88,7 +88,7 @@ Just keep your eyes wide open and be prepared for anything, $(#bro/sis). No one 
 How do you know all this stuff about the security and all?<end>
 
 =>a14
-Откуда ты столько знаешь о системах безопасности и всяком таком?<end>
+Откуда ты столько знаешь о системе безопасности и вообще?<end>
 
 =>q15_original
 Core City is very old, and so is the warehouse.<end>
@@ -100,7 +100,7 @@ Core City is very old, and so is the warehouse.<end>
 It's easy to find plans when they are needed. Now, them being outdated is... a different issue, but they get the job done.<end>
 
 =>q16
-Легко найти планы, когда они необходимы. То, что они устарели... другое дело, но подойдут и такие.<end>
+Легко найти чертежи, когда они необходимы. То, что они устарели... другое дело, но подойдут и такие.<end>
 
 =>a17_original
 The back entrance is through the caves?<end>
@@ -130,13 +130,13 @@ How do I disable the system?<end>
 I don't know, find a way. That is up to you.<end>
 
 =>q21
-Я не знаю, найди способ. Это твоё дело.<end>
+Я не знаю, найди способ. Это твоя задача.<end>
 
 =>q22_original
 I can't tell you everything.<end>
 
 =>q22
-У меня нет ответов на всё.<end>
+У меня нет всех ответов.<end>
 
 =>a23_original
 How come you didn't ask Praetorian Security for help?<end>
@@ -172,13 +172,13 @@ Sweet. Take good care over there - and don't fail us.<end>
 Me? Fail? ::Laugh.::<end>
 
 =>a28
-Я? Подвести? ::Рассмеяться.::<end>
+Я? Подведу? ::Рассмеяться.::<end>
 
 =>q29_original
 One more thing, $(context.player.Name), now that we are alone: Be very careful with Vivian.<end>
 
 =>q29
-Ещё одна вещь, $(context.player.Name), пока мы наедине: будь осторожней с Вивиан.<end>
+Ещё кое-что, $(context.player.Name), пока мы наедине: будь осторожней с Вивиан.<end>
 
 =>a30_original
 What do you mean?<end>
@@ -226,7 +226,7 @@ I'm ready.<end>
 Not interested. Will you let me go already?<end>
 
 =>a37
-Мне не интересно. Ты меня отпустишь или как?<end>
+Мне не интересно. Ты меня пропустишь или как?<end>
 
 =>q38_original
 ::Ola doesn't seem pleased by your response.:: Okay, okay... "whatever." Just know that you might regret not listening to what I had to say, $(#bro/sis). I'll now open the door for you.<end>
@@ -238,7 +238,7 @@ Not interested. Will you let me go already?<end>
 Yeah, you do that.<end>
 
 =>a39
-Да, правильно.<end>
+Да, давай.<end>
 
 =>a40_original
 I never failed anyone. Remember that.<end>
@@ -256,7 +256,7 @@ Hey, $(#bro/sis).<end>
 Hey $(#bro/sis), the big man wants to talk to you. Mr. Edstrom, that is. He's up in his office.<end>
 
 =>q42
-Привет, $(#брат/сестра), большой человек хочет с тобой поговорить. Я имею в виду самого господина Эдстрома. Он наверху, в своём кабинете.<end>
+Привет, $(#брат/сестра), большой босс хочет с тобой поговорить. Я имею в виду самого господина Эдстрома. Он наверху, в своём кабинете.<end>
 
 =>a43_original
 I will go and see him.<end>
@@ -268,7 +268,7 @@ I will go and see him.<end>
 Okay, this is how's it's gonna be: I'll go to the sewers beneath Core City and scout out the area first, make sure everything is clear. After that, I'll meet with you and we will proceed from there.<end>
 
 =>q44
-Ладно, сделаем так: я пойду в канализацию под Кор-Сити и исследую местность, проверю, всё ли чисто. После этого мы встретимся и продолжим оттуда.<end>
+Ладно, сделаем так: я пойду в канализацию под Кор-Сити и исследую местность, проверю, всё ли чисто. Там мы встретимся и продолжим.<end>
 
 =>a45_original
 How will I find you?<end>
@@ -286,13 +286,13 @@ It's simple: Enter the sewers from the docks, then take the first western tunnel
 Can't you leave bread crumbs behind you?<end>
 
 =>a47
-Может оставишь путь из хлебных крошек?<end>
+Может, оставишь мне след из хлебных крошек?<end>
 
 =>q48_original
 Those would attract hungry rathounds. Or muties, I don't know. ::He smiles.:: Anyway, see you there and good luck.<end>
 
 =>q48
-И привлеку голодных крысоволков. Или мутантов, я не знаю. ::Он улыбается.:: В любом случае, до встречи и удачи.<end>
+И привлеку голодных крысоволков? Или мутантов, я не знаю. ::Он улыбается.:: В любом случае, до встречи и удачи.<end>
 
 =>a49_original
 Got it, meet you there.<end>
@@ -310,7 +310,7 @@ I'll find you on my own; I like exploring.<end>
 Adventurous type. Sweet! As you wish, I'll meet you... there. Somewhere. Good luck.<end>
 
 =>q51
-Искатель приключений. Прекрасно! Как хочешь, встретимся с тобой... там. Где-нибудь. Удачи.<end>
+Искатель$(#/ница) приключений? Прекрасно! Как хочешь, встретимся с тобой... там. Где-нибудь. Удачи.<end>
 
 =>a52_original
 Sure, see you later.<end>
@@ -410,7 +410,7 @@ If I say I've got nothing more to show you, would you believe me?<end>
 Mr. Edstrom told me to talk to you about some equipment.<end>
 
 =>a67
-Мистер Эдстром велел поговорить с тобой о кое-каком оборудовании.<end>
+Мистер Эдстром велел поговорить с тобой о каком-то снаряжении.<end>
 
 =>q68_original
 Yeah, that's right. As of now, you have permission to purchase equipment from me if you'd like.<end>
@@ -450,7 +450,7 @@ That is superb! But, I wanted to ask you something else before I leave.<end>
 Go ahead.<end>
 
 =>q73
-Продолжайте.<end>
+Я слушаю.<end>
 
 =>a74_original
 Let's not keep the man waiting then. Bye.<end>
@@ -488,7 +488,7 @@ Hey, Ola. Where's Vivian? She said she'd meet me here.<end>
 $(#Bro/Sis)! How's it going? I've got your reward here for that job with Vivian. Here. ::He gives you 500 charons and a suit of leather armor.::<end>
 
 =>q79
-::Улыбка Улы немного шире чем обычно и выглядит немного фальшиво.::
+::Улыбка Улы немного шире чем обычно и выглядит несколько фальшиво.::
 
 $(#Братишка/Сестрёнка)! Как дела? Твоя награда за работу с Вивиан. Вот. ::Он даёт вам 500 харонов и кожаную броню.::<end>
 
@@ -502,7 +502,7 @@ Sweet, that is done. I've got nothing for you at the moment, but I'll get to you
 Sweet, that is done. Now, $(#bro/sis), I was told by Mr. Edstrom himself to get you up there in his office. I understand if you're nervous, but you really shouldn't be, he's totally groovy, totally chill. Just go there. Come on now.<end>
 
 =>q81
-Отлично, всё сделано. Теперь, $(#брат/сестра), мне было велено отправить тебя к самому мистеру Эдстрому в офис. Я понимаю, ты нервничаешь, но не стоит, он вообще нормальный чувак. Просто иди к нему. Не задерживайся.<end>
+Отлично, всё сделано. Теперь, $(#брат/сестра), мне было велено отправить тебя к самому мистеру Эдстрому в офис. Я понимаю, если ты нервничаешь, но не стоит, он вообще нормальный чувак. Просто зайди к нему. Не задерживайся.<end>
 
 =>a82_original
 You didn't answer my question about Vivian.<end>
@@ -538,7 +538,7 @@ What do you mean, "she's gone"?<end>
 You just have to be so damn annoying, don't you? She's gone. There is no more Vivian. Remember when I told you back then that we were suspicious that she was doing some funny business? Well, she was! She was a double agent, you idiot! She was working for Coretech! She was a spy, and if you had any idea what we uncovered while you were on you little "friendly" trip, you'd wipe that expression off your face.<end>
 
 =>q87
-Нравится тебе доставать людей? Её нет. Нет больше Вивиан. Помнишь, как я сказал тебе тогда, что мы подозреваем её в кое-каких тёмных делах. Ну так всё подтвердилось! Она была двойным агентом, тупица! Она работала на КорТех! Она шпионила за нами, и если бы ты только знал$(#/а), что мы раскрыли, пока вы с ней были на «дружественной» прогулке, то ты стёр$(#/ла) бы это выражение со своего лица.<end>
+Нравится тебе доставать людей? Её нет. Нет больше Вивиан. Помнишь, как я сказал тебе тогда, что мы подозреваем её в кое-каких тёмных делах. Ну так, всё подтвердилось! Она была двойным агентом, тупица! Она работала на КорТех! Она шпионила за нами, и если бы ты только знал$(#/а), что мы раскрыли, пока вы с ней были на «дружеской» прогулке, то ты стёр$(#/ла) бы это выражение со своего лица.<end>
 
 =>q88_original
 <end>
@@ -584,19 +584,19 @@ This is gold! I mean really!<end>
 It was all a lie. A lie! A LIE! Remember that! Now, I don't want to talk about her anymore, she doesn't deserve it. I suggest we put this behind us and, you know, continue with our jobs. I'll forget this little argument and play nice if you do too. Got it, *$(#bro/sis)*? Good...<end>
 
 =>q94
-Это всё была ложь. Ложь! ЛОЖЬ! Запомни! Всё, я не хочу говорить о ней больше, она этого не заслуживает. Я предлагаю оставить всё позади и, ну, знаешь, продолжать нашу работу. Я забуду этот маленький инцидент, и давай останемся друзьями, если ты не против. Ну что, *$(#брат/сестра)*? Хорошо...<end>
+Это всё была ложь. Ложь! ЛОЖЬ! Запомни! Всё, я не хочу говорить о ней больше, она этого не заслуживает. Я предлагаю оставить всё позади и, ну, знаешь, продолжать нашу работу. Я забуду этот маленький инцидент, и давай останемся друзьями, если ты не против. Ну что, *$(#брат/сестра)?* Хорошо...<end>
 
 =>a95_original
 I know you're lying, Ola. There's something fishy going on here and I intend to find out what.<end>
 
 =>a95
-Я знаю, что ты лжёшь, Ула. Что-то тут нечисто, и я выясню что.<end>
+Я знаю, что ты лжёшь, Ула. Что-то тут нечисто, и я выясню, что.<end>
 
 =>q96_original
 You do that - be an idiot. Or, accept the truth: She's gone! Gone! Gone! GONE! Now, I don't want to talk about her anymore. She doesn't deserve it. I suggest we put this behind us and, you know, continue with our jobs. I'll forget this little argument and play nice if you do too. Got it, *$(#bro/sis)*? Good...<end>
 
 =>q96
-Ты продолжаешь тупить. Просто прими правду: её нет! Нет! Нет! НЕТ! Я не хочу больше говорить о ней. Она этого не заслуживает. Я предлагаю оставить это позади и, ну, знаешь, продолжать нашу работу. Я забуду этот маленький инцидент, и давай останемся друзьями, если ты не против. Ну что, *$(#брат/сестра)*? Хорошо...<end>
+Ты продолжаешь тупить. Просто прими правду: её нет! Нет! Нет! НЕТ! Я не хочу больше говорить о ней. Она этого не заслуживает. Я предлагаю оставить это позади и, ну, знаешь, продолжать нашу работу. Я забуду этот маленький инцидент, и давай останемся друзьями, если ты не против. Ну что, *$(#брат/сестра)?* Хорошо...<end>
 
 =>a97_original
 You know what, I always thought she was pretty damn annoying. If she indeed was a Coretech spy, she deserved what she got.<end>
@@ -610,15 +610,15 @@ Listen n-- What, really!? ::His face twists into that of confusion.:: I.. I thou
 Phew, I'm glad we're good.<end>
 
 =>q98
-Слушай, н... что, правда?! ::Он в растерянности.:: Я... я думал, вы с ней подружились или типа того. ::Он начинает улыбаться.:: Я уже думал, ты бросишься на меня! Ты так напряг$(#ся/лась), $(#братишка/сестрёнка)! Да, её больше нет, и поделом ей. Давай забудем про всё это и... продолжим работать. 
+Слушай, я... что, правда?! ::Он в растерянности.:: Я... я думал, вы с ней подружились или типа того. ::Он начинает улыбаться.:: Я уже думал, ты бросишься на меня! Ты так напряг$(#ся/лась), $(#братишка/сестрёнка)! Да, её больше нет, и поделом ей. Давай забудем про всё это и... продолжим работать. 
 
-Фу, я рад, что мы поладили.<end>
+Уф, я рад, что всё в порядке.
 
 =>q99_original
 Well, if you idiot actually listened to what I had to say about her back in the sewers, you'd know that we had suspected her to be a double agent. But, you... you idiot! We've got all the evidence against her: She was a double agent working for Coretech! She was a spy, and if you had any idea what we uncovered while you were on your little "friendly" trip, you'd wipe that expression off your face. Surprised!? Well, you should have listened...<end>
 
 =>q99
-Ну, если бы ты, идиот$(#/ка), на самом деле слушал$(#/а) то, что я говорил о ней в канализации, то знал$(#/а) бы, что мы подозревали её в двойной игре. Но ты... ты идиот$(#/ка)! У нас есть все улики против неё: она была двойным агентом, работающим на КорТех! Она шпионила за нами, и если бы ты только знал$(#/а), что мы раскрыли, пока вы с ней были на «дружественной» прогулке, то ты стёр$(#/ла) бы это выражение со своего лица. Удивл$(#ён/ена)?! Ну, надо было слушать...<end>
+Ну, если бы ты, идиот$(#/ка), на самом деле слушал$(#/а) то, что я говорил о ней в канализации, то знал$(#/а) бы, что мы подозревали её в двойной игре. Но ты... ты идиот$(#/ка)! У нас есть все улики против неё: она была двойным агентом, работающим на КорТех! Она шпионила за нами, и если бы ты только знал$(#/а), что мы раскрыли, пока вы с ней были на «дружеской» прогулке, то ты стёр$(#/ла) бы это выражение со своего лица. Удивл$(#ён/ена)?! Ну, надо было слушать...<end>
 
 =>a100_original
 What the hell are you talking about? Tell me what happened to her!<end>
@@ -648,7 +648,7 @@ What can you tell me about JKK?<end>
 I like working here, I really do. Relaxed atmosphere, nice people, nice pay. What more could you want, $(#bro/sis)?<end>
 
 =>q104
-Мне нравится работать здесь, действительно нравится. Непринуждённая атмосфера, приятные люди, хорошо платят. Чего ещё желать, $(#брат/сестра)?<end>
+Мне нравится работать здесь, действительно нравится. Непринуждённая атмосфера, приятные люди, хорошая зарплата. Чего ещё желать, $(#брат/сестра)?<end>
 
 =>q105_original
 Work can get hard sometimes, though, but I don't mind. Except for when I'm sent to some backwater section of the city. Or worse!<end>
@@ -678,7 +678,7 @@ The Faceless will be dominated, $(#bro/sis). Core City will *not* fall.<end>
 Bye.<end>
 
 =>a109
-До свидания.<end>
+Пока.<end>
 
 =>q110_original
 Yup.<end>
@@ -702,7 +702,7 @@ Without delay. ::Barter.::<end>
 Maybe later. I had questions.<end>
 
 =>a113
-Может быть позже. У меня ещё остались вопросы.<end>
+Может быть, позже. У меня ещё остались вопросы.<end>
 
 =>q114_original
 Yeah?<end>
