@@ -4,9 +4,9 @@
 Ain't you that $(#dude who punched his wife in the face/gal who gave birth to twin girls) on my boat a couple of months ago? ::He then shakes his head as he realizes his error.:: Nah, nah, my bad. That $(#dude/gal) did look a lot like you, though. Anyway, I'm Rastko. Need a ride?<end>
 
 =>q1
-::Суровый паромщик встречает вас долгим задумчивым взглядом. После краткого осмотра он указывает на вас пальцем и говорит.::
+::Суровый паромщик встречает вас долгим задумчивым взглядом. После краткого осмотра, он указывает на вас пальцем и говорит: ::
 
-Не ты ли $(#тот чувак, что врезал жене по лицу на моей лодке/та женщина, что родила девочек-близнецов на моей лодке) пару месяцев назад? ::Он трясёт головой, понимая свою ошибку.:: Нет, нет, я ошибся. Но $(#тот чувак был очень похож/та девчонка была очень похожа) на тебя. Короче, я Растко. Подвезти куда?<end>
+Не ты ли $(#тот мужик, что врезал жене по лицу/та женщина, что родила близняшек) на моей лодке пару месяцев назад? ::Он качает головой, понимая свою ошибку.:: Нет, нет, я ошибся. Но $(#тот чувак был очень похож/та девчонка была очень похожа) на тебя. Короче, я Растко. Подвезти куда?<end>
 
 =>q2_original
 <end>
@@ -24,7 +24,7 @@ I need to get to Junkyard.<end>
 ::He glances at your jet ski.:: <end>
 
 =>q4
-::Он смотрит на твой гидроцикл.:: <end>
+::Он смотрит на ваш гидроцикл.:: <end>
 
 =>q5_original
 <end>
@@ -36,13 +36,13 @@ I need to get to Junkyard.<end>
 Well, after you've passed the Core Ring just sail straight south and after <end>
 
 =>q6
-Ну, после того как пройдёте кольцо Кор, следуйте прямо на юг, а затем <end>
+Ну, после того как пройдёшь кольцо Кор, следуй прямо на юг, а затем<end>
 
 =>q7_original
 a while you'll see Junkyard on the western bank. Can't miss it.<end>
 
 =>q7
-через некоторое время вы увидите Свалку на западном берегу. Её невозможно не заметить.<end>
+ через некоторое время увидишь Свалку на западном берегу. Её невозможно не заметить.<end>
 
 =>q8_original
 <end>
@@ -66,7 +66,7 @@ How do I get to Junkyard?<end>
 How do I get to South Gate Station?<end>
 
 =>a11
-Как добраться до станции Саут-Гейт?<end>
+Как мне добраться до станции Саут-Гейт?<end>
 
 =>a12_original
 How do I get to Camp Hathor?<end>
@@ -90,13 +90,13 @@ Want me to take you somewhere?<end>
 you've passed Junkyard look to the east for the SGS docks.<end>
 
 =>q15
-пройдя Свалку, поверните на восток к докам ССГ.<end>
+, пройдя Свалку, поверни на восток к пристани ССГ.<end>
 
 =>q16_original
 Sail east past the Core Ring and The Rig, through the Dreadpool, and then turn south and follow Isaac's River until you see the camp on the western bank.<end>
 
 =>q16
-Следуйте на восток мимо кольца Кор и Буровой, через озеро Страха, а затем поверните на юг и следуйте по реке Исаака, пока не увидите лагерь на западном берегу.<end>
+Следуй на восток мимо кольца Кор и Буровой, через озеро Страха, а затем поверни на юг и следуй по реке Исаака, пока не увидишь лагерь на западном берегу.<end>
 
 =>q17_original
 Sure, I can get you there, <end>
@@ -126,7 +126,7 @@ Let's go. ::Give him 50 stygian coins.::<end>
 Hop in - and keep your limbs inside the boat: People have started talking about something hardcore on the prowl in Core City waters. So yeah...<end>
 
 =>q21
-Запрыгивай - и не высовывайся из лодки: люди говорят о чём-то стрёмном, рыщущем в водах Кор-сити. Так что да...<end>
+Запрыгивай -- и не высовывайся из лодки: люди говорят о чём-то стрёмном, рыщущем в водах Кор-сити. Так что, да...<end>
 
 =>a22_original
 ::Sail to Camp Hathor.::<end>
@@ -150,7 +150,7 @@ Hop in - and keep your limbs inside the boat: People have started talking about 
 I never get tired of sailing there; the Hathorians are much nicer people than these here.<end>
 
 =>q25
-Я всегда рад сходить туда; хаторцы намного приятней, чем люди здесь.<end>
+Я всегда рад сходить туда; хаторцы намного приятней, чем местные.<end>
 
 =>a26_original
 ::Sail to Camp Hathor.::<end>
@@ -174,7 +174,7 @@ South Gate Station - here we come.<end>
 Junkyard it is.<end>
 
 =>q29
-Это до Свалки.<end>
+Значит, Свалка.<end>
 
 =>a30_original
 ::Sail to Junkyard.::<end>
@@ -298,7 +298,7 @@ You are joking, right?<end>
 I don't have time for this. Will you take me to Forsaken Island or not?<end>
 
 =>a49
-У меня нет на это времени. Отвезёшь меня на Покинутый остров или нет?<end>
+Мне некогда препинаться. Отвезёшь меня на Покинутый остров или нет?<end>
 
 =>q50_original
 ::He shakes his head.:: Nah, it's too dangerous. No one in their right mind would take you there, so my advice is to save yourself the trouble and forget about it.<end>
@@ -310,7 +310,7 @@ I don't have time for this. Will you take me to Forsaken Island or not?<end>
 Now, is there a *normal* place you want me to take you?<end>
 
 =>q51
-Теперь, тебя отвезти в какое *нормальное* место?<end>
+Может, тебя отвезти в какое *нормальное* место?<end>
 
 =>a52_original
 No, I am not.<end>
@@ -334,7 +334,7 @@ I can take you somewhere else though, if you wanna.<end>
 I need some sailing directions.<end>
 
 =>a55
-Мне нужны точные координаты.<end>
+Мне интересны  морские пути.<end>
 
 =>q56_original
 Sure.<end>
@@ -346,13 +346,13 @@ Sure.<end>
 What can you tell me about the Black Sea?<end>
 
 =>a57
-Что вы можете рассказать мне о Чёрном море?<end>
+Что ты можешь рассказать о Чёрном море?<end>
 
 =>q58_original
 You ain't planning on going there with those Aegis people?<end>
 
 =>q58
-Вы не собираетесь отправиться туда с этими людьми из Эгиды?<end>
+Что, собираешься отправиться туда с этими людьми из Эгиды?<end>
 
 =>a59_original
 Maybe.<end>
@@ -370,25 +370,25 @@ Maybe... <end>
 Whatever it is you're planning to do, my advice is to avoid that place. <end>
 
 =>q61
-Независимо от того, что вы планируете делать, мой совет -- избегать этого места. <end>
+Что бы ты там не надумал$(#/а), мой совет -- держись подальше от этого места. <end>
 
 =>q62_original
 Don't go there. It's full of pirates and vicious beasts, whirlpools and rapids and who knows what other hardcore dangers. There's a good reason why normal folks don't go there, and pirates ain't normal folks anyway. Nah, they ain't.<end>
 
 =>q62
-Не лезь туда. Там полно пиратов и злобных тварей, водоворотов и течений, и кто знает, каких ещё хардкорных опасностей. Нормальным людям там делать нечего, и по хорошей причине, а пираты они всё равно ненормальные. Точно ненормальные.<end>
+Даже не суйся туда. Там полно пиратов и злобных тварей, водоворотов и быстрых течений, и кто знает, каких ещё хардкорных опасностей. Нормальным людям там делать нечего, и по хорошей причине, а пираты всё равно ненормальные. Точно ненормальные.<end>
 
 =>q63_original
 I've lost a few good friends who were dumb enough to go there. It's one hardcore place, too hardcore. Leave it to the pirates. They can have it.<end>
 
 =>q63
-Я потерял несколько хороших друзей, которым хватило дурости отправиться туда. Это хардкорное место, слишком хардкорное. Оставьте его пиратам. Мне оно даром не нужно.<end>
+Я потерял несколько хороших друзей, которым хватило дурости отправиться туда. Это хардкорное место, слишком хардкорное. Оставь его пиратам. Мне оно даром не нужно.<end>
 
 =>a64_original
 What do you know about Aegis Incorporated?<end>
 
 =>a64
-Что вы знаете об Эгида Инкорпорейтед?<end>
+Что ты знаешь об Эгиде Инкорпорейтед?<end>
 
 =>q65_original
 Security agency from North Underrail. They are protecting some university folks from Dis, that's what I heard. Saw them at the eastern docks a week ago - or was it two? - and it looked like quite a hardcore operation, boats and jets and lotta stuff going to the Black Sea. Of all the places - the Hell's Gut, heh. They're back now. To resupply, I think.<end>
@@ -406,13 +406,13 @@ Them Northerners, coming here and thinking they can outgun anyone and anything. 
 I'd like you to take me somewhere. It's not the Black Sea, by the way.<end>
 
 =>a67
-Я хотел$(#/а) бы, чтобы вы меня кое-куда отвезли. Не к Чёрному морю, конечно же.<end>
+Я хотел$(#/а) бы, чтобы ты меня кое-куда отвез. Не к Чёрному морю, конечно же.<end>
 
 =>q68_original
 That's more like it. Where do you wanna go?<end>
 
 =>q68
-Так-то лучше. Куда вы хотите отправиться?<end>
+Так-то лучше. Куда путь держишь?<end>
 
 =>a69_original
 I gotta go. Goodbye.<end>
@@ -448,7 +448,7 @@ Hmmm... <end>
 You asking because of those Aegis people at the eastern dock? Aegis Incorporated. They're interested in exploring the Black Sea.<end>
 
 =>q74
-Вы это спрашиваете из-за тех людей из Эгиды на восточной пристани? Эгиды Инкорпорейтед. Похоже, они собирают экспедицию к Чёрному морю.<end>
+Ты это спрашиваешь из-за тех людей из Эгиды на восточной пристани? Эгиды Инкорпорейтед. Похоже, они собирают экспедицию к Чёрному морю.<end>
 
 =>a75_original
 Who are these Aegis Incorporated people?<end>
@@ -460,31 +460,31 @@ Who are these Aegis Incorporated people?<end>
 They are a military group from North Underrail... But wait, first thing's first...<end>
 
 =>q76
-Это военизированная группа из Северной Подземки... Но подождите, сперва...<end>
+Это военизированная группировка из Северной Подземки... Но подожди, сперва...<end>
 
 =>a77_original
 Who are those people at the docks east of here? Do you know anything about them?<end>
 
 =>a77
-Кто эти люди в доках к востоку отсюда? Вы знаете что-нибудь о них?<end>
+Кто эти люди в доках к востоку отсюда? Знаешь что-нибудь о них?<end>
 
 =>q78_original
 The folks wearing armor? They're Aegis... yes, Aegis Incorporated.<end>
 
 =>q78
-Люди в доспехах? Они из Эгиды... да, Эгиды Инкорпорейтед.<end>
+В униформах и броне? Они из Эгиды... да, Эгиды Инкорпорейтед.<end>
 
 =>a79_original
 Forget that, let's discuss something else.<end>
 
 =>a79
-Забудьте об этом, давайте обсудим кое-что ещё.<end>
+Забудь, лучше обсудим кое-что ещё.<end>
 
 =>q80_original
 Fine by me.<end>
 
 =>q80
-Меня устраивает.<end>
+Согласен.<end>
 
 =>a81_original
 I'm looking for the Acid Hunters. I was told that they have been seen near the docks.<end>
@@ -514,7 +514,7 @@ A trip to Junkyard that ended in a gunfight - chemical gunfight - I had nothing 
 I'm guessing you don't know where I could find them.<end>
 
 =>a85
-Полагаю, что вы не знаете, где я могу их найти?<end>
+Полагаю, что тебе не известно, где я могу их найти?<end>
 
 =>q86_original
 Well, you've just told me they've been seen at the docks, but I haven't seen them in a long time. Gotta be avoiding me.
@@ -522,7 +522,7 @@ Well, you've just told me they've been seen at the docks, but I haven't seen the
 ::He shrugs.:: Sorry, friend, I can't help you. Wish I could, though.<end>
 
 =>q86
-Ну, хотя вы и сказали мне, что их видели в доках, но я их не видел уже давно. Избегают меня, наверное.
+Ну, может, их и видели в доках, но это был точно не я. Избегают меня, наверное.
 
 ::Он пожимает плечами.:: Извини, $(#дружище/подруга), ничем не могу помочь. Хотел бы, но не могу.<end>
 
@@ -530,7 +530,7 @@ Well, you've just told me they've been seen at the docks, but I haven't seen the
 So do you know where they are or not?<end>
 
 =>a87
-Так, вы знаете, где они или нет?<end>
+Так, ты знаешь, где они или нет?<end>
 
 =>q88_original
 Heard about what's happening out there? ::He shakes his head.:: These waterways are getting more and more hardcore by the day.
@@ -538,15 +538,15 @@ Heard about what's happening out there? ::He shakes his head.:: These waterways 
 So, where do you wanna sail?<end>
 
 =>q88
-Слышал о том, что там происходит? ::Он качает головой.:: Эти водные пути становятся всё более и более трудными с каждым днём.
+Слышал о том, что там творится? ::Он качает головой.:: Эти водные пути становятся всё более и более хардкорными с каждым днём.
 
-Итак, куда ты хочешь плыть?<end>
+Итак, куда держишь путь?<end>
 
 =>q89_original
 At your service, friend. Where are we sailing this time?<end>
 
 =>q89
-Я к твоим услугам, $(#друг/подруга). Куда плывём на этот раз?<end>
+Я к твоим услугам, $(#друг/подруга). Куда на этот раз?<end>
 
 =>q90_original
 Yeah? You wanna sail somewhere?<end>
