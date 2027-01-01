@@ -28,7 +28,7 @@ Just before the Faceless retreated, he disappeared. Just before you returned fro
 What did you need, $(context.player.Name)?<end>
 
 =>q5
-Прямо перед тем, как безликие ушли, он исчез. Как раз перед тем, как вы вернулись из Глубоких пещер, он исчез. Заставляет задуматься...
+Прямо перед тем как безликие ушли, он исчез. Как раз перед тем как вы вернулись из Глубоких пещер, он снова исчез. Заставляет задуматься...
 
 Что вам нужно, $(context.player.Name)?<end>
 
@@ -42,7 +42,7 @@ What did you need, $(context.player.Name)?<end>
 I've brought you some meat for the eels.<end>
 
 =>a7
-Я принёс вам немного мяса для угрей.<end>
+Я прин$(#ёс/есла) вам немного мяса для угрей.<end>
 
 =>q8_original
 Good. Do you want to trade it?<end>
@@ -188,7 +188,7 @@ Killed? Patrick Pierce died in his sleep.<end>
 Yes. You got me. Tell Pat you got his murderer's confession.<end>
 
 =>q31
-::Он стоит бесстрастно, в тишине. После нескольких напряжённых мгновений, он делает последнюю длинную затяжку, -- его движения спокойны и собраны, когда он плавно бросает сигару в воду. Вскоре он нарушает молчание: ::
+::Он стоит бесстрастно, в тишине. После нескольких напряжённых мгновений, он делает последнюю длинную затяжку, -- его движения спокойны и собраны, когда он плавно бросает сигару в воду.::
 
 Да. Вы поймали меня. Передайте Пату, что вы получили признание его убийцы.<end>
 
@@ -206,7 +206,7 @@ I don't know what game you're playing, but I'm definitely not staying here to fi
 =>q33
 ::Мордре останавливается.::
 
-Я не знаю, в какую игру вы играете, но я определённо не останусь здесь, чтобы это выяснить. Прочь с дороги.<end>
+Я не знаю, какую игру вы ведёте, но я определённо не останусь здесь, чтобы это выяснить. Прочь с дороги.<end>
 
 =>a34_original
 ::Let him leave.::<end>
@@ -232,7 +232,7 @@ I don't know what game you're playing, but I'm definitely not staying here to fi
 This conversation is over, friend. I mean, Judge $(context.player.Name). I pity you. Go bother someone else.<end>
 
 =>q37
-::Он делает паузу, медленно качая головой из стороны в сторону. Затем он улыбается.:: 
+::Он делает паузу, медленно качая головой. Затем он улыбается.:: 
 
 Разговор окончен, друг. То есть, судья $(context.player.Name). Мне жаль вас. Идите доставайте кого-нибудь другого.<end>
 
@@ -306,7 +306,7 @@ What is this place?<end>
 It's called Mushroom Cove. But it's basically a big lake where all these little streams converge and form the Celeritas River. It then runs all the way down to the very bottom of the Deep Caverns.<end>
 
 =>q49
-Оно называется Грибная бухта. Но, вообще, это большое озеро, в котором соединяются все маленькие ручейки и образуют реку Селеритас. Отсюда она течёт до самого дна Глубоких пещер.<end>
+Оно называется Грибная бухта. Но вообще, это большое озеро, в котором соединяются все эти маленькие ручейки и образуют реку Селеритас. Отсюда она течёт до самого дна Глубоких пещер.<end>
 
 =>a50_original
 So how's the fishing going?<end>
@@ -426,13 +426,13 @@ The Faceless spared them. There's nothing more to say.<end>
 If only the Faceless could've somehow taken out the Oligarchs. Underrail would surely be a better place without them.<end>
 
 =>q69
-Если бы только безликие смогли как-то уничтожить олигархов. Подземка была бы намного лучше без них.<end>
+Если бы только безликие смогли как-то уничтожить олигархов, Подземка стала бы намного лучше без них.<end>
 
 =>q70_original
 The "Oligarchs" of the Core City are not as powerful as they thought they were, sitting their fat behinds in their luxury city apartments, surrounded by their armored guards.<end>
 
 =>q70
-«Олигархи» Кор-Сити не такие могущественные, как они привыкли думать, просиживая свои жирные задницы в роскошных апартаментах в окружении своих бронированных охранников.<end>
+«Олигархи» Кор-Сити не такие могущественные, как они привыкли думать, просиживая свои жирные задницы в роскошных апартаментах в окружении бронированных охранников.<end>
 
 =>q71_original
 I hope they realize that the Faceless could have also drilled their way inside the city if they truly wanted to take it. Lucky for them, the Faceless probably have no interest in their junk.<end>
@@ -596,4 +596,4 @@ I'd love to stay and chat, but I got things to do.<end>
 Off you go then, but do it *quietly.*<end>
 
 =>q96
-Тогда ступайте, но делайте это *тихо*.<end>
+Тогда ступайте, но делайте это *тихо.*<end>
